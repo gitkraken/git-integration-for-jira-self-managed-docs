@@ -33,7 +33,7 @@ custom_fields:
 ---
 With Atlassian Marketplace, you install Git Integration for Jira Data Center from inside Jira using your browser, with no files to copy on the server. For the most common setups, you also need the URL of your Git server and credentials to access it.
 
-Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [Does it take long to install?](#does-it-take-long-to-install)
 - [I don't know Git — what will I need to install the app/add-on?](#i-dont-know-git--what-will-i-need-to-install-the-appadd-on)

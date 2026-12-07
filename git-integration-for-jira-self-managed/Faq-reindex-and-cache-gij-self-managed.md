@@ -34,7 +34,7 @@ custom_fields:
 
 A reindex in Git Integration for Jira Data Center updates the local repository from the remote and updates the local indexes that hold information about every commit. Synchronization runs as a background job, GitRevisionIndexerJob, so new commits appear after its next run, and webhooks or the Reindex API can start a reindex sooner.
 
-Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [What does re-index do?](#what-does-re-index-do)
 - [Is there any way to control the reindex?](#is-there-any-way-to-control-the-reindex)

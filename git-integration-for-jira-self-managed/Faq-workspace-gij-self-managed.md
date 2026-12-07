@@ -34,7 +34,7 @@ custom_fields:
 
 The **Git Commits** tab that Git Integration for Jira Data Center shows on issues and projects lists their commits, with authors, dates, commit messages, and changed files. Open it on an issue to see whether work has started and who worked on it, or on the project summary to see all changes and filter them by version.
 
- Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Commits%20display%20issues%20-)) or visit our [GIJ Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Commits%20display%20issues%20-)) or visit our [GIJ Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [How do I see if work has really started on an issue?](#how-do-i-see-if-work-has-really-started-on-an-issue)
 - [How do I see who has worked on an issue?](#how-do-i-see-who-has-worked-on-an-issue)

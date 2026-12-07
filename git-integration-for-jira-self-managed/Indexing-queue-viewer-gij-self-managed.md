@@ -291,7 +291,7 @@ The 'indexing status' is displayed in the indexing log dialog that appears durin
 
 ![](/wp-content/uploads/gij-gitserver-reindex-log-error.png)
 
-For encountered errors when indexing, open the logs via Actions ➜ View log. Copy the message log and submit this to us thru [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com) or via [Support portal](/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) for analysis. For the example error, there are several factors that caused this error – the Git service is down, no internet connection, the webhook has changed, or the personal access token has expired.
+For encountered errors when indexing, open the logs via Actions ➜ View log. Copy the message log and submit this to us thru [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com) or via [Support portal](/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) for analysis. For the example error, there are several factors that caused this error: the Git service is down, no internet connection, the webhook has changed, or the personal access token has expired.
 
 > **Warning:** The Git Integration for Jira app <b>View log</b> feature does not work with Jira self-managed instances earlier than version 8.12.
 

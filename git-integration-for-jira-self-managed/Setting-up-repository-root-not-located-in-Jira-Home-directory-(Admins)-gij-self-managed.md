@@ -32,7 +32,7 @@ custom_fields:
     rank_math_description: "Store Git Integration for Jira Data Center repositories outside the Jira Home directory via Advanced Setup, a moved clone, or a symlinked git-plugin folder."
 ---
 
-There are three possible ways to set up a Git Integration for Jira Data Center repository root that is not located in the Jira home directory:
+There are 3 possible ways to set up a Git Integration for Jira Data Center repository root that is not located in the Jira home directory:
 
 1.  Clone the repository outside of Jira then connect to it via Manage git repositories page ➜ Connect to Git Repository ➜ **Advanced Setup**.
 

@@ -34,7 +34,7 @@ custom_fields:
 
 SSH Git repositories connect to Git Integration for Jira Data Center with an SSH key pair: the public key goes to your Git host, and the private key goes to the app when you connect the repository.
 
- Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Help%20on%20SSH%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Help%20on%20SSH%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [Creating and configuring SSH keys (Windows/MacOS/Linux)](#creating-and-configuring-ssh-keys-windowsmacoslinux)
     - [1\. Acquire SSH Git Repository URL](#1-acquire-ssh-git-repository-url)

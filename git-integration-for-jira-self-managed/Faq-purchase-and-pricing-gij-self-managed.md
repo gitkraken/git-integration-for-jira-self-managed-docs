@@ -34,7 +34,7 @@ custom_fields:
 
 Buy Git Integration for Jira Data Center on Atlassian Marketplace with your Atlassian account, the same place where you manage your Jira license, or start with a 30-day trial.
 
-Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=About%20purchasing%20Git%20Plugin)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=About%20purchasing%20Git%20Plugin)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [How do I buy this app?](#how-do-i-buy-this-app)
 - [What payment methods are accepted?](#what-payment-methods-are-accepted)

@@ -34,7 +34,7 @@ custom_fields:
 
 To uninstall Git Integration for Jira Data Center and delete its data, uninstall the app from the Jira Universal Plugin Manager (UPM), then delete its repositories, its index, and its `AO_8BA09E_` database tables. Reinstalling the app starts with this full uninstall.
 
-  Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Uninstall/Reinstall%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Uninstall/Reinstall%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [How do I reinstall the plugin?](#how-do-i-reinstall-the-plugin)
 - [How do I uninstall the Git Integration for Jira app and delete its data?](#how-do-i-uninstall-the-git-integration-for-jira-app-and-delete-its-data)
