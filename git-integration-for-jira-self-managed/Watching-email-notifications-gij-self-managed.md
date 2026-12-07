@@ -1,7 +1,9 @@
 ---
 
-title: Watching email notifications
-description: "Receive commit email notifications by watching issues or repositories, and get notified of your own commits with the My Changes preference."
+title: Watching email notifications in Git Integration for Jira Data Center
+description: "Watch an issue or repository to get its commit emails from Git Integration for Jira Data Center, and set My Changes to include your own commits."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Watch an issue or repository to get its commit emails from Git Integration for Jira Data Center, and set My Changes to include your own commits."
 product: Git Integration for Jira Data Center
 feature: Commit Email Notifications
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "mail"
     card_color: "blue"
     card_description: "Receive commit email notifications by watching issues or repositories, and get notified of your own commits with the My Changes preference"
+    rank_math_description: "Watch an issue or repository to get its commit emails from Git Integration for Jira Data Center, and set My Changes to include your own commits."
 ---
 
-The user will get notifications when watching an issue or repository. The user will receive repository commit notifications if that repository is being watched by the user. If the user watches an issue, any commit related to the issue will be sent to that user as notifications.
+Git Integration for Jira Data Center sends commit email notifications to users who watch a repository or an issue. Watching a repository sends its commit notifications, and watching an issue sends a notification for any commit related to that issue.
 
 > **Info:** The user will get notifications from own commits if the My Changes setting in the <img src='/wp-content/uploads/gij-profile-icon.png' style='margin:0 3px' /> User Profile ➜ <b>Preferences</b> is set to <b><i>Notify me</i></b>.
 

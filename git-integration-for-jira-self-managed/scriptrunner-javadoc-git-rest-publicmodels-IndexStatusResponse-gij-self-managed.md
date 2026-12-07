@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class IndexStatusResponse
-description: "IndexStatusResponse, the ScriptRunner API model that reports the status of a reindex."
+description: "When a ScriptRunner script checks a reindex in Git Integration for Jira Data Center, IndexStatusResponse reports its progress, errors, and log messages."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "When a ScriptRunner script checks a reindex in Git Integration for Jira Data Center, IndexStatusResponse reports its progress, errors, and log messages."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "IndexStatusResponse, the ScriptRunner API model that reports the status of a reindex"
+    rank_math_description: "When a ScriptRunner script checks a reindex in Git Integration for Jira Data Center, IndexStatusResponse reports its progress, errors, and log messages."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.publicmodels](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> *com.bigbrassband.jira.git.rest.DefaultRestResponse* \> [IndexStatusResponse](#)
 
 
-Contains status of a reindex.
+IndexStatusResponse contains the status of a reindex in Git Integration for Jira Data Center, including its completion percentage, error count, and log messages.
 
 
 ## Summary

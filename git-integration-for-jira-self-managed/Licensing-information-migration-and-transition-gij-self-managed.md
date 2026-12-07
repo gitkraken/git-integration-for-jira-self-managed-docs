@@ -1,7 +1,9 @@
 ---
 
-title:  Licensing information, migration and transition
+title: Git Integration for Jira Data Center licensing and migration
 description: "Understand Git Integration for Jira license types, pricing tiers, trial extensions and license transfer for Server, Data Center and Cloud."
+post_date: "2022-06-16 13:35:02"
+post_excerpt: "Understand Git Integration for Jira license types, pricing tiers, trial extensions and license transfer for Server, Data Center and Cloud."
 product: Git Integration for Jira Data Center
 feature: Licensing
 content_type: faq
@@ -17,8 +19,11 @@ llms_include: false
 tags: [licensing, pricing, subscription, perpetual license, free trial, migration, academic license]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Understand Git Integration for Jira license types, pricing tiers, trial extensions and license transfer for Server, Data Center and Cloud."
 ---
+
+Git Integration for Jira Data Center is sold through the Atlassian Marketplace as an annual subscription, and the app works only while that subscription is active.
 
 &nbsp;
 * * *
@@ -56,7 +61,7 @@ Apps are billed based on the number of users in your Atlassian product:
 
 *   For versions of Jira prior to 7.0, the app tier should match the licensed user tier for Jira. Even if fewer users want to use the app than your Jira license, the two licenses should match exactly.
 
-> **Note:** While this app has features specific to Jira Service Management, the app is technically available across the whole Jira instance. Therefore, the above guidelines for the license tier still apply.
+> **Note:** While this app has features specific to Jira Service Management, the app is technically available across the whole Jira instance. Therefore, the guidelines for the license tier still apply.
 
 #### Do you offer academic, community, or open-source licenses for server apps?
 
@@ -121,7 +126,7 @@ If app pricing changes after your initial purchase, there's a 60-day grandfather
 
 Apps are billed based on the number of users in your Atlassian product. Jira Cloud apps are priced based on the maximum users of the Jira products on your instance. For example, if you have Jira Software (50 users) and Jira Service Management (10 agents) on the same instance, you pay the 50-user price for apps.
 
-> **Note:** While this app has features specific to Jira Service Management, the app is technically available across the whole Jira instance. Therefore, the above guidelines for licensing across maximum users still apply.
+> **Note:** While this app has features specific to Jira Service Management, the app is technically available across the whole Jira instance. Therefore, the guidelines for licensing across maximum users still apply.
 
 The pricing structure for cloud apps is as follows:
 

@@ -1,7 +1,9 @@
 ---
 
-title: General settings - Documentation
+title: Opening General settings in Git Integration for Jira Data Center
 description: "Open the General settings page, available only to Jira administrators, to enable or disable Git Integration for Jira features and tune performance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Open the General settings page, available only to Jira administrators, to enable or disable Git Integration for Jira features and tune performance."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: overview
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "blue"
     card_description: "Open the General settings page, available only to Jira administrators, to enable or disable Git Integration for Jira features and tune performance"
+    rank_math_description: "Open the General settings page, available only to Jira administrators, to enable or disable Git Integration for Jira features and tune performance."
 ---
 
 The General settings page is only accessible to Jira Administrators.

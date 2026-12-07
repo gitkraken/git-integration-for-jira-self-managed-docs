@@ -1,7 +1,9 @@
 ---
 
-title: Recommended Jira memory settings - Administration
-description: "Estimate how much memory to allocate to Jira for large repositories, based on JGit index sizes, to avoid OutOfMemory errors."
+title: Jira memory settings for Git Integration for Jira Data Center
+description: "Estimate how much memory to give Jira for large repositories in Git Integration for Jira Data Center, based on JGit index sizes, to avoid OutOfMemory errors."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Estimate how much memory to give Jira for large repositories in Git Integration for Jira Data Center, based on JGit index sizes, to avoid OutOfMemory errors."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "gauge"
     card_color: "amber"
     card_description: "Estimate how much memory to allocate to Jira for large repositories, based on JGit index sizes, to avoid OutOfMemory errors"
+    rank_math_description: "Estimate how much memory to give Jira for large repositories in Git Integration for Jira Data Center, based on JGit index sizes, to avoid OutOfMemory errors."
 ---
 
 <!-- ADMINISTRATION -->
 
-This page is about how to configure/allocate memory to Jira to accommodate large repositories and avoid OutOfMemory exceptions.
+Git Integration for Jira Data Center loads repository index files into Jira's memory, so Jira needs enough memory to accommodate large repositories and avoid OutOfMemory exceptions.
 
 > **Tip:** The approximate plugin memory usage should be 2 times the size of the repository indexes.
 > <div class='nextpara' style='margin-bottom:-10px'>During GC, the approximate plugin memory usage should be 4 times the size of the repository indexes.</div>

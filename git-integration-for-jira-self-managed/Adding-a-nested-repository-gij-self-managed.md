@@ -1,7 +1,9 @@
 ---
 
-title: Adding and connecting a nested repository
-description: "Add a nested repository with git submodule and connect it, or an integration that contains nested repositories, in GIJ 5.x and earlier."
+title: Adding and connecting a nested repository in Jira Data Center
+description: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
+post_date: "2025-04-08 09:13:06"
+post_excerpt: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Nested Repositories
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "folders"
     card_color: "blue"
     card_description: "Add a nested repository with git submodule and connect it, or an integration that contains nested repositories, in GIJ 5.x and earlier"
+    rank_math_description: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
 ---
+
+A nested repository is added to its parent repository as a git submodule, then connected to Git Integration for Jira Data Center much like a plain Git repository. You can also connect an integration that contains nested repositories.
 
 ### Adding a nested repository with Git Submodule
 

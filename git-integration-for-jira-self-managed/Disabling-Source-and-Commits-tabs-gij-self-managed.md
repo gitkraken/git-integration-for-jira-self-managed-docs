@@ -1,7 +1,9 @@
 ---
 
-title: Disabling Source and Commits tabs
-description: Hide the FishEye Source tab and the Jira DVCS Connector Commits tab from Jira issue pages by disabling their plugins in Manage apps.
+title: Disabling Source and Commits tabs in Jira Data Center
+description: "Hide the FishEye Source tab and the Jira DVCS Connector Commits tab from Jira Data Center issue pages by disabling their plugins in Manage Apps."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Hide the FishEye Source tab and the Jira DVCS Connector Commits tab from Jira Data Center issue pages by disabling their plugins in Manage Apps."
 product: Git Integration for Jira Data Center
 feature: Git Commits Tab
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Hide the FishEye Source tab and the Jira DVCS Connector Commits tab from Jira issue pages by disabling their plugins in Manage apps"
+    rank_math_description: "Hide the FishEye Source tab and the Jira DVCS Connector Commits tab from Jira Data Center issue pages by disabling their plugins in Manage Apps."
 ---
 
-The **Source** tab is part of the FishEye Plugin and is used for integration with SVN.  The **Commits** tab is part of the Jira DVCS Connector Plugin and is used for integration with gits _(Git, Mercurial, BitBucket etc.)_.
+To hide the **Source** and **Commits** tabs from Jira Data Center issue pages, disable the plugins that add them in **Manage Apps**. The **Source** tab is part of the FishEye Plugin and is used for integration with SVN.  The **Commits** tab is part of the Jira DVCS Connector Plugin and is used for integration with gits _(Git, Mercurial, BitBucket etc.)_.
 
 Atlassian enables these tabs by default.
 

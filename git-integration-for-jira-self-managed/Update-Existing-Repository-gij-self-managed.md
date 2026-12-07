@@ -1,7 +1,9 @@
 ---
 
-title: Update Existing Repository API
-description: "Update the settings of an existing repository with a PUT call to the Repository REST API, with every parameter explained."
+title: Update Existing Repository API in Git Integration for Jira Data Center
+description: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Update the settings of an existing repository with a PUT call to the Repository REST API, with every parameter explained"
+    rank_math_description: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
 ---
 
-Updates the existing repository from the given settings.
+Updates an existing Git Integration for Jira repository from the given settings.
 
 > **Warning:** Only Jira admins can perform the Update Repository API call.
 

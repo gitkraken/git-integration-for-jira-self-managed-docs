@@ -1,7 +1,9 @@
 ---
 
-title: Update Commit Issue Changes API
-description: Add or remove Jira issue associations for a commit with the Update Commit Issue Changes REST API and its changeStrs extension.
+title: Update Commit Issue Changes API in Jira Data Center
+description: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Add or remove Jira issue associations for a commit with the Update Commit Issue Changes REST API and its changeStrs extension"
+    rank_math_description: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
 ---
 
-Updates the list of issues associated with the commit to the specified repository.
+The Update Commit Issue Changes API in Git Integration for Jira Data Center updates the list of issues associated with the commit in the specified repository.
 
 > **Info:** There are two types of users who can perform the Get Commit Issue Changes API call:
 > <ol style='margin-bottom:-20px'>

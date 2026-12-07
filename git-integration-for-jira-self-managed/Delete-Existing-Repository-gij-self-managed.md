@@ -1,7 +1,9 @@
 ---
 
-title: Delete Existing Repository API
-description: "Remove a repository from the app configuration, and optionally delete its files, with a DELETE call to the Repository REST API."
+title: Delete Existing Repository API in Git Integration for Jira Data Center
+description: "Remove a repository from Git Integration for Jira Data Center, and optionally delete its files, with a DELETE call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Remove a repository from Git Integration for Jira Data Center, and optionally delete its files, with a DELETE call to the Repository REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Remove a repository from the app configuration, and optionally delete its files, with a DELETE call to the Repository REST API"
+    rank_math_description: "Remove a repository from Git Integration for Jira Data Center, and optionally delete its files, with a DELETE call to the Repository REST API."
 ---
 
 <!-- REST API -->

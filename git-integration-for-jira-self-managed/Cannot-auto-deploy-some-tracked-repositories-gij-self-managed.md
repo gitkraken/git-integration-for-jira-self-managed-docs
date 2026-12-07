@@ -1,7 +1,9 @@
 ---
 
-title: Cannot auto-deploy some tracked repositories -- Specified origin is incorrect or not supported
-description: Fix tracked repositories that fail to auto-deploy with Specified origin is incorrect or not supported by giving the service user enough GitLab or GitHub access.
+title: "\"Specified origin is incorrect or not supported\" in Jira Data Center"
+description: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: troubleshooting
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "red"
     card_description: "Fix tracked repositories that fail to auto-deploy with Specified origin is incorrect or not supported by giving the service user enough GitLab or GitHub access"
     git_hosts: ["gitlab-self-managed", "github-enterprise"]
+    rank_math_description: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
 ---
 
 ### Problem

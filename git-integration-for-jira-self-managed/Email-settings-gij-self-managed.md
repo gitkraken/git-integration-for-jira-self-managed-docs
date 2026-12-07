@@ -1,7 +1,9 @@
 ---
 
-title: Email settings
+title: Email settings in Git Integration for Jira Data Center
 description: Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings"
+    rank_math_description: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
 
-The settings in this group controls email notifications and recipient filters.
+The Email settings group in Git Integration for Jira Data Center controls commit notification emails and their recipient filter.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-email-settings.png' style='display:block;margin:25px auto;max-width:100%;' />
 

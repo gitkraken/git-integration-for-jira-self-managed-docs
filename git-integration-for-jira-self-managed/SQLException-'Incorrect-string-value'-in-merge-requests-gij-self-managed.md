@@ -1,7 +1,9 @@
 ---
 
-title: SQLException Incorrect string value in merge requests
-description: Fix missing pull and merge requests after upgrading by switching the MySQL Jira database to utf8mb4 so titles with emojis can be stored.
+title: SQLException Incorrect string value in Jira Data Center merge requests
+description: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "red"
     card_description: "Fix missing pull and merge requests after upgrading by switching the MySQL Jira database to utf8mb4 so titles with emojis can be stored"
+    rank_math_description: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Pull/merge requests no longer show in the app after updating beyond Git Integration version **3.7.0+**.
+Pull/merge requests no longer show in Git Integration for Jira Data Center after updating beyond version **3.7.0+**.
 
 The following errors are encountered:
 

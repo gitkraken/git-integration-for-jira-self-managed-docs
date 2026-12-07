@@ -1,7 +1,9 @@
 ---
 
-title: Enforce Git service permissions
-description: "Require Jira users to supply a Git service personal access token so they only see Git data their GitHub, GitLab or Azure account can access."
+title: Enforce Git service permissions in Jira Data Center
+description: "Require Jira users to add a GitHub, GitLab, or Azure personal access token so Git Integration for Jira Data Center shows only Git data they can access."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Require Jira users to add a GitHub, GitLab, or Azure personal access token so Git Integration for Jira Data Center shows only Git data they can access."
 product: Git Integration for Jira Data Center
 feature: Permissions
 content_type: concept
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "amber"
     card_description: "Require Jira users to supply a Git service personal access token so they only see Git data their GitHub, GitLab or Azure account can access"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Require Jira users to add a GitHub, GitLab, or Azure personal access token so Git Integration for Jira Data Center shows only Git data they can access."
 ---
+
+The **Enforce Git service permissions** setting in Git Integration for Jira Data Center lets Jira administrators switch to a secure mode, where a Jira user sees Git data only after providing a personal access token for that Git service.
 
 <!-- General settings -->
 

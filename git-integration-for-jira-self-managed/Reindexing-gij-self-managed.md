@@ -1,7 +1,9 @@
 ---
 
-title: Reindexing
-description: "Manually reindex all or individual repositories, reset indexes, and understand last indexed revisions, updatedDate changes and indexing errors."
+title: Reindexing repositories in Jira Data Center
+description: "Reindex all integrations or one repository in Git Integration for Jira Data Center, reset indexes, and see how reindexing changes an issue's updatedDate."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Reindex all integrations or one repository in Git Integration for Jira Data Center, reset indexes, and see how reindexing changes an issue's updatedDate."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: how-to
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "refresh"
     card_color: "blue"
     card_description: "Manually reindex all or individual repositories, reset indexes, and understand last indexed revisions, updatedDate changes and indexing errors"
+    rank_math_description: "Reindex all integrations or one repository in Git Integration for Jira Data Center, reset indexes, and see how reindexing changes an issue's updatedDate."
 ---
 
 > **Warning:** <b>Permissions</b><br>
 > You must be a member of the <b>jira-developers</b> <i>group</i> to start reindex.
 
-Synchronization between the repository and app will start automatically. However, reindexing may be required to manually start the synchronization process.
+Git Integration for Jira Data Center starts the synchronization with your repositories automatically. However, reindexing may be required to manually start the synchronization process.
 
 &nbsp;
 
@@ -40,7 +43,7 @@ Synchronization between the repository and app will start automatically. However
 
 ![](/wp-content/uploads/gij-gitserver-gitmgr-reindex-all-reindex-actions.png)
 
-There are two ways to do this:
+There are 2 ways to start reindexing manually:
 
 1.  To start update of all repositories, go to the **Git Integration for Jira** app git configuration page then click the **Indexing** dropdown. Choose to **Reindex all integrations** or **Reset all indexes**. Once synchronization is started, the progress will be displayed on this page.
 

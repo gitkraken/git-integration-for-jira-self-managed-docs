@@ -1,7 +1,9 @@
 ---
 
-title: Jira user information card
-description: See where the Jira user information card appears for commit authors in Git Integration for Jira and what details and actions it offers.
+title: Jira user information card in Git Integration for Jira Data Center
+description: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
 product: Git Integration for Jira Data Center
 feature: Git User Identity
 content_type: concept
@@ -27,8 +29,9 @@ custom_fields:
     card_icon: "user"
     card_color: "blue"
     card_description: "See where the Jira user information card appears for commit authors in Git Integration for Jira and what details and actions it offers"
+    rank_math_description: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
 ---
-The Jira user card is available on the following screens:
+In Git Integration for Jira Data Center, hovering over a user's name opens the Jira user card, with details such as the user's email, time zone, and avatar. The Jira user card is available on the following screens:
 
 *   Git Commits tab _(Commit author name)_
 

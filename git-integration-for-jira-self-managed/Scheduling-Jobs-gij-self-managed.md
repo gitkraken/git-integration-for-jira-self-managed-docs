@@ -1,7 +1,9 @@
 ---
 
-title: Scheduling Jobs
+title: Scheduling Jobs in Git Integration for Jira Data Center
 description: "Understand the repository reindexing and garbage collection jobs, recommended schedules, and how jobs run in Jira Data Center."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Understand the repository reindexing and garbage collection jobs, recommended schedules, and how jobs run in Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "refresh"
     card_color: "amber"
     card_description: "Understand the repository reindexing and garbage collection jobs, recommended schedules, and how jobs run in Jira Data Center"
+    rank_math_description: "Understand the repository reindexing and garbage collection jobs, recommended schedules, and how jobs run in Jira Data Center."
 ---
 
 <!-- ADMINISTRATION -->
@@ -99,7 +102,7 @@ Job name in Jira Administration ➜ Scheduler Details:<br>
 
 ### How to find out how long the job takes to run?
 
-To understand how long the above jobs take to run, use the [Indexing queue viewer](com/git-integration-for-jira-data-center/indexing-queue-viewer-gij-self-managed/):
+To understand how long the jobs take to run, use the [Indexing queue viewer](com/git-integration-for-jira-data-center/indexing-queue-viewer-gij-self-managed/):
 
 1.  On your Jira dashboard menu Git ➜ **Indexing queue**.
 

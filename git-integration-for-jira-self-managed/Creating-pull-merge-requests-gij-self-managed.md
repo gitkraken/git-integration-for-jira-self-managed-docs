@@ -1,7 +1,9 @@
 ---
 
-title: Features - Creating pull/merge requests
-description: Create a pull or merge request directly from a Jira issue and associate PRs created on the Git host with Jira issues by issue key.
+title: Creating pull/merge requests in Jira Data Center
+description: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: how-to
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Create a pull or merge request directly from a Jira issue and associate PRs created on the Git host with Jira issues by issue key"
     git_hosts: ["github", "gitlab", "aws-codecommit", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
 ---
 
 > **Warning:** <b>Jira administrator notes</b><br>
@@ -59,7 +62,7 @@ custom_fields:
 
 ### Introduction
 
-The **Create pull/merge request** feature offers Jira users the ability to create a git pull request directly from the Jira issue.
+The **Create pull/merge request** feature in Git Integration for Jira Data Center offers Jira users the ability to create a git pull request directly from the Jira issue.
 
 <img src='/wp-content/uploads/gij-gitserver-create-pull-merge-req-dlg.png' width=603 height=313 style='display:block;margin:25px auto;max-width:100%' />
 

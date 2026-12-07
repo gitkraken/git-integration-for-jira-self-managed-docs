@@ -1,7 +1,9 @@
 ---
 
-title: GitHub App JMESPath filter examples
-description: "Filter which repositories a GitHub App integration connects using JMESPath expressions that start with repositories[]."
+title: JMESPath Filters for GitHub App Integrations in Jira Data Center
+description: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
+post_date: "2022-10-11 13:04:31"
+post_excerpt: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: reference
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Filter which repositories a GitHub App integration connects using JMESPath expressions that start with repositories[]"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
 ---
 
 ![](/wp-content/uploads/gij-github-mobile-logo-dark.png)
@@ -40,7 +43,7 @@ custom_fields:
 
 &nbsp;
 
-This filter will allow users to connect only those repositories from a GitHub App integration that matches the JMESPath expression.
+In Git Integration for Jira Data Center 4.8 and later, a JMESPath filter lets you connect only the repositories from a GitHub App integration that match the expression.
 
 GitHub applications have two type of scopes:
 

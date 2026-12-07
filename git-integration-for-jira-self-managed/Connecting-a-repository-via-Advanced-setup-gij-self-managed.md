@@ -1,7 +1,9 @@
 ---
 
-title: Connecting a repository via Advanced setup
-description: "Connect a pre-configured git repository through Advanced setup and set its root, origin, main branch, authentication, SSL, permissions and web linking."
+title: Connecting a repository to Jira Data Center via Advanced setup
+description: "Advanced setup in Git Integration for Jira Data Center connects a git repository you configured beforehand and sets its root, origin, branch, and permissions."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Advanced setup in Git Integration for Jira Data Center connects a git repository you configured beforehand and sets its root, origin, branch, and permissions."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Connect a pre-configured git repository through Advanced setup and set its root, origin, main branch, authentication, SSL, permissions and web linking"
+    rank_math_description: "Advanced setup in Git Integration for Jira Data Center connects a git repository you configured beforehand and sets its root, origin, branch, and permissions."
 ---
 
 &nbsp;
@@ -189,7 +192,7 @@ This example is a filtering regexp for a range of releases from **2.7.x** to **2
 
 ### Project Permissions
 
-This section contains settings for project restrictions and repository to project associations.
+The Project Permissions settings cover project restrictions and repository to project associations.
 
 ![](/wp-content/uploads/gij-gitserver-edit-feature-cfg-proj-acls.png)
 
@@ -215,7 +218,7 @@ This setting is `Enabled` by default. See related topic, [Smart Commits](/git
 
 #### Commit Notification Emails
 
-This section contains options for commit notification emails and the time condition on when it will be sent.
+The Commit Notification Emails options control whether commit notification emails are sent and the time condition on when they are sent.
 
 **Send notifications**<br>
 Enables or disables commit notification emails for this repository.

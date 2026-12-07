@@ -2,6 +2,8 @@
 
 title: Discard cloned files in Jira Home directory (General setting)
 description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "blue"
     card_description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options"
+    rank_math_description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
 ---
 
 <!-- getting started -->

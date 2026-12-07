@@ -1,7 +1,9 @@
 ---
 
-title: Edit integration connection settings
-description: "Change an integration's connection settings such as display name, personal access token, SSL verify, TrustFolderStat, custom API path and JMESPath filters."
+title: Edit integration connection settings in Jira Data Center
+description: "An integration's connection settings in Git Integration for Jira Data Center hold its display name, PAT, SSL Verify, TrustFolderStat, and repository filters."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "An integration's connection settings in Git Integration for Jira Data Center hold its display name, PAT, SSL Verify, TrustFolderStat, and repository filters."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Change an integration's connection settings such as display name, personal access token, SSL verify, TrustFolderStat, custom API path and JMESPath filters"
+    rank_math_description: "An integration's connection settings in Git Integration for Jira Data Center hold its display name, PAT, SSL Verify, TrustFolderStat, and repository filters."
 ---
 
-The Edit integration connection settings page allows admins and managers to configure git settings such as displayed name, folder scanning and repository filter options.
+In Git Integration for Jira Data Center, admins and managers can change an integration's connection settings, such as its display name, folder scanning, and repository filter options.
 
 ![](/wp-content/uploads/gij-gitcfg-actions-edit-integration-conn-cfg.png)
 

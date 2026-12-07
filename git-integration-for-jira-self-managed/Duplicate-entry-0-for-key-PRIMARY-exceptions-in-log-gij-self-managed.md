@@ -1,7 +1,9 @@
 ---
 
-title: Duplicate entry 0 for key PRIMARY exceptions in log
-description: Fix Duplicate entry 0 for key PRIMARY exceptions by removing NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstalling the app.
+title: Duplicate entry 0 for key PRIMARY on MySQL with Jira Data Center
+description: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Fix Duplicate entry 0 for key PRIMARY exceptions by removing NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstalling the app"
+    rank_math_description: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-After Jira installation or configuration changes - the following errors appear. Errors/failures in the Git Integration for Jira application are seen sporadically.
+After Jira installation or configuration changes, the Jira log shows `Duplicate entry '0' for key 'PRIMARY'` exceptions and Git Integration for Jira Data Center fails sporadically.
 
 &nbsp;
 

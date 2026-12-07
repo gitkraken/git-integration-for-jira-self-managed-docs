@@ -1,7 +1,9 @@
 ---
 
-title: TFS - Not authorized exception when Jira works thru proxy
-description: Fix TFS Not authorized errors when Jira runs behind a proxy by configuring JVM proxy settings and adding the Git server to nonProxyHosts.
+title: TFS Not authorized exception when Jira Data Center is behind a proxy
+description: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
 product: Git Integration for Jira Data Center
 feature: Proxy and SSL
 content_type: troubleshooting
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "red"
     card_description: "Fix TFS Not authorized errors when Jira runs behind a proxy by configuring JVM proxy settings and adding the Git server to nonProxyHosts"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
 ---
+
+When Jira runs behind a proxy, Git Integration for Jira Data Center can fail to reach Azure DevOps Server (TFS) repositories over the Git protocol and report a `not authorized` exception. Adding your Git server host to the JVM `nonProxyHosts` parameters lets Jira reach it without the proxy.
 
 ### Problem
 
@@ -44,7 +49,7 @@ Attempt to connect to the Git server failed. This may be because of invalid user
 
 ### Diagnosis
 
-The above error is similar to _**"service=git-upload pack not found"**_ type errors and happens when the credentials being used by the Git Integration app don't have access to clone the specified Git repositories. There's the possibility to see the repositories from the TFS API (they are actually listed) but unable to access them via the Git protocol.
+The error is similar to _**"service=git-upload pack not found"**_ type errors and happens when the credentials being used by the Git Integration app do not have access to clone the specified Git repositories. There's the possibility to see the repositories from the TFS API (they are actually listed) but unable to access them via the Git protocol.
 
 
 

@@ -1,7 +1,9 @@
 ---
 
-title: Nested repository
-description: "Learn what nested repositories and submodules are, the host permissions they need, their practical uses and their challenges."
+title: Git Integration for Jira Data Center nested repositories
+description: "See the git host permissions that nested repositories and submodules need with Git Integration for Jira Data Center, plus their practical uses and challenges."
+post_date: "2025-04-08 09:13:06"
+post_excerpt: "See the git host permissions that nested repositories and submodules need with Git Integration for Jira Data Center, plus their practical uses and challenges."
 product: Git Integration for Jira Data Center
 feature: Nested Repositories
 content_type: concept
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "Learn what nested repositories and submodules are, the host permissions they need, their practical uses and their challenges"
     git_hosts: ["github", "gitlab", "bitbucket", "azure-devops", "aws-codecommit"]
+    rank_math_description: "See the git host permissions that nested repositories and submodules need with Git Integration for Jira Data Center, plus their practical uses and challenges."
 ---
 
-A nested repository is a Git repository that exists inside the working directory of another Git repository. In other words, it’s a repository within a repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations.
+A nested repository is a Git repository that exists inside the working directory of another Git repository. Each nested repository functions independently, with its own commit history, branches, and remote configurations.
 
 &nbsp;
 

@@ -1,7 +1,9 @@
 ---
 
-title: Smart commits - Workflow transitions
-description: "Learn how smart commits map to workflow transition and status names, which characters are valid, and how admins should name transitions."
+title: Smart commit workflow transitions in Jira Data Center
+description: "Name Jira workflow transitions so Git Integration for Jira Data Center smart commits can use them, and see which characters are valid in a transition name."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Name Jira workflow transitions so Git Integration for Jira Data Center smart commits can use them, and see which characters are valid in a transition name."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: concept
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Learn how smart commits map to workflow transition and status names, which characters are valid, and how admins should name transitions"
+    rank_math_description: "Name Jira workflow transitions so Git Integration for Jira Data Center smart commits can use them, and see which characters are valid in a transition name."
 ---
 
-The simple Jira workflow does not contain explicit transition names. These kind of workflow with no explicit transition names are becoming more popular as Atlassian is suggesting them to administrators upon project creation.
+When a Jira workflow has no explicit transition names, smart commits in Git Integration for Jira Data Center use its status names instead, such as `#in-progress`. The simple Jira workflow does not contain explicit transition names, and this kind of workflow is becoming more popular as Atlassian is suggesting it to administrators upon project creation.
 
 <img src='/wp-content/uploads/gij-jira-simple-workflow.png' width=217 height=232 style='display:block;margin:25px auto;max-width:100%' />
 

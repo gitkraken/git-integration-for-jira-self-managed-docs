@@ -1,7 +1,9 @@
 ---
 
-title: Working with JMESPath Filters
-description: "Learn what JMESPath filters are, where to set them on an integration, and find filter examples for each supported Git host."
+title: Working with JMESPath Filters in Git Integration for Jira Data Center
+description: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: overview
@@ -27,8 +29,9 @@ custom_fields:
     card_icon: "filter"
     card_color: "amber"
     card_description: "Learn what JMESPath filters are, where to set them on an integration, and find filter examples for each supported Git host"
+    rank_math_description: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
 ---
-JMESPath is a query language for JSON used to filter API results and to limit which repositories are integrated.
+JMESPath is a query language for JSON used to filter API results and to limit which repositories Git Integration for Jira Data Center integrates.
 
 For help with writing expressions, please contact [**support**](mailto:gijsupport@gitkraken.com).
 

@@ -1,7 +1,9 @@
 ---
 
-title: Using the Add new integration wizard
-description: Learn what the Add new integration panel does for connecting git hosts with multiple repositories and where to find it.
+title: Using the Add new integration wizard in Jira Data Center
+description: "The Add new integration panel in Git Integration for Jira Data Center connects multiple repositories from a git host and lets you create branches from Jira."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "The Add new integration panel in Git Integration for Jira Data Center connects multiple repositories from a git host and lets you create branches from Jira."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "plug-connected"
     card_color: "blue"
     card_description: "Learn what the Add new integration panel does for connecting git hosts with multiple repositories and where to find it"
+    rank_math_description: "The Add new integration panel in Git Integration for Jira Data Center connects multiple repositories from a git host and lets you create branches from Jira."
 ---
 
-The Add new integration panel (_formerly Auto-Connect integration panel_) contains special integration for specific git hosts, supports multiple connected repositories and automates git integration.
+The Add new integration panel (_formerly Auto-Connect integration panel_) in Git Integration for Jira Data Center contains special integration for specific git hosts, supports multiple connected repositories, and automates git integration.
 
 ![](/wp-content/uploads/gij-gitserver-git-manager-add-new-integration-panel.png)
 

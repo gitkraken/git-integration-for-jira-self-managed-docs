@@ -1,7 +1,9 @@
 ---
 
-title: General Settings
-description: "Find where to open the General Settings page and browse the index of feature, performance and advanced settings for the app."
+title: Git Integration for Jira Data Center General Settings
+description: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: overview
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Find where to open the General Settings page and browse the index of feature, performance and advanced settings for the app"
+    rank_math_description: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
 ---
 
 > **Warning:** The General Settings page is only accessible to Jira Administrators.
@@ -100,7 +103,7 @@ For more details on git configuration, see [**Customizing Git: Git Configuratio
 
 ## Advanced settings
 
-These settings have optimal recommended default values and works out of the box -- unless further performance tweaks are needed:
+The advanced settings have optimal recommended default values and work out of the box, unless further performance tweaks are needed:
 
 *   [Repository settings](/git-integration-for-jira-data-center/repository-settings-gij-self-managed)
 

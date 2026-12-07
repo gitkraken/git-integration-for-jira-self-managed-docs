@@ -1,7 +1,9 @@
 ---
 
-title: Git user identity
-description: Configure your Git user name and email so commits display with the matching Jira user profile link and avatar in Git Integration for Jira.
+title: Git user identity in Git Integration for Jira Data Center
+description: "When your Git commit email matches a Jira user's email, Git Integration for Jira Data Center shows that user's profile link and avatar with the commit."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "When your Git commit email matches a Jira user's email, Git Integration for Jira Data Center shows that user's profile link and avatar with the commit."
 product: Git Integration for Jira Data Center
 feature: Git User Identity
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "user"
     card_color: "blue"
     card_description: "Configure your Git user name and email so commits display with the matching Jira user profile link and avatar in Git Integration for Jira"
+    rank_math_description: "When your Git commit email matches a Jira user's email, Git Integration for Jira Data Center shows that user's profile link and avatar with the commit."
 ---
 
-A git user can identify himself on his local computer using the following commands:
+When a commit's email belongs to a Jira user, Git Integration for Jira Data Center shows that user's Jira profile link and avatar beside the author name. A git user can identify themselves on their local computer using the following commands:
 
 ```powershell
 $ git config --global user.name "John Doe"

@@ -1,7 +1,9 @@
 ---
 
-title: GitLab.com | GitLab CE/EE JMESPath filter examples
-description: "Use example JMESPath expressions to filter GitLab.com and GitLab CE/EE projects by name, topic tags or empty repositories."
+title: GitLab.com and GitLab CE/EE JMESPath Filters in Jira Data Center
+description: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: reference
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "amber"
     card_description: "Use example JMESPath expressions to filter GitLab.com and GitLab CE/EE projects by name, topic tags or empty repositories"
     git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
 ---
 
 ![](/wp-content/uploads/gitlab-mobile-custom1.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitLab integrations.
+An optional JMESPath filter can be configured when adding GitLab integrations in Git Integration for Jira Data Center.
 
 &nbsp;
 

@@ -1,7 +1,9 @@
 ---
 
-title: Installation and updating
+title: Installing updates to Git Integration for Jira Data Center
 description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
 product: Git Integration for Jira Data Center
 feature: Upgrades and Migration
 content_type: install
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "arrow-big-up-lines"
     card_color: "blue"
     card_description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app"
+    rank_math_description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
 ---
 
-For upgrade installations, it can be easily done via Universal Plugin Manager (**Manage apps**).
+Jira administrators update Git Integration for Jira Data Center through the Universal Plugin Manager (**Manage apps**).
 
 There are two ways to do this:
 

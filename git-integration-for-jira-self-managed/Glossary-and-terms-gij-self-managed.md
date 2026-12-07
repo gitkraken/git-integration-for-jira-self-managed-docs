@@ -1,7 +1,9 @@
 ---
 
-title: Glossary and terms
-description: "Look up definitions of Git and Jira terms used in the docs, such as branch, issue key, local repository clone, Lucene indexes and GitRevisionIndexerJob."
+title: Glossary and terms for Git Integration for Jira Data Center
+description: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
 product: Git Integration for Jira Data Center
 feature: Glossary
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "vocabulary"
     card_color: "blue"
     card_description: "Look up definitions of Git and Jira terms used in the docs, such as branch, issue key, local repository clone, Lucene indexes and GitRevisionIndexerJob"
+    rank_math_description: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
 ---
+
+Git Integration for Jira Data Center documentation uses the following Git, Jira, and indexing terms.
 
 ### Git
 

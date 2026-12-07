@@ -1,7 +1,9 @@
 ---
 
-title: Add New Integration Type API (examples)
-description: See example JSON request bodies for adding an integration of each supported Git host type through the Integration REST API.
+title: Add New Integration Type API examples for Jira Data Center
+description: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "blue"
     card_description: "See example JSON request bodies for adding an integration of each supported Git host type through the Integration REST API"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "aws-codecommit", "azure-devops", "azure-devops-server", "gerrit"]
+    rank_math_description: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
 ---
 
 > **Warning:** Only Jira admins can perform the Add New Integration Type API call.
 
 <br>
 
-Below are integration API examples for each integration types:
+Each integration type in Git Integration for Jira Data Center has its own example request body for the Add New Integration Type API.
 
 ### url
 `{JiraBaseURL}/rest/gitplugin/1.0/`**integration**

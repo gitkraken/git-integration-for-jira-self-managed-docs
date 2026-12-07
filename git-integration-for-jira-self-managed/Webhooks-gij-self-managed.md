@@ -1,7 +1,9 @@
 ---
 
-title: Webhooks - Features
-description: "Learn what webhooks do, enable them in Git Integration for Jira, copy the webhook URL and tune advanced settings to trigger instant reindexing."
+title: Webhooks in Git Integration for Jira Data Center
+description: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "webhook"
     card_color: "green"
     card_description: "Learn what webhooks do, enable them in Git Integration for Jira, copy the webhook URL and tune advanced settings to trigger instant reindexing"
+    rank_math_description: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
 ---
+
+Webhooks in Git Integration for Jira Data Center trigger an immediate reindex of your repositories when your Git data changes. Without them, Jira shows new commits and pull requests only after the next regular polling interval.
 
 <!-- hooks and webhooks -->
 
@@ -52,7 +57,7 @@ You can create webhooks for individual repositories or most git providers will a
 
 ### Do I need to set up webhooks?
 
-Short answer is no, the [regular reindexing](/git-integration-for-jira-data-center/general-settings-gij-self-managed) configured in General settings by the Jira administrator is the base requirement for indexing. However, by configuring webhooks to trigger reindexing, Jira will more often have up-to-date information. The normal frequency of the app limits this by polling at set intervals.
+Webhooks are optional: the [regular reindexing](/git-integration-for-jira-data-center/general-settings-gij-self-managed) configured in General settings by the Jira administrator is the base requirement for indexing. However, by configuring webhooks to trigger reindexing, Jira will more often have up-to-date information. The normal frequency of the app limits this by polling at set intervals.
 
 Without webhooks, you will rely on the default polling of the app which is unchangeable by non-Jira administrators. Jira users will have to wait for the default interval for updates which means users will not see new commits or pull requests until the next indexing interval.
 

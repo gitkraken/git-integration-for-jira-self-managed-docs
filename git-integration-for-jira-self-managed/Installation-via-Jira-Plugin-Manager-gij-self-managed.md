@@ -1,7 +1,9 @@
 ---
 
-title: Installation via Jira Plugin Manager
+title: Installation via the Jira Data Center Plugin Manager
 description: Install Git Integration for Jira Data Center from the Jira Manage apps page by searching the Marketplace and starting a trial or buying the app.
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Install Git Integration for Jira Data Center from the Jira Manage apps page by searching the Marketplace and starting a trial or buying the app."
 product: Git Integration for Jira Data Center
 feature: Installation
 content_type: install
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "download"
     card_color: "blue"
     card_description: "Install Git Integration for Jira Data Center from the Jira Manage apps page by searching the Marketplace and starting a trial or buying the app"
+    rank_math_description: "Install Git Integration for Jira Data Center from the Jira Manage apps page by searching the Marketplace and starting a trial or buying the app."
 ---
+
+Jira administrators can find and install Git Integration for Jira Data Center from the **Find new apps** page in Jira's **Manage apps** administration.
 
 1.  On your Jira dashboard, go to  Jira Administration ➜ **Manage apps**.
 

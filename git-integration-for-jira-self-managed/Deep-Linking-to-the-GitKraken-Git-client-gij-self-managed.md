@@ -1,7 +1,9 @@
 ---
 
-title: Deep Linking to the GitKraken Git client
-description: "Open repositories, commits, branches and tags from Jira into the GitKraken Git client, and turn GitKraken deep links on or off."
+title: Deep Linking to the GitKraken Git client from Jira Data Center
+description: "Open repositories, commits, branches, and tags from Jira Data Center into the GitKraken Git client, and turn GitKraken deep links on or off."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "Open repositories, commits, branches, and tags from Jira Data Center into the GitKraken Git client, and turn GitKraken deep links on or off."
 product: Git Integration for Jira Data Center
 feature: Deep Linking
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "external-link"
     card_color: "purple"
     card_description: "Open repositories, commits, branches and tags from Jira into the GitKraken Git client, and turn GitKraken deep links on or off"
+    rank_math_description: "Open repositories, commits, branches, and tags from Jira Data Center into the GitKraken Git client, and turn GitKraken deep links on or off."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
@@ -34,7 +37,7 @@ custom_fields:
 
 <img src='https://www.gitkraken.com/wp-content/uploads/2023/01/Group-812.svg' style='margin:30px auto 35px auto;' />
 
-[GitKraken Git Client](https://www.gitkraken.com/git-client/features) is a multi-platform application which allows integration of Git repositories such as GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and more. It provides a seamless approach to visualize Git, helping thousands of developers save time with their development workflow. It grants flexibility with switching between a GUI or a terminal. It also possesses robust team features which affords a seamless experience with Git -- whether you work on Windows, Mac or Linux.
+With Git Integration for Jira Data Center, you can open repositories, commits, branches, and tags from Jira issues and the Repository browser in the [GitKraken Git Client](https://www.gitkraken.com/git-client/features). The GitKraken Git Client is a Git application for Windows, Mac, and Linux.
 
 &nbsp;
 

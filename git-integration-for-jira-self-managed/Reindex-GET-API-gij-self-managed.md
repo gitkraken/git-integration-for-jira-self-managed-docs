@@ -1,7 +1,9 @@
 ---
 
-title: Reindex GET API
-description: "Track the messages and status of a reindex thread, for one repository or all, with the Reindex GET REST API."
+title: Reindex GET API in Git Integration for Jira Data Center
+description: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Track the messages and status of a reindex thread, for one repository or all, with the Reindex GET REST API"
+    rank_math_description: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
 ---
 
-Use this method to track messages for a particular thread.
+Use the Reindex GET API to track messages for a particular Git Integration for Jira indexer thread.
 
 > **Warning:**
 > <ol style='margin-bottom:-20px;'>

@@ -1,7 +1,9 @@
 ---
 
-title: Issue Git integration panel - Features
-description: Learn what the Git integration panel on a Jira issue shows and how a Jira administrator enables or disables it.
+title: Issue Git integration panel in Jira Data Center
+description: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
 product: Git Integration for Jira Data Center
 feature: Development Panel
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "layout-sidebar-right"
     card_color: "purple"
     card_description: "Learn what the Git integration panel on a Jira issue shows and how a Jira administrator enables or disables it"
+    rank_math_description: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
 ---
 
 > **Note:** By default, <a href='https://marketplace.atlassian.com/4984'>Git Integration for Jira</a> has the Git integration panel enabled. (<a href='#how-can-a-jira-administrator-enable-or-disable-the-issue-git-integration-development-panel'>How to disable?</a>)
@@ -37,7 +40,7 @@ custom_fields:
 
 ### Overview
 
-The Issue Git integration panel displays:
+The Issue Git integration panel in Git Integration for Jira Data Center displays:
 
 <ul>
     <li>

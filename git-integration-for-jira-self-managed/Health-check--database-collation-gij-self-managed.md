@@ -1,7 +1,9 @@
 ---
 
-title: Health Check - Database Collation
+title: Database Collation health check fails in Jira Data Center
 description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle"
+    rank_math_description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
 ---
 
 ### Problem

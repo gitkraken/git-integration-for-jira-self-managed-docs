@@ -1,7 +1,9 @@
 ---
 
-title: Configure Source Code Diff Viewing
-description: Enable or disable source code diff viewing for an integration or an individual repository to control where users can see code in Jira.
+title: Configure Source Code Diff Viewing in Jira Data Center
+description: "Turn off Source Code Diff Viewing for a Git Integration for Jira Data Center integration or a single repository to hide its code from Jira users."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Turn off Source Code Diff Viewing for a Git Integration for Jira Data Center integration or a single repository to hide its code from Jira users."
 product: Git Integration for Jira Data Center
 feature: Code Diff Viewing
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "file-diff"
     card_color: "amber"
     card_description: "Enable or disable source code diff viewing for an integration or an individual repository to control where users can see code in Jira"
+    rank_math_description: "Turn off Source Code Diff Viewing for a Git Integration for Jira Data Center integration or a single repository to hide its code from Jira users."
 ---
 
 <!-- how to articles -->
 
-By default - integrations (GitLab, GitHub, etc) and individual repositories have _Source Code Diff Viewing_ enabled. Jira administrators can disable all user's access to source code viewing by integration or individual repository.
+By default, Git Integration for Jira Data Center integrations (GitLab, GitHub, etc.) and individual repositories have _Source Code Diff Viewing_ enabled. Jira administrators can disable all user's access to source code viewing by integration or individual repository.
 
 > **Info:** <b>Related features</b><br>
 > Enabling or disabling the <i>Source Code Diff Viewing</i> setting for an integration or repository will limit repository source code displaying in:

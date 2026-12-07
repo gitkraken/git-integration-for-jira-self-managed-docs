@@ -1,7 +1,9 @@
 ---
 
-title: Git commits issue and project tabs
-description: "Choose which projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
+title: Git commits issue and project tabs in Jira Data Center
+description: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Choose which projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed"
+    rank_math_description: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
 ---
 
 <!-- GENERAL SETTINGS -->
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting affects how the information is displayed in the **Git commits issue** and **Project** tabs on the Jira issue.
+This Git Integration for Jira Data Center setting affects how the information is displayed in the **Git commits issue** and **Project** tabs on the Jira issue.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-git-commits-issue-and-proj-tabs.png' style='display:block;margin:25px auto;max-width:100%;' />
 

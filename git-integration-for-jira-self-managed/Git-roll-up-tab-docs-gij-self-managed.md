@@ -1,7 +1,9 @@
 ---
 
-title: Git Roll Up tab - Jira issue page
-description: "Use the Git Roll Up tab on a Jira issue to view commit statistics, compare base and compare versions, see diffs and list related issues."
+title: Git Roll Up tab in Git Integration for Jira Data Center
+description: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
 product: Git Integration for Jira Data Center
 feature: Git Roll Up Tab
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "list-details"
     card_color: "blue"
     card_description: "Use the Git Roll Up tab on a Jira issue to view commit statistics, compare base and compare versions, see diffs and list related issues"
+    rank_math_description: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
 ---
 
 <!-- jira issue page - git roll up tab documentation -->
 
-The Git Roll Up tab now allows users to view the code diff between the base and the compare versions.
+On a Jira issue, the Git Roll Up tab of Git Integration for Jira Data Center lets users view the code diff between the base and the compare versions.
 
 Open an issue then go to the Git Roll Up tab to view commit statistics, diffs and related issues.
 

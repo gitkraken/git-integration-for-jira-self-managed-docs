@@ -1,7 +1,9 @@
 ---
 
-title: Dangerous use of multiple connections error on local database
-description: Resolve the Dangerous use of multiple connections warning by tuning the Jira database connection pool size for larger instances.
+title: Dangerous use of multiple connections error in Jira Data Center
+description: "When Jira Data Center logs Dangerous use of multiple connections, tune the database connection pool for the load that Git Integration for Jira adds."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "When Jira Data Center logs Dangerous use of multiple connections, tune the database connection pool for the load that Git Integration for Jira adds."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: troubleshooting
@@ -26,13 +28,14 @@ custom_fields:
     card_icon: "gauge"
     card_color: "red"
     card_description: "Resolve the Dangerous use of multiple connections warning by tuning the Jira database connection pool size for larger instances"
+    rank_math_description: "When Jira Data Center logs Dangerous use of multiple connections, tune the database connection pool for the load that Git Integration for Jira adds."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-As Git Integration for Jira Server app uses the Jira database increasingly, it is to be expected that this error will be seen or encountered more often:
+As Git Integration for Jira Data Center uses the Jira database increasingly, it is to be expected that this error will be seen or encountered more often:
 
 ```java
 2020-09-24 08:38:47,769+0200 Caesium-1-3 WARN   [c.a.jira.ofbiz.ConnectionPoolHealthSqlInterceptor] Dangerous use of multiple connections: taken => count=2; marks=[1-0]; pool=18/20

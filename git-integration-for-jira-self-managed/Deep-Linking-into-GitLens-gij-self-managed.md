@@ -1,7 +1,9 @@
 ---
 
-title: Deep Linking to GitLens
-description: "Open repositories, commits, branches and tags from Jira into GitLens in VS Code, and turn GitLens deep links on or off for yourself or all users."
+title: Deep Linking to GitLens in Git Integration for Jira Data Center
+description: "GitLens deep links in Git Integration for Jira Data Center open repositories, commits, branches, and tags from Jira in VS Code."
+post_date: "2023-03-04 10:55:28"
+post_excerpt: "GitLens deep links in Git Integration for Jira Data Center open repositories, commits, branches, and tags from Jira in VS Code."
 product: Git Integration for Jira Data Center
 feature: Deep Linking
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "external-link"
     card_color: "purple"
     card_description: "Open repositories, commits, branches and tags from Jira into GitLens in VS Code, and turn GitLens deep links on or off for yourself or all users"
+    rank_math_description: "GitLens deep links in Git Integration for Jira Data Center open repositories, commits, branches, and tags from Jira in VS Code."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
@@ -34,9 +37,9 @@ custom_fields:
 
 <img src='https://www.gitkraken.com/wp-content/uploads/2023/01/Group-17491.svg' style='margin:30px auto 35px auto;' />
 
-[GitLens](https://www.gitkraken.com/gitlens) is a Visual Studio Code extension and supercharges GIt inside VS Code while helping users visualize code, explore Git repositories, use powerful compare commands and so much more.
+Git Integration for Jira Data Center adds GitLens deep links to Jira issues and the Repository browser. [GitLens](https://www.gitkraken.com/gitlens) is a Visual Studio Code extension that helps you visualize code and explore Git repositories inside VS Code.
 
-Support for GitLens deep linking is now available in Git Integration for Jira app. Open repositories, commits, tags, and branches into GitLens using the relevant access locations in Jira.
+Open repositories, commits, tags, and branches into GitLens using the relevant access locations in Jira.
 
 &nbsp;
 

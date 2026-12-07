@@ -1,7 +1,9 @@
 ---
 
-title: Editing existing repository settings in the TSV File
-description: "Edit the Bulk change TSV file to update repository settings, with a field-by-field reference for id, origin, project mapping, web links and more."
+title: Editing repository settings in the TSV file for Jira Data Center
+description: "The Bulk change TSV file in Git Integration for Jira Data Center sets each repository's id, origin, project mapping, web links, and other settings."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "The Bulk change TSV file in Git Integration for Jira Data Center sets each repository's id, origin, project mapping, web links, and other settings."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: reference
@@ -27,8 +29,9 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Edit the Bulk change TSV file to update repository settings, with a field-by-field reference for id, origin, project mapping, web links and more"
+    rank_math_description: "The Bulk change TSV file in Git Integration for Jira Data Center sets each repository's id, origin, project mapping, web links, and other settings."
 ---
-Navigate to the .tsv file and edit it with your favorite spreadsheet program.
+Editing the Bulk change .tsv file updates the settings of repositories already configured in Git Integration for Jira Data Center. Navigate to the .tsv file and edit it with your favorite spreadsheet program.
 
 > **Info:** <a href='http://drive.google.com/'><b>Google Drive</b></a> is also a recommended place to edit the .tsv file.
 

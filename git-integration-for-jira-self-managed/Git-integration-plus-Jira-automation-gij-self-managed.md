@@ -1,7 +1,9 @@
 ---
 
-title: Git Integration + Jira Automation
-description: "Set up Jira Automation rules that trigger on Git branch, commit and pull request events, at project or global level."
+title: Git triggers for Jira Automation in Jira Data Center
+description: "Set up project or global Jira Automation rules in Jira Data Center that run on Git Integration for Jira triggers for branches, commits, and pull requests."
+post_date: "2022-06-21 16:00:18"
+post_excerpt: "Set up project or global Jira Automation rules in Jira Data Center that run on Git Integration for Jira triggers for branches, commits, and pull requests."
 product: Git Integration for Jira Data Center
 feature: Jira Automation
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "robot"
     card_color: "purple"
     card_description: "Set up Jira Automation rules that trigger on Git branch, commit and pull request events, at project or global level"
+    rank_math_description: "Set up project or global Jira Automation rules in Jira Data Center that run on Git Integration for Jira triggers for branches, commits, and pull requests."
 ---
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.3+</b><br>
@@ -35,7 +38,7 @@ custom_fields:
 
 &nbsp;
 
-Jira automation allows teams and groups to control processes and workflows using a rule to automate actions within Jira based on criteria.
+With Git Integration for Jira Data Center, Jira automation rules can start from Git events: a branch or commit created, or a pull request created, merged, or declined. Jira automation allows teams and groups to control processes and workflows using a rule to automate actions within Jira based on criteria.
 
 The automation rules have 3 parts:
 
@@ -112,7 +115,7 @@ For Jira Data Center 9.0 and later, there is no need to download Automation for 
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>ADMINS</b>
 
-Before you can use the full extent of this feature, make sure that it is enabled in the Git Integration for Jira app General settings.
+Before you can use the full extent of the Jira Automation feature, make sure that it is enabled in the Git Integration for Jira app General settings.
 
 <img src='/wp-content/uploads/gij-jira-server-gen-cfg-jira-automation-setting.png' style='margin:25px auto;max-width:100%;display:block;' />
 

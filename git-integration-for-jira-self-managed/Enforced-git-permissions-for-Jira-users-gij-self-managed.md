@@ -1,7 +1,9 @@
 ---
 
-title: Enforced git permissions for Jira users - Features
-description: See what Jira users experience when Git service permissions are enforced and how to enter a personal access token to view Git data.
+title: Enforced Git permissions for Jira Data Center users
+description: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
 product: Git Integration for Jira Data Center
 feature: Permissions
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "lock"
     card_color: "purple"
     card_description: "See what Jira users experience when Git service permissions are enforced and how to enter a personal access token to view Git data"
+    rank_math_description: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
 ---
 
 <!-- features -->
@@ -35,7 +38,7 @@ custom_fields:
 
 > **Info:** This page is intended for Jira users with limited access. If you are a Jira administrator, please <a href='/git-integration-for-jira-data-center/enforce-git-service-permissions-gij-self-managed'>go to this page</a> instead.
 
-Source code is sensitive data and development teams take a great deal of effort to get the permissions right. When the **Enforce Git service permissions** setting is enabled by your administrator, the Git service permissions will be honored when presenting any Git data to Jira users.
+When the **Enforce Git service permissions** setting is enabled by your administrator, Git Integration for Jira Data Center honors the Git service permissions when presenting any Git data to Jira users.
 
 This state is called secure mode – where a Jira user is limited from viewing git data, unless they have been authenticated to the Git server to view this specific data.
 

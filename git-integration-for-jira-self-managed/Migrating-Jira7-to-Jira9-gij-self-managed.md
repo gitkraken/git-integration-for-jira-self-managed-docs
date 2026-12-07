@@ -1,7 +1,9 @@
 ---
 
-title: Migrating from Jira 8 to Jira 9
+title: Migrating Git Integration for Jira Data Center from Jira 8 to Jira 9
 description: Prepare Git Integration for Jira for a Jira 8 to Jira 9 upgrade by resetting repository indexes and adjusting the commit tab sort order.
+post_date: "2022-08-05 09:26:21"
+post_excerpt: "Prepare Git Integration for Jira for a Jira 8 to Jira 9 upgrade by resetting repository indexes and adjusting the commit tab sort order."
 product: Git Integration for Jira Data Center
 feature: Upgrades and Migration
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "arrow-big-up-lines"
     card_color: "amber"
     card_description: "Prepare Git Integration for Jira for a Jira 8 to Jira 9 upgrade by resetting repository indexes and adjusting the commit tab sort order"
+    rank_math_description: "Prepare Git Integration for Jira for a Jira 8 to Jira 9 upgrade by resetting repository indexes and adjusting the commit tab sort order."
 ---
 
-Upgrading from Jira 8 to Jira 9 provides new features, performance and stability. However, there are some small things that need to be considered for the transition.
+After an upgrade from Jira 8 to Jira 9, Jira administrators must reset the indexes of all repositories and integrations in Git Integration for Jira Data Center. Jira 9 also reverses the default sort order of issue comments, so we recommend turning off the **Reverse commit tab sort order** general setting.
 
 ### Resetting indexes
 

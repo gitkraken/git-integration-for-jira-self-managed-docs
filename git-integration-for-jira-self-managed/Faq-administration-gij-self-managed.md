@@ -1,7 +1,9 @@
 ---
 
-title: Administration FAQ
-description: "Answers to common administrator questions on repository browsing permissions, REST APIs, repository paths, self-signed SSL certificates and GitLab server setup."
+title: Administration FAQ for Git Integration for Jira Data Center
+description: "Set up repository browsing permissions, repository paths, self-signed SSL certificates, and GitLab server access for Git Integration for Jira Data Center."
+post_date: "2022-06-11 13:57:28"
+post_excerpt: "Set up repository browsing permissions, repository paths, self-signed SSL certificates, and GitLab server access for Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: FAQ
 content_type: faq
@@ -28,8 +30,9 @@ custom_fields:
     card_color: "purple"
     card_description: "Answers to common administrator questions on repository browsing permissions, REST APIs, repository paths, self-signed SSL certificates and GitLab server setup"
     git_hosts: ["generic", "gitlab-self-managed"]
+    rank_math_description: "Set up repository browsing permissions, repository paths, self-signed SSL certificates, and GitLab server access for Git Integration for Jira Data Center."
 ---
-This page contains solutions targeted for administrators.
+Jira administrators configure Git Integration for Jira Data Center from Git ➜ **Manage repositories**, including project permissions and the path of each connected repository.
 
 Use the [FAQ](/git-integration-for-jira-data-center/frequently-asked-questions-gij-self-managed) find answers to common questions.  Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
 
@@ -91,9 +94,9 @@ The only project permissions that the Git Integration for Jira app has are for t
 
 #### How do I connect to HTTPS repositories with self signed SSL certificates or other SSL issues?
 
-This problem may be caused by a custom (a self-signed) certificate. Make sure to install the latest JRE and then change the `JAVA_HOME` of Jira server.
+A connection problem with HTTPS repositories may be caused by a custom (a self-signed) certificate. Make sure to install the latest JRE and then change the `JAVA_HOME` of Jira server.
 
-The above solution should work, otherwise, see below for the steps to workaround this issue:
+The solution should work, otherwise, see below for the steps to workaround this issue:
 
 1.  From your Jira Data Center/Server, clone the repository manually using the git client.
 

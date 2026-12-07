@@ -1,7 +1,9 @@
 ---
 
-title: Installation fails when installing manually
-description: Fix a manual app installation that hangs or fails in the Universal Plugin Manager when a proxy or firewall limits request size.
+title: Manual installation of Git Integration for Jira Data Center fails
+description: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
 product: Git Integration for Jira Data Center
 feature: Installation
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "download"
     card_color: "red"
     card_description: "Fix a manual app installation that hangs or fails in the Universal Plugin Manager when a proxy or firewall limits request size"
+    rank_math_description: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
 ---
 
 <!-- TROUBLESHOOTING -->

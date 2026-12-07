@@ -1,7 +1,9 @@
 ---
 
-title: Javadocs example - Start reindex of a repository
-description: Groovy ScriptRunner example that starts an asynchronous reindex of a repository using GIJFacade.doReindex.
+title: Start reindex of a repository with ScriptRunner in Jira Data Center
+description: "Start an asynchronous repository reindex in Git Integration for Jira Data Center from a ScriptRunner Groovy script with GIJFacade.doReindex."
+post_date: "2022-07-14 19:16:27"
+post_excerpt: "Start an asynchronous repository reindex in Git Integration for Jira Data Center from a ScriptRunner Groovy script with GIJFacade.doReindex."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: reference
@@ -17,8 +19,11 @@ llms_include: false
 tags: [scriptrunner, groovy, gijfacade, reindex, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Start an asynchronous repository reindex in Git Integration for Jira Data Center from a ScriptRunner Groovy script with GIJFacade.doReindex."
 ---
+
+In this example, `gijFacade.doReindex()` starts a reindex of repository `1` in Git Integration for Jira Data Center without the ScriptRunner script waiting for it to finish.
 
 ```groovy
 import com.onresolve.scriptrunner.runner.customisers.WithPlugin

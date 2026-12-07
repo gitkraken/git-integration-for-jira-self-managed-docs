@@ -1,7 +1,9 @@
 ---
 
-title: Update Existing Integration API
-description: "Update the settings of an existing integration, including project mapping, with a PUT call to the Integration REST API."
+title: Update Existing Integration API for Jira Data Center
+description: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Update the settings of an existing integration, including project mapping, with a PUT call to the Integration REST API"
+    rank_math_description: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
 ---
 
-Updates the existing parameters of the specified integration.
+Updates the existing parameters of the specified Git Integration for Jira Data Center integration.
 
 > **Warning:** Only Jira admins can perform the Update Integration API call.
 

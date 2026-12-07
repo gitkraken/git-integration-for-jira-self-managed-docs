@@ -1,7 +1,9 @@
 ---
 
-title: GIJ Terms and Conditions
+title: Git Integration for Jira Data Center SLA Terms and Conditions
 description: "Review GitKraken support hours, response-time SLAs, support scope and exclusions for Git Integration for Jira Data Center and Cloud."
+post_date: "2024-01-11 14:44:55"
+post_excerpt: "Review GitKraken support hours, response-time SLAs, support scope and exclusions for Git Integration for Jira Data Center and Cloud."
 product: Git Integration for Jira Data Center
 feature: Policies (EOL / SLA)
 content_type: policy
@@ -24,9 +26,10 @@ custom_fields:
     nav_order: 200
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Review GitKraken support hours, response-time SLAs, support scope and exclusions for Git Integration for Jira Data Center and Cloud."
 ---
 
-Gitkraken’s goal is to ensure you can use Git Integration for Jira (GIJ) effortlessly and with minimal friction.  In the unlikely event that you need to reach out to a human, refer to our current terms and conditions below. The section below covers Git Integration for Jira Cloud. 
+GitKraken's support terms for Git Integration for Jira (GIJ) cover support hours, response times for Jira Data Center and for each Jira Cloud edition, the scope of technical support, and its exclusions. 
 
 You can always reach out to us via [Contact support](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/).
 

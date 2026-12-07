@@ -1,7 +1,9 @@
 ---
 
-title: AWS CodeCommit
+title: AWS CodeCommit with Git Integration for Jira Data Center
 description: "Connect AWS CodeCommit repositories to Jira Data Center with IAM permissions, SNS triggers, and branch and pull request creation from Jira issues."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect AWS CodeCommit repositories to Jira Data Center with IAM permissions, SNS triggers, and branch and pull request creation from Jira issues."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect AWS CodeCommit repositories to Jira Data Center with IAM permissions, SNS triggers, and branch and pull request creation from Jira issues"
     git_hosts: ["aws-codecommit"]
+    rank_math_description: "Connect AWS CodeCommit repositories to Jira Data Center with IAM permissions, SNS triggers, and branch and pull request creation from Jira issues."
 ---
 
 > **Info:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/aws-codecommit-gij-cloud'>See the corresponding article</a>.
@@ -40,13 +43,11 @@ custom_fields:
 
 ## Integrate AWS CodeCommit with Jira Data Center/Server
 
-AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files and private Git repositories in the cloud.
+Select the AWS region and enter an IAM user's access key ID and secret access key to import that region's CodeCommit repositories into Git Integration for Jira Data Center. AWS CodeCommit is a git host service by Amazon Web Services to store and manage source code, related files, and private Git repositories in the cloud.
 
 > **Tip:** You can use the AWS CLI or the AWS CodeCommit console to track and manage your repositories.
 
 &nbsp;
-
-Quickly learn how to connect AWS CodeCommit git repositories via Git Integration for Jira Data Center/Server.
 
 &nbsp;
 * * *
@@ -95,7 +96,7 @@ See [this article](/git-integration-for-jira-data-center/creating-personal-acce
 
 CodeCommit doesn't have webhooks but it has SNS triggers requiring a [**subscription confirmation »**](https://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html).
 
-> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the <a href='#All-features'><i>configure webhooks automatically</i></a> permissions (<i>see Required permissions above – under IAM policy for</i> <u>all features</u>). If permissions has not been set, the repositories are connected but no webhooks are created.
+> **Note:** For webhooks to work automatically, the IAM user used to setup the connection must have the <a href='#All-features'><i>configure webhooks automatically</i></a> permissions (<i>see Required permissions – under IAM policy for</i> <u>all features</u>). If permissions has not been set, the repositories are connected but no webhooks are created.
 
 > **Tip:** While the new UI is not fully functional in AWS CodeCommits, users are required to create triggers via the old UI or with the API.
 
@@ -118,7 +119,7 @@ For more information on Amazon SNS, see <a href='https://docs.aws.amazon.com/sn
 
 ### Using Full feature integration
 
-This process requires an AWS account with existing CodeCommit repositories.
+Full feature integration requires an AWS account with existing CodeCommit repositories.
 
 We recommend using the Add new integration panel (_formerly Auto-connect integration panel_) to connect multiple repositories from your AWS CodeCommit git host.
 
@@ -303,7 +304,7 @@ The Git Integration for Jira app automatically configures web linking for AWS Co
 
 ### Working with branches and pull requests
 
-> **Warning:** This section requires the necessary permissions for <a href='#all-features'>all features</a>.
+> **Warning:** Creating branches and pull requests requires the necessary permissions for <a href='#all-features'>all features</a>.
 
 The Git Integration for Jira app supports creation of branches and pull requests from Jira via the developer panel.
 

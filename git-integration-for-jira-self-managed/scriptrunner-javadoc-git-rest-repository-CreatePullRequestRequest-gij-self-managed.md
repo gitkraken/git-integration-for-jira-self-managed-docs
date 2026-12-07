@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class CreatePullRequestRequest
-description: "CreatePullRequestRequest, the ScriptRunner API model for creating a pull or merge request."
+description: "Use CreatePullRequestRequest to set the branches, title, issue key, and integration type of a pull or merge request in Git Integration for Jira Data Center."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "Use CreatePullRequestRequest to set the branches, title, issue key, and integration type of a pull or merge request in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,12 +29,15 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "CreatePullRequestRequest, the ScriptRunner API model for creating a pull or merge request"
+    rank_math_description: "Use CreatePullRequestRequest to set the branches, title, issue key, and integration type of a pull or merge request in Git Integration for Jira Data Center."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.repository](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [CreatePullRequestRequest](#) (this page)
 
 
+
+CreatePullRequestRequest holds the base branch, compare branch, title, and Jira issue key of a pull or merge request to create with Git Integration for Jira Data Center.
 
 ## Summary
 #### Constructors

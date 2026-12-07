@@ -1,7 +1,9 @@
 ---
 
-title: Licensing notice
-description: Read the third-party BSD-style copyright and license notice for Atlassian code included in the Git Integration for Jira app.
+title: Licensing notice for Git Integration for Jira Data Center
+description: "Read the third-party BSD-style copyright and license notice for Atlassian code included in Git Integration for Jira Data Center."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Read the third-party BSD-style copyright and license notice for Atlassian code included in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Licensing
 content_type: policy
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "license"
     card_color: "blue"
     card_description: "Read the third-party BSD-style copyright and license notice for Atlassian code included in the Git Integration for Jira app"
+    rank_math_description: "Read the third-party BSD-style copyright and license notice for Atlassian code included in Git Integration for Jira Data Center."
 ---
 
 The **Git Integration for Jira** app contains some code that covers this license:

@@ -1,7 +1,9 @@
 ---
 
-title: Bitbucket Server
+title: Connect Bitbucket Server to Jira Data Center
 description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues"
     git_hosts: ["bitbucket-data-center"]
+    rank_math_description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
 ---
 
 > **Info:** Using <B>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/bitbucket-cloud-gij-cloud'>See the corresponding article</a>.
@@ -40,7 +43,7 @@ custom_fields:
 
 ## Integrate Bitbucket with Jira Data Center/Server
 
-Quickly learn how to connect Bitbucket Server git repositories via Git Integration for Jira app.
+To connect a Bitbucket Server repository to Jira Data Center, paste its SSH or HTTPS URL into the Connect Wizard of Git Integration for Jira.
 
 - [Integrate Bitbucket with Jira Data Center/Server](#integrate-bitbucket-with-jira-data-centerserver)
   - [Single repository integration](#single-repository-integration)
@@ -72,7 +75,7 @@ The repository is now connected to Jira Data Center/Server.
 
 ### Setting up weblinks
 
-This feature is optional.
+Setting up web links is optional.
 
 Configure web links from either of the following locations:
 

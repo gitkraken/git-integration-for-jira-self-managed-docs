@@ -1,7 +1,9 @@
 ---
 
-title: How-to articles
+title: How-to Articles for Git Integration for Jira Data Center
 description: "Browse how-to guides for Git Integration for Jira Data Center, from quotes and project permissions to SSH keys, PATs and indexing."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Browse how-to guides for Git Integration for Jira Data Center, from quotes and project permissions to SSH keys, PATs and indexing."
 product: Git Integration for Jira Data Center
 feature: Documentation Overview
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     home_group: "links"
     home_order: 40
     card_description: "Learn how to do common setups and workflows"
+    rank_math_description: "Browse how-to guides for Git Integration for Jira Data Center, from quotes and project permissions to SSH keys, PATs and indexing."
 ---
 
-Read through our collection of how-to guides which will show you the recommended process of working with the Git Integration for Jira app repository connection features.
+How-to guides for Git Integration for Jira Data Center show the recommended steps for project permissions, SSH keys, personal access tokens, JMESPath filters, custom API paths, proxy settings, and ways to index Git data to Jira issues.
 
 ---
 

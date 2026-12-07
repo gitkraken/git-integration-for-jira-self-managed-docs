@@ -1,7 +1,9 @@
 ---
 
-title: Creating branches
-description: "Create a Git branch directly from a Jira issue using the Git development panel, with the issue key added to the branch name."
+title: Creating branches from Jira Data Center issues
+description: "Create a Git branch from a Jira Data Center issue in the Git development panel, with the issue key added to the branch name."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "Create a Git branch from a Jira Data Center issue in the Git development panel, with the issue key added to the branch name."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: how-to
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Create a Git branch directly from a Jira issue using the Git development panel, with the issue key added to the branch name"
     git_hosts: ["github", "gitlab", "aws-codecommit", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Create a Git branch from a Jira Data Center issue in the Git development panel, with the issue key added to the branch name."
 ---
 
 > **Warning:** <b>Jira administrator notes</b>
@@ -50,7 +53,7 @@ custom_fields:
 
 ### Introduction
 
-The Create branch feature offers Jira users the ability to create a git branch directly from the Jira issue.
+The Create branch feature in Git Integration for Jira Data Center offers Jira users the ability to create a git branch directly from the Jira issue.
 
 <img src='/wp-content/uploads/gij-dev-panel-create-branch-dlg-c.png' width=603 height=302 style='display:block;margin:25px auto;max-width:100%' />
 

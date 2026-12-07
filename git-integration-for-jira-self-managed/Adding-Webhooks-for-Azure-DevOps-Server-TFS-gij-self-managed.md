@@ -1,7 +1,9 @@
 ---
 
-title: Adding Webhooks for Azure DevOps Server | TFS
-description: Create Azure DevOps Server or TFS service hooks for code pushed and pull request events so Jira reindexes your repositories right away.
+title: Azure DevOps Server (TFS) Service Hooks for Jira Data Center
+description: "Point Azure DevOps Server service hooks at the Git Integration for Jira Data Center webhook URL so code pushes and pull requests trigger a reindex."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Point Azure DevOps Server service hooks at the Git Integration for Jira Data Center webhook URL so code pushes and pull requests trigger a reindex."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "green"
     card_description: "Create Azure DevOps Server or TFS service hooks for code pushed and pull request events so Jira reindexes your repositories right away"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Point Azure DevOps Server service hooks at the Git Integration for Jira Data Center webhook URL so code pushes and pull requests trigger a reindex."
 ---
+
+On Azure DevOps Server (TFS), set up 3 separate service hooks that call the Git Integration for Jira Data Center webhook URL: **Code pushed**, **Pull request created**, and **Pull request updated**.
 
 > **Info:** Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
 > <div class='nextpara'>Supported webhook events:</div>
@@ -111,7 +116,7 @@ Configure webhook by logging in to your Azure DevOps Server/TFS account:
 
 The Git Integration for Jira app supports pull request webhooks now.
 
-You will need to have three (3) separate service hooks configuration for it to work properly. Aside from setting up the "**Code pushed**" service hook outlined above in step **5.a**, perform the same process with **_Pull request created_** and _**Pull request updated**_ for the triggers.
+You will need to have three (3) separate service hooks configuration for it to work properly. Aside from setting up the "**Code pushed**" service hook outlined in step **5.a**, perform the same process with **_Pull request created_** and _**Pull request updated**_ for the triggers.
 
 ![](/wp-content/uploads/gij-azure-devops-server-2019-req-service-hooks.png)
 

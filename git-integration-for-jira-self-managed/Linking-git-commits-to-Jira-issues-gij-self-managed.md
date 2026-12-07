@@ -1,7 +1,9 @@
 ---
 
-title: Linking git commits to Jira issues
-description: "Link Git commits to Jira issues by including the issue key in the commit message, including sub-tasks, renamed project keys and message length limits."
+title: Linking git commits to Jira Data Center issues
+description: "Git Integration for Jira Data Center links a commit to each Jira issue key in its message, including sub-task keys and old keys from before a project rename."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Git Integration for Jira Data Center links a commit to each Jira issue key in its message, including sub-task keys and old keys from before a project rename."
 product: Git Integration for Jira Data Center
 feature: Linking Commits to Issues
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "link"
     card_color: "blue"
     card_description: "Link Git commits to Jira issues by including the issue key in the commit message, including sub-tasks, renamed project keys and message length limits"
+    rank_math_description: "Git Integration for Jira Data Center links a commit to each Jira issue key in its message, including sub-task keys and old keys from before a project rename."
 ---
 
-To create a link between your Git commit and a Jira issue, developers must include the issue key into the commit comment.
+To create a link between your Git commit and a Jira issue with Git Integration for Jira Data Center, developers must include the issue key in the commit comment.
 
 <div class='embed-container embed-container--16-10'>
     <iframe width='709' height='443' src='https://fast.wistia.com/embed/iframe/7kj43knu4m?videoFoam=true' frameborder='0' allowfullscreen ></iframe>

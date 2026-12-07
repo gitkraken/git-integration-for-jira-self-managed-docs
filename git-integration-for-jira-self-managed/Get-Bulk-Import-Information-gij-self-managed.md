@@ -1,7 +1,9 @@
 ---
 
-title: Get Bulk Import Information
-description: Check the progress and status messages of a bulk import thread with the Get Bulk Import Information REST API.
+title: Get Bulk Import Information in Git Integration for Jira Data Center
+description: "Check the progress and status messages of a Git Integration for Jira Data Center bulk import thread with the Get Bulk Import Information REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Check the progress and status messages of a Git Integration for Jira Data Center bulk import thread with the Get Bulk Import Information REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Check the progress and status messages of a bulk import thread with the Get Bulk Import Information REST API"
+    rank_math_description: "Check the progress and status messages of a Git Integration for Jira Data Center bulk import thread with the Get Bulk Import Information REST API."
 ---
 
-Obtains information about the importing thread. Use the following path format to access bulk import information.
+The Get Bulk Import Information API returns the status of a Git Integration for Jira Data Center bulk import thread, including its progress messages. Use the following path format to access bulk import information.
 
 Any Jira user can perform the Getting Bulk Import Information API call.
 

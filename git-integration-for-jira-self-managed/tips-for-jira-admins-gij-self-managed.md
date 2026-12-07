@@ -1,7 +1,9 @@
 ---
 
-title: Tips for Jira Admins (Self-Managed)
+title: Tips for Jira Admins Using Git Integration for Jira Data Center
 description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
+post_date: "2022-10-20 11:22:28"
+post_excerpt: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: concept
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "gauge"
     card_color: "amber"
     card_description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira"
+    rank_math_description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
 ---
 
-Welcome, Jira administrators! In this page, you will be seeing some useful tips on how to get more productive using the Git Integration for Jira app.
+Jira administrators can reduce the load Git Integration for Jira Data Center puts on Jira with indexing and timeout strategies. Bulk Change, webhooks, the REST APIs, and tracked folders help automate repository configuration and reindexing.
 
 ## Indexing Strategies
 
@@ -71,7 +74,7 @@ We also suggest [the following article](http://blogs.atlassian.com/2014/05/handl
 
 ### Timeout Strategies
 
-This strategy will aid in the initial cloning of large repositories and repositories that have large files via Git Integration for Jira app.
+Temporarily increasing the Git operations timeout aids in the initial cloning of large repositories and repositories that have large files via the Git Integration for Jira app.
 
 1.  Go to dashboard manu Git ➜ Manage repositories ➜ **General settings**.
 2.  Set the Git operations timeout setting by temporarily increasing the value. This will give ability completely perform the initial clone of a big repository.

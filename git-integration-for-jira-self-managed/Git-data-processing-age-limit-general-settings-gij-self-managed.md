@@ -1,7 +1,9 @@
 ---
 
-title: Git data processing age limit
+title: Git data processing age limit in Jira Data Center
 description: Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts.
+post_date: "2022-09-30 07:54:44"
+post_excerpt: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts"
+    rank_math_description: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts."
 ---
+
+The **Git Data Processing Age Limit** (formerly **Max commit age**) in Git Integration for Jira Data Center sets the maximum age, in days, of the commits and pull/merge requests the app processes; older ones are skipped. The default value is 14 days.
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'>General Settings</a> configuration page.
 

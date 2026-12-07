@@ -1,7 +1,9 @@
 ---
 
-title: Jira project page
-description: "View the Git Commits tab on a Jira project page to browse commit history across the project or for a selected version, and open code diffs."
+title: Git Commits tab on the Jira Data Center project page
+description: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
 product: Git Integration for Jira Data Center
 feature: Git Commits Tab
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "View the Git Commits tab on a Jira project page to browse commit history across the project or for a selected version, and open code diffs"
+    rank_math_description: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
 ---
 
-The Project page allows you to manage project related options.
+On the Jira project page, the Git Commits tab of Git Integration for Jira Data Center shows the commit history for the whole project or for a selected version.
 
 &nbsp;
 

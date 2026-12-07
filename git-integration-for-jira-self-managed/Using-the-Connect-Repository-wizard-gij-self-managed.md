@@ -1,7 +1,9 @@
 ---
 
-title: Using the Connect Repository wizard
-description: "Connect a single git repository with the Connect wizard, including settings, HTTP(S) and SSH authentication and passphrase entry."
+title: Using the Connect Repository wizard for Jira Data Center
+description: "Connect a single git repository to Jira Data Center with the Connect wizard, including its settings, HTTP(S) or SSH authentication, and passphrase."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Connect a single git repository to Jira Data Center with the Connect wizard, including its settings, HTTP(S) or SSH authentication, and passphrase."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Connect a single git repository with the Connect wizard, including settings, HTTP(S) and SSH authentication and passphrase entry"
+    rank_math_description: "Connect a single git repository to Jira Data Center with the Connect wizard, including its settings, HTTP(S) or SSH authentication, and passphrase."
 ---
 
-This page is intended for users who are using SSH connections or those who wanted to only connect a single specific repository.
+The Connect wizard in Git Integration for Jira Data Center connects a single git repository, including repositories that use SSH connections.
 
 &nbsp;
 * * *
@@ -195,7 +198,7 @@ Enter the _**Passphrase**_ for your private key. Click **Next** to continue.
 
 > **Info:** The Git Integration for Jira app will initially try to use the keys provided by the user before using the keys from the home directory.
 
-After the above requirements are fulfilled, the wizard will:
+After the requirements are fulfilled, the wizard will:
 
 *   create a local copy of the git repository; and
 

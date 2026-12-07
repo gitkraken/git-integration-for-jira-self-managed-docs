@@ -1,7 +1,9 @@
 ---
 
-title: Repository Browser general setting
-description: "Enable or disable the Repository Browser for all users, overriding repository and integration level settings."
+title: Repository Browser general setting in Jira Data Center
+description: "A general setting turns the Repository Browser in Git Integration for Jira Data Center on or off for all users and overrides repository settings."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "A general setting turns the Repository Browser in Git Integration for Jira Data Center on or off for all users and overrides repository settings."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Enable or disable the Repository Browser for all users, overriding repository and integration level settings"
+    rank_math_description: "A general setting turns the Repository Browser in Git Integration for Jira Data Center on or off for all users and overrides repository settings."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
@@ -43,7 +46,7 @@ custom_fields:
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-repo-browser.png' alt='Repository browser setting in General settings (enabled checked)' style='margin:25px auto;max-width:100%;display:block;' />
 
-The [Repository Browser](/git-integration-for-jira-data-center/repository-browser-gij-self-managed) allows users to view git repositories of configured projects.
+In Git Integration for Jira Data Center, the [Repository Browser](/git-integration-for-jira-data-center/repository-browser-gij-self-managed) allows users to view git repositories of configured projects.
 
 The default setting is `Enabled` for new and existing Git Integration for Jira app installations. This setting is retained on restore/upgrade of the app.
 

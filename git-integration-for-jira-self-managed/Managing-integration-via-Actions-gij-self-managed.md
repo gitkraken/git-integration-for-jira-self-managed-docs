@@ -1,7 +1,9 @@
 ---
 
-title: Managing integration via Actions
-description: "Use the Actions menu to reindex, edit settings, reset the index, remove or view logs for repositories, tracked folders, integrations and GitHub Apps."
+title: Managing integrations via Actions in Jira Data Center
+description: "Use the Actions menu in Git Integration for Jira Data Center to reindex, edit, reset, remove, or view the log of a repository, integration, or GitHub App."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Use the Actions menu in Git Integration for Jira Data Center to reindex, edit, reset, remove, or view the log of a repository, integration, or GitHub App."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Use the Actions menu to reindex, edit settings, reset the index, remove or view logs for repositories, tracked folders, integrations and GitHub Apps"
+    rank_math_description: "Use the Actions menu in Git Integration for Jira Data Center to reindex, edit, reset, remove, or view the log of a repository, integration, or GitHub App."
 ---
 
-After integrating your repository or git host, a set of actions can be performed by clicking the ![](/wp-content/uploads/actions-icon.png) icon under the **Actions** column on the repository/integration configuration list.
+After integrating your repository or git host with Git Integration for Jira Data Center, a set of actions can be performed by clicking the ![](/wp-content/uploads/actions-icon.png) icon under the **Actions** column on the repository/integration configuration list.
 
 The set of functions depends on what type of integration or repository connection is selected:
 

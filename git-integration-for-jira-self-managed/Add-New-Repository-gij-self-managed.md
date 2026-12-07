@@ -1,7 +1,9 @@
 ---
 
-title: Add New Repository
-description: "Connect a new repository from the given settings with a POST call to the Repository REST API, including all request parameters and an example."
+title: Add New Repository API for Jira Data Center
+description: "Add a repository to Git Integration for Jira Data Center from a JSON body of settings with a POST call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Add a repository to Git Integration for Jira Data Center from a JSON body of settings with a POST call to the Repository REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Connect a new repository from the given settings with a POST call to the Repository REST API, including all request parameters and an example"
+    rank_math_description: "Add a repository to Git Integration for Jira Data Center from a JSON body of settings with a POST call to the Repository REST API."
 ---
 
-Creates new repository from the given settings.
+Creates a new repository in the Git Integration for Jira repository configuration from the given settings.
 
 > **Warning:** Only Jira admins can perform the Add New Repository API call.
 

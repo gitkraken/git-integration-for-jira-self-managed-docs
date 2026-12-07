@@ -1,7 +1,9 @@
 ---
 
-title: Integration webhooks
-description: Enable webhooks and use the webhook URL and secret key so remote Git hosts can trigger an immediate reindex of your repositories in Jira.
+title: Integration webhooks for reindexing in Jira Data Center
+description: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "webhook"
     card_color: "blue"
     card_description: "Enable webhooks and use the webhook URL and secret key so remote Git hosts can trigger an immediate reindex of your repositories in Jira"
+    rank_math_description: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
 ---
 
-Trigger immediate reindex of your repositories from remote systems via webhooks. For more information about this topic, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
+Trigger an immediate reindex of your repositories in Git Integration for Jira Data Center from remote systems via webhooks. For more information about this topic, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
 
 &nbsp;
 

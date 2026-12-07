@@ -1,7 +1,9 @@
 ---
 
-title: Cancel indexing
-description: Cancel a running or queued reindex from the Indexing queue viewer and learn how canceling affects initial indexing and Data Center nodes.
+title: Cancel indexing in Git Integration for Jira Data Center
+description: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
+post_date: "2023-10-19 10:06:53"
+post_excerpt: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: concept
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "refresh"
     card_color: "purple"
     card_description: "Cancel a running or queued reindex from the Indexing queue viewer and learn how canceling affects initial indexing and Data Center nodes"
+    rank_math_description: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
 ---
 
 <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.23+</b> <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 
 ### Introduction
 
-Reindexing may take a very long time to complete due to some reasons such as handling very large repositories, indexing issues, or very low system resources. This feature is introduced to allow Jira administrators to interrupt an indexing process once it has been queued or has already started.
+Jira administrators can cancel an indexing task in Git Integration for Jira Data Center once it has been queued or has already started. Reindexing may take a very long time to complete, for example with very large repositories, indexing issues, or very low system resources.
 
 > **Info:** <b>Note:</b>
 > The index data remains as is at the moment of cancellation of the reindex task.

@@ -1,7 +1,9 @@
 ---
 
-title: Exporting repository configuration via Bulk change
+title: Exporting repository configuration via Bulk change in Jira Data Center
 description: Export your Git Integration for Jira repository configuration to a TSV file with Bulk change to create a backup.
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Export your Git Integration for Jira repository configuration to a TSV file with Bulk change to create a backup."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Export your Git Integration for Jira repository configuration to a TSV file with Bulk change to create a backup"
+    rank_math_description: "Export your Git Integration for Jira repository configuration to a TSV file with Bulk change to create a backup."
 ---
 ![](/wp-content/uploads/gij-gitserver-gitcfg-bulk-change-menu-export.png)
 
@@ -40,8 +43,6 @@ The bulk export function allows Jira administrators to create a backup copy of t
 
 3.  Click **Download** to save the current configuration of your repositories to a specified location.
 
-
-For detailed instructions on importing multiple repositories into the Git Integration for Jira app configuration list, click on the _Detailed instructions_ label or go to the next topic.
 
 <br>
 <br>

@@ -1,7 +1,9 @@
 ---
 
-title: Logging FAQ
-description: "Learn how to create a Jira support zip, enable debug logging for the app and for GitHub, and find the Jira log files to send to support."
+title: Logging FAQ for Git Integration for Jira Data Center
+description: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: faq
@@ -28,10 +30,11 @@ custom_fields:
     card_color: "purple"
     card_description: "Learn how to create a Jira support zip, enable debug logging for the app and for GitHub, and find the Jira log files to send to support"
     git_hosts: ["generic", "github"]
+    rank_math_description: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
 ---
-This page contains related questions about troubleshooting using Jira logs.
+The standard Jira log holds the entries that Git Integration for Jira Data Center writes, and debug logging for the app adds more detail. Send support a Jira support zip or the Jira log files when you report a problem.
 
-Use the FAQ below to find answers to common questions.  Feel free to contact our support team via our [Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+  Feel free to contact our support team via our [Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
 
 - [How to create the support zip file?](#how-to-create-the-support-zip-file)
 - [How do I enable debug logging level for Git Integration for Jira app?](#how-do-i-enable-debug-logging-level-for-git-integration-for-jira-app)

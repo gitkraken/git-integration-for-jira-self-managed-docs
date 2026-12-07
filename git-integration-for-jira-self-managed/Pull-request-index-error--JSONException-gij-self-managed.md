@@ -1,7 +1,9 @@
 ---
 
-title: Pull request index error -- org.json.JSONException
-description: Fix pull requests that stop indexing because of a broken pull request index and org.json.JSONException by removing and rebuilding the index folder.
+title: Jira Data Center pull request index error org.json.JSONException
+description: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "red"
     card_description: "Fix pull requests that stop indexing because of a broken pull request index and org.json.JSONException by removing and rebuilding the index folder"
+    rank_math_description: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Pull requests (or merge requests in GitLab) do not index and the pull request index (pullreqsIndexInfo.json inside `jira/home/caches/indexes/plugins/jira-git-pull-requests`) is broken.
+Pull requests (or merge requests in GitLab) do not index in Git Integration for Jira Data Center, and the pull request index (pullreqsIndexInfo.json inside `jira/home/caches/indexes/plugins/jira-git-pull-requests`) is broken.
 
 **Example locations:**
 

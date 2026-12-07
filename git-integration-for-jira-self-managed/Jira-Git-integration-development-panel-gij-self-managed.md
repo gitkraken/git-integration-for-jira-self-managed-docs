@@ -1,7 +1,9 @@
 ---
 
-title: Jira Git integration development panel
-description: "Use the Git integration development panel on Jira issues to see commits, branches and pull requests, refresh Git data and compare code between branches."
+title: Git integration development panel on Jira Data Center issues
+description: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
 product: Git Integration for Jira Data Center
 feature: Development Panel
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "layout-sidebar-right"
     card_color: "blue"
     card_description: "Use the Git integration development panel on Jira issues to see commits, branches and pull requests, refresh Git data and compare code between branches"
+    rank_math_description: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
 ---
+
+On Jira Data Center issues, the Git Integration for Jira development panel links to the issue's Git commits and Git Roll Up and lets you compare code between branches.
 
 > **Info:** This page applies to Git Integration for Jira Server and Jira Data Center.
 

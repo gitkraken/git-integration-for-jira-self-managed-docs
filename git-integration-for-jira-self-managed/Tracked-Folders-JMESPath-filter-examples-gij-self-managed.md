@@ -1,7 +1,9 @@
 ---
 
-title: Tracked Folders JMESPath filter examples
-description: Use example JMESPath expressions to include or exclude tracked folder repositories by name or full path.
+title: Tracked Folders JMESPath filter examples for Jira Data Center
+description: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "filter"
     card_color: "amber"
     card_description: "Use example JMESPath expressions to include or exclude tracked folder repositories by name or full path"
+    rank_math_description: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
 ---
 
 ![](/wp-content/uploads/tracked-folder-mobile-custom3.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding tracked folders.
+An optional JMESPath filter can be configured when adding tracked folders in Git Integration for Jira Data Center.
 
 &nbsp;
 

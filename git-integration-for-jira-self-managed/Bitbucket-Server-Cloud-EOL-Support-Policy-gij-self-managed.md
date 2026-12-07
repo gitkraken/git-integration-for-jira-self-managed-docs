@@ -1,7 +1,9 @@
 ---
 
-title: Bitbucket Server/Cloud EOL Support Policy
-description: Find where Atlassian publishes end-of-life and end-of-support notices for Bitbucket Server and Bitbucket Cloud.
+title: Bitbucket Server/Cloud EOL Support Policy for Jira Data Center
+description: "Check Atlassian's end-of-support announcements for the Bitbucket Server and Bitbucket Cloud hosts you use with Git Integration for Jira Data Center."
+post_date: "2022-05-05 22:26:34"
+post_excerpt: "Check Atlassian's end-of-support announcements for the Bitbucket Server and Bitbucket Cloud hosts you use with Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Policies (EOL / SLA)
 content_type: policy
@@ -25,6 +27,7 @@ custom_fields:
     nav_parent: "git-services-support-page"
     page_type: "content"
     git_hosts: ["bitbucket-data-center", "bitbucket"]
+    rank_math_description: "Check Atlassian's end-of-support announcements for the Bitbucket Server and Bitbucket Cloud hosts you use with Git Integration for Jira Data Center."
 ---
 
 ## Bitbucket Server

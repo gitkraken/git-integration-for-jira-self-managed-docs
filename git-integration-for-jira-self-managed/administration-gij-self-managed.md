@@ -1,7 +1,9 @@
 ---
 
-title: Administration
+title: Administering Git Integration for Jira Data Center
 description: "Find administration articles for Git Integration for Jira Data Center, from general settings and scheduling jobs to upgrades and migrations."
+post_date: "2023-04-16 09:52:40"
+post_excerpt: "Find administration articles for Git Integration for Jira Data Center, from general settings and scheduling jobs to upgrades and migrations."
 product: Git Integration for Jira Data Center
 feature: Documentation Overview
 content_type: overview
@@ -24,9 +26,10 @@ custom_fields:
     nav_order: 100
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "Find administration articles for Git Integration for Jira Data Center, from general settings and scheduling jobs to upgrades and migrations."
 ---
 
-On this page are relevant articles targeted for administrators.
+Administration articles for Git Integration for Jira Data Center cover general settings, recommended Jira memory settings, scheduling jobs, plugin data storage, the indexing queue, and Jira upgrades and migrations.
 
 ---
 

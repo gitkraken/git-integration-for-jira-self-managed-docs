@@ -1,7 +1,9 @@
 ---
 
-title: Webhooks GitHub Organization Support
-description: Configure one webhook at the GitHub organization level so push and pull request events from every repository trigger reindexing.
+title: Using GitHub Organization Webhooks with Jira Data Center
+description: "Set up one GitHub organization webhook with the Pushes and Pull requests events instead of a webhook per repository for Git Integration for Jira Data Center."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Set up one GitHub organization webhook with the Pushes and Pull requests events instead of a webhook per repository for Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -28,8 +30,9 @@ custom_fields:
     card_color: "green"
     card_description: "Configure one webhook at the GitHub organization level so push and pull request events from every repository trigger reindexing"
     git_hosts: ["github"]
+    rank_math_description: "Set up one GitHub organization webhook with the Pushes and Pull requests events instead of a webhook per repository for Git Integration for Jira Data Center."
 ---
-The GitHub Organization webhooks is now supported.  Rather than creating a webhook for each repository manually, configure the webhook at the GitHub Organization level to automatically register webhook for each repository.
+Instead of creating a webhook for each repository manually, configure a single webhook for Git Integration for Jira Data Center at the GitHub organization level. The organization webhook automatically registers a webhook for each repository.
 
 ![](/wp-content/uploads/gij-gitserver-github-org-webhooks-cfg.png)
 

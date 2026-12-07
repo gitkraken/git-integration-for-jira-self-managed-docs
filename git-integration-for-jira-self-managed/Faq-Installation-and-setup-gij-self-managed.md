@@ -1,7 +1,9 @@
 ---
 
-title: Installation and setup FAQ
+title: Installation and setup FAQ for Git Integration for Jira Data Center
 description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
+post_date: "2022-06-11 13:57:28"
+post_excerpt: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
 product: Git Integration for Jira Data Center
 feature: Installation
 content_type: faq
@@ -27,10 +29,11 @@ custom_fields:
     card_icon: "download"
     card_color: "purple"
     card_description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses"
+    rank_math_description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
 ---
-This page contains solutions related to Git Integration for JIRA app installation.
+With Atlassian Marketplace, you install Git Integration for Jira Data Center from inside Jira using your browser, with no files to copy on the server. For the most common setups, you also need the URL of your Git server and credentials to access it.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
 
 - [Does it take long to install?](#does-it-take-long-to-install)
 - [I don't know Git — what will I need to install the app/add-on?](#i-dont-know-git--what-will-i-need-to-install-the-appadd-on)

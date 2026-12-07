@@ -1,7 +1,9 @@
 ---
 
-title: Adding and associating SSH keys
-description: "Associate an SSH key with specific repositories, reuse one key across several repositories, and set keys up for custom git servers."
+title: Adding and associating SSH keys in Jira Data Center
+description: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Associate an SSH key with specific repositories, reuse one key across several repositories, and set keys up for custom git servers"
+    rank_math_description: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
 ---
 
 <div class='embed-container embed-container--16-10'>
@@ -39,7 +42,7 @@ custom_fields:
 
 &nbsp;
 
-Limit the usage of the SSH key by associating them to selected repositories. Strictly map SSH keys to repositories via SSH Actions menu.
+Limit the usage of an SSH key in Git Integration for Jira Data Center by associating it with selected repositories. Strictly map SSH keys to repositories via SSH Actions menu.
 
 1.  On the SSH Keys page, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Associations** for the selected SSH key.
 

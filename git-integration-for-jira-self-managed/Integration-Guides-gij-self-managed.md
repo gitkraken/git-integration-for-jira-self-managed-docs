@@ -1,7 +1,9 @@
 ---
 
-title: Integration Guides
-description: "Find the integration guide for your Git host, from GitHub and GitLab to Azure DevOps, AWS CodeCommit, Gerrit, Bitbucket Server and Bonobo."
+title: Integration Guides for Git Hosts in Jira Data Center
+description: "Pick the Git Integration for Jira Data Center guide for your git host, from GitHub and GitLab to Azure DevOps, AWS CodeCommit, Gerrit, and Bitbucket Server."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Pick the Git Integration for Jira Data Center guide for your git host, from GitHub and GitLab to Azure DevOps, AWS CodeCommit, Gerrit, and Bitbucket Server."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: overview
@@ -28,11 +30,12 @@ custom_fields:
     home_order: 20
     card_description: "All about setting up and using Git Integration for Jira with your preffered git provider"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server", "aws-codecommit", "gerrit", "bitbucket-data-center", "bonobo", "windows-network-share"]
+    rank_math_description: "Pick the Git Integration for Jira Data Center guide for your git host, from GitHub and GitLab to Azure DevOps, AWS CodeCommit, Gerrit, and Bitbucket Server."
 ---
 
-Welcome to the Git Integration for Jira app reference page index for topics about integration of git repositories to Jira Data Center.
+Each git host has its own guide to connecting it to Git Integration for Jira Data Center, including GitLab, GitHub, Azure DevOps, AWS CodeCommit, Gerrit, and Bitbucket Server.
 
-On this page, you will find the list of integration guides for specific git hosts. For general Jira git integration, see our **[Integration basics](/git-integration-for-jira-data-center/integration-basics-gij-self-managed)** to get you more familiar with integration, viewing commits inside Jira, smart commits, and many more.
+For general Jira git integration, see our **[Integration basics](/git-integration-for-jira-data-center/integration-basics-gij-self-managed)** to get you more familiar with integration, viewing commits inside Jira, smart commits, and many more.
 
 <br>
 

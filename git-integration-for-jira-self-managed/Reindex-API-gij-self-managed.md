@@ -1,7 +1,9 @@
 ---
 
-title: Reindex API
-description: Find the Reindex REST API endpoints for starting a reindex and tracking reindex progress.
+title: Git Integration for Jira Data Center Reindex API
+description: "The Reindex REST API in Git Integration for Jira Data Center has 2 endpoints, a POST that starts a reindex and a GET that tracks its progress."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "The Reindex REST API in Git Integration for Jira Data Center has 2 endpoints, a POST that starts a reindex and a GET that tracks its progress."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Find the Reindex REST API endpoints for starting a reindex and tracking reindex progress"
+    rank_math_description: "The Reindex REST API in Git Integration for Jira Data Center has 2 endpoints, a POST that starts a reindex and a GET that tracks its progress."
 ---
 
-Call the Reindex REST API to have more control on indexing.
+Call the Reindex REST API of Git Integration for Jira Data Center to start a repository reindex and track its progress.
 
 ---
 

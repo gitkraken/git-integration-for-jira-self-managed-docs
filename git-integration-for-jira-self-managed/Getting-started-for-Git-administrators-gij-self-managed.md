@@ -1,7 +1,9 @@
 ---
 
-title: Getting started for Git administrators
-description: "Learn what a Git administrator must provide so Jira can clone and pull repositories over HTTP(S), SSH, Git protocol, local paths or network shares."
+title: Getting started for Git administrators with Jira Data Center
+description: "Give Git Integration for Jira Data Center access to your Git server over HTTP(S), SSH, Git protocol, a local path, or a network share."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Give Git Integration for Jira Data Center access to your Git server over HTTP(S), SSH, Git protocol, a local path, or a network share."
 product: Git Integration for Jira Data Center
 feature: Getting Started
 content_type: overview
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "rocket"
     card_color: "blue"
     card_description: "Learn what a Git administrator must provide so Jira can clone and pull repositories over HTTP(S), SSH, Git protocol, local paths or network shares"
+    rank_math_description: "Give Git Integration for Jira Data Center access to your Git server over HTTP(S), SSH, Git protocol, a local path, or a network share."
 ---
+
+Git Integration for Jira Data Center clones and pulls from your Git repositories like a regular Git client, so the Jira administrator needs access to your Git server. What you send the Jira administrator depends on how the repositories are reached: HTTP/HTTPS, SSH, Git protocol, a local path, or a network share.
 
 <img src='/wp-content/uploads/gij-docs-introduction-bbb-overview_708.png' style='margin:25px auto;max-width:100%;display:block;' />
 
@@ -37,7 +42,7 @@ custom_fields:
 
 ### Welcome Git Admin!
 
-You are probably reading this page because a Jira administrator has requested access to the Git server. The Jira administrator has installed the Git Integration for Jira app.
+A Jira administrator has installed the Git Integration for Jira app and has requested access to the Git server.
 
 ### What is the Git Integration for Jira app?
 

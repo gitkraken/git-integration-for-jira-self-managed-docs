@@ -1,7 +1,9 @@
 ---
 
-title: Removing SSH keys
-description: Delete an SSH key from the app configuration and learn what happens to repositories that referenced it.
+title: Removing SSH keys from Git Integration for Jira Data Center
+description: "Delete an SSH key in Git Integration for Jira Data Center to replace it, which also removes the key's repository references."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Delete an SSH key in Git Integration for Jira Data Center to replace it, which also removes the key's repository references."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Delete an SSH key from the app configuration and learn what happens to repositories that referenced it"
+    rank_math_description: "Delete an SSH key in Git Integration for Jira Data Center to replace it, which also removes the key's repository references."
 ---
 
-SSH keys cannot be modified or updated. To change the keys, remove and add them again.
+SSH keys in Git Integration for Jira Data Center cannot be modified or updated. To change the keys, remove and add them again.
 
 To delete the SSH key from the app configuration, click Actions ➜ **Delete**.
 

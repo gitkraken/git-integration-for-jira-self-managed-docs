@@ -1,7 +1,9 @@
 ---
 
-title: Data Center and Server Home
-description: Your source for Git Integration for Jira Data Center and Server documentation
+title: Git Integration for Jira Data Center Home
+description: "Find the Git Integration for Jira Data Center getting started and installation videos, and reach GitKraken support or the Slack community."
+post_date: "2022-06-14 16:42:07"
+post_excerpt: "Find the Git Integration for Jira Data Center getting started and installation videos, and reach GitKraken support or the Slack community."
 product: Git Integration for Jira Data Center
 feature: Home
 content_type: home
@@ -24,11 +26,10 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Find the Git Integration for Jira Data Center getting started and installation videos, and reach GitKraken support or the Slack community."
 ---
 
-Everything you need to know about Git Integration for Jira on Data Center and Server.
-
-Check out the introduction video and links below to get started with Git Integration for Jira app. Use the left navigation to explore further.
+Get started with Git Integration for Jira Data Center from the introduction and installation videos, and use the left navigation to find each topic.
 
 > **Info:** Looking for information on the Cloud version? <a href='/git-integration-for-jira-cloud/git-integration-for-jira-home-gij-cloud'>Click here</a>
 
@@ -43,7 +44,7 @@ Check out the introduction video and links below to get started with Git Integra
 </div>
 
 <div style='margin-top: 20px;'>
-    Direct links to the above <a href='https://gitkraken.wistia.com/medias/8c0iq4hwdt'>Getting started</a> video as well as <a href='https://gitkraken.wistia.com/medias/lr0jp6ntfd'>Installation</a> video.
+    Direct links to the <a href='https://gitkraken.wistia.com/medias/8c0iq4hwdt'>Getting started</a> video as well as <a href='https://gitkraken.wistia.com/medias/lr0jp6ntfd'>Installation</a> video.
 </div>
 
 &nbsp;

@@ -1,7 +1,9 @@
 ---
 
-title: Git roll up issue tab - General settings
-description: "Choose whether the Git roll up tab appears on Jira issues for all projects, selected projects or none in General settings."
+title: Git roll up issue tab setting for Jira Data Center
+description: "Choose whether Git Integration for Jira Data Center shows the Git roll up tab on Jira issues for all projects, selected projects, or none."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose whether Git Integration for Jira Data Center shows the Git roll up tab on Jira issues for all projects, selected projects, or none."
 product: Git Integration for Jira Data Center
 feature: Git Roll Up Tab
 content_type: reference
@@ -17,12 +19,13 @@ llms_include: false
 tags: [general settings, git roll up tab, issue tab, project visibility]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Choose whether Git Integration for Jira Data Center shows the Git roll up tab on Jira issues for all projects, selected projects, or none."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting affects how the information is displayed in the **Git roll up** tab on the Jira issue.
+The Git roll up issue tab setting in Git Integration for Jira Data Center controls whether the **Git roll up** tab appears on the Jira issue screen, and for which projects.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-git-rollup-issue-tab.png' style='margin:25px auto;max-width:100%;display:block;' />
 

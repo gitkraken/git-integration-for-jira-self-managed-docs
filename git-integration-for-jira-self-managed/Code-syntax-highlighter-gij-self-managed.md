@@ -1,7 +1,9 @@
 ---
 
-title: Jira issue page - Code syntax highlighter
-description: See which file extensions get syntax highlighting in the code diff dialog and which browsers are supported for the feature.
+title: Code syntax highlighter in Git Integration for Jira Data Center
+description: "The code diff dialog in Git Integration for Jira Data Center applies syntax highlighting by file extension, with no language auto-detection."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "The code diff dialog in Git Integration for Jira Data Center applies syntax highlighting by file extension, with no language auto-detection."
 product: Git Integration for Jira Data Center
 feature: Code Diff Viewing
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "file-diff"
     card_color: "blue"
     card_description: "See which file extensions get syntax highlighting in the code diff dialog and which browsers are supported for the feature"
+    rank_math_description: "The code diff dialog in Git Integration for Jira Data Center applies syntax highlighting by file extension, with no language auto-detection."
 ---
 
-The code diff dialog view has been improved. The Git Integration for Jira app uses the correct syntax highlighting when viewing the code diff of the file based on its file extension:
+The Git Integration for Jira app uses the correct syntax highlighting when viewing the code diff of the file based on its file extension:
 
 | File Extension | Language ID |
 | :--- | :--- |

@@ -1,7 +1,9 @@
 ---
 
-title: Branches (Development panel)
-description: "See branches linked to a Jira issue in the development panel, create or delete branches, set up a user PAT and read ahead and behind commit counts."
+title: Branches in the Git Integration for Jira Data Center development panel
+description: "When a branch name or unmerged commit mentions an issue key, Git Integration for Jira Data Center lists the branch in that Jira issue's developer panel."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "When a branch name or unmerged commit mentions an issue key, Git Integration for Jira Data Center lists the branch in that Jira issue's developer panel."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: how-to
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "See branches linked to a Jira issue in the development panel, create or delete branches, set up a user PAT and read ahead and behind commit counts"
     git_hosts: ["generic", "github", "gitlab"]
+    rank_math_description: "When a branch name or unmerged commit mentions an issue key, Git Integration for Jira Data Center lists the branch in that Jira issue's developer panel."
 ---
 
-The **Branches** section lists the branches names, linking the selected branch to view via the Repository Browser.
+The **Branches** section of the Git Integration for Jira Data Center developer panel lists the unmerged branches linked to a Jira issue, with links to each branch in the Repository Browser.
 
 The branch is displayed on the developer panel and is also associated to the mentioned Jira issue by fulfilling one of the following conditions:
 

@@ -1,7 +1,9 @@
 ---
 
-title: General settings - Improving Jira performance
-description: "Improve Jira performance with General settings for Git tags, diff size limits, JQL search, smart commits, commit emails and the Git activity stream."
+title: General settings for improving Jira Data Center performance
+description: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "gauge"
     card_color: "blue"
     card_description: "Improve Jira performance with General settings for Git tags, diff size limits, JQL search, smart commits, commit emails and the Git activity stream"
+    rank_math_description: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
 ---
+
+Some General settings in Git Integration for Jira Data Center can affect Jira performance. Turning off Git tags, JQL search, commit notification emails, and the Git activity stream improves performance, and so does keeping the diff size limit low.
 
 &nbsp;
 * * *

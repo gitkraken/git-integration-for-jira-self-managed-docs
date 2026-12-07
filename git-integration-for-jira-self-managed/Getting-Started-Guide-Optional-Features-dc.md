@@ -1,7 +1,9 @@
 ---
 
-title: Optional Features and Add-on Extensions
-description: "Explore optional Git Integration for Jira features and free add-ons, including Jira Automation triggers and the Team Insights for Jira extension."
+title: Optional Features and Add-on Extensions for Jira Data Center
+description: "Use Git Integration for Jira Data Center triggers in Jira Automation rules and add the free Team Insights for Jira extension after your base setup."
+post_date: "2024-08-06 17:50:31"
+post_excerpt: "Use Git Integration for Jira Data Center triggers in Jira Automation rules and add the free Team Insights for Jira extension after your base setup."
 product: Git Integration for Jira Data Center
 feature: Getting Started
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "rocket"
     card_color: "purple"
     card_description: "Explore optional Git Integration for Jira features and free add-ons, including Jira Automation triggers and the Team Insights for Jira extension"
+    rank_math_description: "Use Git Integration for Jira Data Center triggers in Jira Automation rules and add the free Team Insights for Jira extension after your base setup."
 ---
 
-Congratulations! You have now successfully completed your base GIJ configuration.! The following features and free add-on extension applications are not necessary for the operation of GIJ, but do provide additional value on top of the base functionality, so we recommend that you explore them.
+Git Integration for Jira Data Center provides triggers for Jira Automation and works alongside Team Insights for Jira, a free add-on extension. Neither is needed for the base configuration.
 
 We have created an [End User Guide](https://help.gitkraken.com/git-integration-for-jira-cloud/End-User-Guide-dc.md/) that you can provide to your users.
 

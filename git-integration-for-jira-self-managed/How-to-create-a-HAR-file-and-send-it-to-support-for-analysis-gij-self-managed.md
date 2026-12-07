@@ -1,7 +1,9 @@
 ---
 
-title: How to create a HAR file and send it to support for analysis
-description: Capture a HAR file in Google Chrome when an error appears and send it to GitKraken support for analysis.
+title: Create a HAR file for Git Integration for Jira Data Center support
+description: "Capture a HAR file in Google Chrome when Git Integration for Jira Data Center shows an error, and send it to GitKraken support for analysis."
+post_date: "2023-03-04 11:31:22"
+post_excerpt: "Capture a HAR file in Google Chrome when Git Integration for Jira Data Center shows an error, and send it to GitKraken support for analysis."
 product: Git Integration for Jira Data Center
 feature: Support
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "lifebuoy"
     card_color: "amber"
     card_description: "Capture a HAR file in Google Chrome when an error appears and send it to GitKraken support for analysis"
+    rank_math_description: "Capture a HAR file in Google Chrome when Git Integration for Jira Data Center shows an error, and send it to GitKraken support for analysis."
 ---
 
-HAR (HTTP Archive) is basically a JSON file which is exported from a captured data used by several HTTP session tools. We use this file to analyze report data and debugging errors. This way, we may be able to reproduce your issue from our side. We ensure that all the data sent to us will only be used within our scope.
+When Git Integration for Jira Data Center shows an error in your browser, you can send our support team a HAR (HTTP Archive) file, the JSON format several HTTP session tools use to export captured data. We use this file to analyze report data and debugging errors. This way, we may be able to reproduce your issue from our side. We ensure that all the data sent to us will only be used within our scope.
 
-This guide covers related issue such as the unknown error example below:
+A HAR file helps with errors such as the unknown error example below:
 
 <img src='/wp-content/uploads/gij-jira-instance-error-git-manager.png' style='margin:25px auto 40px auto;display:block;' />
 

@@ -1,7 +1,9 @@
 ---
 
-title: Repository Browser
-description: "Browse Git repositories, branches, files and latest commits from Jira with the Repository Browser, available to users with View Development Tools permission."
+title: Git Integration for Jira Data Center Repository Browser
+description: "Browse Git repositories, branches, files, and latest commits in Jira Data Center with the Repository Browser, which needs View Development Tools permission."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Browse Git repositories, branches, files, and latest commits in Jira Data Center with the Repository Browser, which needs View Development Tools permission."
 product: Git Integration for Jira Data Center
 feature: Repository Browser
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "folder-open"
     card_color: "blue"
     card_description: "Browse Git repositories, branches, files and latest commits from Jira with the Repository Browser, available to users with View Development Tools permission"
+    rank_math_description: "Browse Git repositories, branches, files, and latest commits in Jira Data Center with the Repository Browser, which needs View Development Tools permission."
 ---
 
-The **Repository Browser** allows users to view git repositories of configured projects via the **Git** menu on the Jira dashboard or on the **Applications** sidebar.
+The **Repository Browser** in Git Integration for Jira Data Center allows users to view git repositories of configured projects via the **Git** menu on the Jira dashboard or on the **Applications** sidebar.
 
 &nbsp;
 

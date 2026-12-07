@@ -1,7 +1,9 @@
 ---
 
-title: Tracked Folders
-description: "Import Git repositories from a local path on the Jira server with tracked folders, including folder depth, JMESPath filters and NFS setup."
+title: Integrating Tracked Folders with Jira Data Center
+description: "Set up a tracked folder in Git Integration for Jira Data Center, with folder depth for GitLab hashed storage and NFS access to GitLab repositories."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Set up a tracked folder in Git Integration for Jira Data Center, with folder depth for GitLab hashed storage and NFS access to GitLab repositories."
 product: Git Integration for Jira Data Center
 feature: Tracked Folders
 content_type: integration
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "folder-search"
     card_color: "green"
     card_description: "Import Git repositories from a local path on the Jira server with tracked folders, including folder depth, JMESPath filters and NFS setup"
+    rank_math_description: "Set up a tracked folder in Git Integration for Jira Data Center, with folder depth for GitLab hashed storage and NFS access to GitLab repositories."
 ---
 
 <!-- integration guide -->
@@ -37,7 +40,7 @@ custom_fields:
 
 ## Integrate Tracked Folders with Jira Data Center
 
-Quickly learn how to connect Tracked Folders via Git Integration for Jira Data Center app.
+Instead of cloning repositories, a tracked folder in Git Integration for Jira Data Center indexes the commits and branches of the git repositories it finds under a local path on the Jira server.
 
 &nbsp;
 * * *
@@ -61,7 +64,7 @@ Quickly learn how to connect Tracked Folders via Git Integration for Jira Data C
 
 ### Introduction
 
-This feature scans a locally accessible path for cloned Git repositories and automatically imports those Git repository references into Jira. A repository group called <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>FOLDER</b> is added into the Git Integration for Jira app repository settings.
+The tracked folder feature scans a locally accessible path for cloned Git repositories and automatically imports those Git repository references into Jira. A repository group called <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>FOLDER</b> is added into the Git Integration for Jira app repository settings.
 
 &nbsp;
 
@@ -91,7 +94,7 @@ To add repositories via Tracked Folders:
 
     *   Enter the **Tracked folder location** in the required field. For this feature, a local path to the git repository residing on the same server as Jira is required. For example: `/home/ec2-user/repositories/*`.
 
-    *   Set the **Folder Depth** according to your organization’s requirements. For more information on this feature, see the [Folder Depth section](#folder-depth-setting) below.
+    *   Set the **Folder Depth** according to your organization’s requirements. For more information on this feature, see the [Folder Depth section](#folder-depth-setting).
 
     *   <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>OPTIONAL</b> Expand the <b>Advanced</b> twisty to set the <b>JMESPath</b> options (see <a href='#jmespath-filter-setting'>more details below</a>) to filter connected repositories to Jira.
 
@@ -129,7 +132,7 @@ See <a href='https://docs.gitlab.com/ee/administration/repository_storage_paths.
 
 ### JMESPath filter setting
 
-This optional setting is a filter on how repositories are listed and displayed.
+The JMESPath filter is an optional setting that filters how repositories are listed and displayed.
 
 The following examples of JMESPath filters work for any tracked folder integration including GitLab hashed storage folders (Connect to Git Repository ➜ _**Add tracked folder**_):
 

@@ -1,7 +1,9 @@
 ---
 
-title: Migration to another server
+title: Migration to another server with Git Integration for Jira Data Center
 description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
+post_date: "2022-09-08 17:13:15"
+post_excerpt: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
 product: Git Integration for Jira Data Center
 feature: Upgrades and Migration
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "arrow-big-up-lines"
     card_color: "amber"
     card_description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide"
+    rank_math_description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
 ---
 
 <!-- ADMINISTRATION -->
 
-The following instructions are for migrations of Jira to a different server. See [Upgrades and migrations within same server](/git-integration-for-jira-data-center/upgrades-and-migrations-within-same-server-gij-self-managed) instructions for in-place upgrades or migrations.
+To migrate Jira with Git Integration for Jira Data Center to a different server, upgrade the app first, follow Atlassian's migration instructions, and then check that your repositories index properly. See [Upgrades and migrations within same server](/git-integration-for-jira-data-center/upgrades-and-migrations-within-same-server-gij-self-managed) instructions for in-place upgrades or migrations.
 
 
 > **Info:** We strongly recommend performing your migration in a test environment first. Do not migrate your production Jira server application until you are satisfied that your test environment upgrade is successful.

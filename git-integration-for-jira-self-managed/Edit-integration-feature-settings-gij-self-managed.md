@@ -1,7 +1,9 @@
 ---
 
-title: Edit integration feature settings
-description: "Change an integration's feature settings: Repository Browser, tags, Require User PAT, project permissions, diffs, smart commits and notification emails."
+title: Edit integration feature settings for Jira Data Center
+description: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Change an integration's feature settings: Repository Browser, tags, Require User PAT, project permissions, diffs, smart commits and notification emails"
+    rank_math_description: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
 ---
 
-Clicking <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ **Edit integration feature settings** opens the configuration page for integration features settings such as repository browser, requiring user PAT, project permissions and more.
+Clicking <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ **Edit integration feature settings** opens the Git Integration for Jira Data Center configuration page for integration feature settings such as repository browser, requiring user PAT, project permissions, and more.
 
 ![](/wp-content/uploads/gij-gitcfg-actions-edit-feature-conn-cfg.png)
 

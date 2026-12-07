@@ -1,7 +1,9 @@
 ---
 
-title: Per Node Repository Indexing - General setting
+title: Per Node Repository Indexing in Jira Data Center
 description: Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic."
 product: Git Integration for Jira Data Center
 feature: Data Center Clustering
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "server-2"
     card_color: "amber"
     card_description: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic"
+    rank_math_description: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>NEW FEATURE</b>

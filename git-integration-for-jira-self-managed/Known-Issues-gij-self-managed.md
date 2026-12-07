@@ -1,7 +1,9 @@
 ---
 
-title: Known Issues
+title: Git Integration for Jira Data Center Known Issues
 description: "Review known issues and workarounds in Git Integration for Jira Data Center, such as the 2GB object limit, JQL limits, indexing cancellation and host limits."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Review known issues and workarounds in Git Integration for Jira Data Center, such as the 2GB object limit, JQL limits, indexing cancellation and host limits."
 product: Git Integration for Jira Data Center
 feature: Known Issues
 content_type: reference
@@ -27,11 +29,10 @@ custom_fields:
     home_group: "links"
     home_order: 60
     card_description: "Problems that are known to occur with some configurations and their accompanying workarounds"
+    rank_math_description: "Review known issues and workarounds in Git Integration for Jira Data Center, such as the 2GB object limit, JQL limits, indexing cancellation and host limits."
 ---
 
-The Git Integration for Jira app is packed with features that makes Jira administrators and developers happy. However, with different hardware configurations out there, these great features can also become burdened by issues.
-
-Below are the Git Integration app known issues and workarounds:
+Git Integration for Jira Data Center has the following known issues and workarounds:
 - [2GB Object Git Repositories Storage Limit](#2gb-object-git-repositories-storage-limit)
 - [Surpassing JQL 65K Jira Issues Searching Limitation](#surpassing-jql-65k-jira-issues-searching-limitation)
 - [Commits Relating Only to Tags are Not Displayed](#commits-relating-only-to-tags-are-not-displayed)

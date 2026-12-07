@@ -1,7 +1,9 @@
 ---
 
-title: Server-side Hook
-description: Install a pre-receive server-side hook that rejects pushes whose commit messages do not reference a valid Jira issue key.
+title: Pre-receive Server-side Hook for Jira Data Center
+description: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
 product: Git Integration for Jira Data Center
 feature: Server-side Hooks
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "server"
     card_color: "green"
     card_description: "Install a pre-receive server-side hook that rejects pushes whose commit messages do not reference a valid Jira issue key"
+    rank_math_description: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
 ---
 
-In addition to the commit-msg hook, you can use server-side hooks to apply policies for your project.  The server runs these scripts before and after the push.  The server-side hook, like commit-msg hook, requires Python to be installed.
+In addition to the commit-msg hook, Git Integration for Jira Data Center users can use server-side hooks to apply policies for their projects.  The server runs these scripts before and after the push.  The server-side hook, like commit-msg hook, requires Python to be installed.
 
 In Linux and OSX, hook scripts must have executable permissions in the file system.
 

@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class IntegrationRequest
-description: "IntegrationRequest, the object holding integration properties and settings for creating or updating integrations through the ScriptRunner API."
+description: "IntegrationRequest holds the settings a ScriptRunner script passes to create or update an integration in Git Integration for Jira Data Center."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "IntegrationRequest holds the settings a ScriptRunner script passes to create or update an integration in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "IntegrationRequest, the object holding integration properties and settings for creating or updating integrations through the ScriptRunner API"
+    rank_math_description: "IntegrationRequest holds the settings a ScriptRunner script passes to create or update an integration in Git Integration for Jira Data Center."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.integration](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [IntegrationRequest](#) (This page)
 
-This is a POJO object containing an integration properties/settings.
+IntegrationRequest is a POJO that holds the properties and settings of an integration for `GIJFacade.createIntegration()` and `GIJFacade.updateIntegration()` in Git Integration for Jira Data Center.
 
 
 ## Summary

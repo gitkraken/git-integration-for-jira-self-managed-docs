@@ -1,7 +1,9 @@
 ---
 
-title: Git Integration + Jira Automation - Advanced examples
+title: Advanced Git trigger examples for Jira Automation in Jira Data Center
 description: "See screenshot examples of advanced Jira Automation rules that use Git Integration branch, commit and pull request triggers."
+post_date: "2022-06-21 16:00:18"
+post_excerpt: "See screenshot examples of advanced Jira Automation rules that use Git Integration branch, commit and pull request triggers."
 product: Git Integration for Jira Data Center
 feature: Jira Automation
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "robot"
     card_color: "purple"
     card_description: "See screenshot examples of advanced Jira Automation rules that use Git Integration branch, commit and pull request triggers"
+    rank_math_description: "See screenshot examples of advanced Jira Automation rules that use Git Integration branch, commit and pull request triggers."
 ---
+
+The examples below are advanced Jira Automation rules built on Git Integration for Jira Data Center branch, commit, and pull request triggers, some with branch or issue conditions.
 
 [Git Integration + Jira Automation (Jira Server \| DC)](/git-integration-for-jira-data-center/git-integration-plus-jira-automation-gij-self-managed/) \> Advanced examples
 

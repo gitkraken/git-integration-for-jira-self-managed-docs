@@ -1,7 +1,9 @@
 ---
 
-title: Using the Repository Browser (Integration basics)
-description: "Open the Repository Browser from the Git menu to explore connected repository contents, and enable or disable it per repository."
+title: Using the Repository Browser in Jira Data Center
+description: "Open the Repository Browser from the Git menu in Jira Data Center to explore connected repository contents, and enable or disable it per repository."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Open the Repository Browser from the Git menu in Jira Data Center to explore connected repository contents, and enable or disable it per repository."
 product: Git Integration for Jira Data Center
 feature: Repository Browser
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "folder-open"
     card_color: "green"
     card_description: "Open the Repository Browser from the Git menu to explore connected repository contents, and enable or disable it per repository"
+    rank_math_description: "Open the Repository Browser from the Git menu in Jira Data Center to explore connected repository contents, and enable or disable it per repository."
 ---
 
-The Repository Browser permits users to explore the repository similar to browsing a folder in Finder or Windows Explorer.
+The Repository Browser in Git Integration for Jira Data Center permits users to explore the repository similar to browsing a folder in Finder or Windows Explorer.
 
 Go to the **Git** menu in Jira then select **Repository browser** (_or specific repository if it appears in the **Git** menu._)
 

@@ -1,7 +1,9 @@
 ---
 
-title: Plugin Data Storage
+title: Git Integration for Jira Data Center Plugin Data Storage
 description: "Look up the database tables Git Integration for Jira creates and what each one stores, including deprecated pull request tables."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Look up the database tables Git Integration for Jira creates and what each one stores, including deprecated pull request tables."
 product: Git Integration for Jira Data Center
 feature: Plugin Data Storage
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "database-cog"
     card_color: "amber"
     card_description: "Look up the database tables Git Integration for Jira creates and what each one stores, including deprecated pull request tables"
+    rank_math_description: "Look up the database tables Git Integration for Jira creates and what each one stores, including deprecated pull request tables."
 ---
 
 The list of database tables for Git Integration for Jira app can be accessed at ![](/wp-content/uploads/actions-icon.png) Jira Administration ➜ System ➜ (sidebar) Advanced ➜ **Plugin Data Storage**.

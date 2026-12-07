@@ -1,7 +1,9 @@
 ---
 
-title: SSH keys configuration
+title: SSH keys configuration in Git Integration for Jira Data Center
 description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations"
+    rank_math_description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
 ---
 
-Manage and associate SSH keys to connected git repositories via the **SSH Keys** in Git Integration for Jira Server app repository configuration page.
+Manage and associate SSH keys to connected git repositories via the **SSH Keys** page in the Git Integration for Jira Data Center repository configuration.
 
 ![](/wp-content/uploads/gij-add-ssh-and-associate-keys.png)
 

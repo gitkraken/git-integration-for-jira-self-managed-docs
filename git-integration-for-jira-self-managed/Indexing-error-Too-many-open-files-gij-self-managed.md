@@ -1,7 +1,9 @@
 ---
 
-title: Indexing error - Too many open files
-description: Fix repositories that stop indexing with Too many open files errors by increasing the number of file handles available to Jira.
+title: "\"Too many open files\" indexing error in Jira Data Center"
+description: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "refresh"
     card_color: "red"
     card_description: "Fix repositories that stop indexing with Too many open files errors by increasing the number of file handles available to Jira"
+    rank_math_description: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Repository is not indexing and errors in Jira logs point to "Too many open files".
+A repository is not indexing in Git Integration for Jira Data Center, and errors in Jira logs point to "Too many open files".
 
 &nbsp;
 

@@ -1,7 +1,9 @@
 ---
 
-title: Tags API
-description: "Get the latest Git tags associated with a Jira issue, per repository, with the Tags REST API."
+title: Tags REST API for Git Integration for Jira Data Center
+description: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the latest Git tags associated with a Jira issue, per repository, with the Tags REST API"
+    rank_math_description: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
 ---
 
-The Tag REST API returns several latest tags for the issue.  Tags are sorted in chronological order from newest to oldest.
+The Tag REST API in Git Integration for Jira Data Center returns several latest tags for the issue.  Tags are sorted in chronological order from newest to oldest.
 
 > **Warning:** To perform the Tag API call, the Jira user must have the permission to <b>read</b> the requested issue.
 

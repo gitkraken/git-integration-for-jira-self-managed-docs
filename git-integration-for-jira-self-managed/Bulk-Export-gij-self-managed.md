@@ -1,7 +1,9 @@
 ---
 
-title: Bulk Export API
-description: Export the app repository configuration to a TSV file with the Bulk Export REST API and edit the file using the column reference.
+title: Bulk Export API for Git Integration for Jira Data Center
+description: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Export the app repository configuration to a TSV file with the Bulk Export REST API and edit the file using the column reference"
+    rank_math_description: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
 ---
 
-The API returns a file with the plugin configuration.
+The Bulk Export API returns a TSV file with the Git Integration for Jira Data Center repository configuration.
 
 Only Jira admins can perform the Bulk Export API call.
 
@@ -103,7 +106,7 @@ Edit the TSV file by referring to the parameters below:
 &nbsp;
 
 ### Response
-Generates a tab-separated values (.tsv) file. See the parameters table below for more information on each parameter in a TSV file.
+Generates a tab-separated values (.tsv) file. See the parameters table for more information on each parameter in a TSV file.
 
 * * *
 

@@ -1,7 +1,9 @@
 ---
 
-title: Gerrit End of Life (EOL)
-description: Learn how the Gerrit community supports releases and announces end of life for older Gerrit versions.
+title: Gerrit End of Life (EOL) for Git Integration for Jira Data Center
+description: "Gerrit versions used with Git Integration for Jira Data Center reach end of life when a new version is released, per the Gerrit community's support policy."
+post_date: "2022-05-05 22:26:34"
+post_excerpt: "Gerrit versions used with Git Integration for Jira Data Center reach end of life when a new version is released, per the Gerrit community's support policy."
 product: Git Integration for Jira Data Center
 feature: Policies (EOL / SLA)
 content_type: policy
@@ -25,6 +27,7 @@ custom_fields:
     nav_parent: "git-services-support-page"
     page_type: "content"
     git_hosts: ["gerrit"]
+    rank_math_description: "Gerrit versions used with Git Integration for Jira Data Center reach end of life when a new version is released, per the Gerrit community's support policy."
 ---
 
 The Gerrit open-source community actively supports the last 2 releases on a best effort basis. Older releases are not actively maintained but may still receive important fixes (e.g. security fixes), but there is no guarantee for this. Which fixes are backported to these old releases is decided on a case by case basis.

@@ -1,7 +1,9 @@
 ---
 
-title: Update Nested Repository API
-description: Update the editable settings of a nested repository within an integration with a PUT call to the Repository REST API.
+title: Update Nested Repository API for Jira Data Center
+description: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Update the editable settings of a nested repository within an integration with a PUT call to the Repository REST API"
+    rank_math_description: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
 ---
 
-Updates the existing nested repository using the REST API.
+Updates an existing nested repository in Git Integration for Jira using the REST API.
 
 > **Warning:** Only Jira admins can perform the Update Nested Repository API call.
 

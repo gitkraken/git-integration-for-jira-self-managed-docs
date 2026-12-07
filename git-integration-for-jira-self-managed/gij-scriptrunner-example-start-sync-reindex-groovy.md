@@ -1,7 +1,9 @@
 ---
 
-title: Javadocs example - Start sync reindex of a repository
-description: Groovy ScriptRunner example that runs a synchronous reindex of a repository using GIJFacade.doReindexSynchronized.
+title: Start sync reindex of a repository with ScriptRunner in Jira Data Center
+description: "When a ScriptRunner script must wait for a reindex to finish, GIJFacade.doReindexSynchronized reindexes a Git Integration for Jira Data Center repository."
+post_date: "2022-07-14 19:16:27"
+post_excerpt: "When a ScriptRunner script must wait for a reindex to finish, GIJFacade.doReindexSynchronized reindexes a Git Integration for Jira Data Center repository."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: reference
@@ -17,8 +19,11 @@ llms_include: false
 tags: [scriptrunner, groovy, gijfacade, reindex, synchronous reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "When a ScriptRunner script must wait for a reindex to finish, GIJFacade.doReindexSynchronized reindexes a Git Integration for Jira Data Center repository."
 ---
+
+Unlike `doReindex()`, `gijFacade.doReindexSynchronized()` waits until Git Integration for Jira Data Center finishes reindexing the repository before the ScriptRunner script continues.
 
 ```groovy
 import com.onresolve.scriptrunner.runner.customisers.WithPlugin

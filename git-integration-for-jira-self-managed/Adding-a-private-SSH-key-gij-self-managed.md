@@ -1,7 +1,9 @@
 ---
 
-title: Adding a private SSH key
+title: Adding a private SSH key to Git Integration for Jira Data Center
 description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration"
+    rank_math_description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
 ---
+
+Add a private SSH key to Git Integration for Jira Data Center on the **SSH keys** page under Git ➜ **Manage repositories**, with the key's passphrase if it has one.
 
 ![Manage git integration for jira highlighting sidebar SSH keys menu item](/wp-content/uploads/gij-gitserver-add-ssh-keys.png)
 

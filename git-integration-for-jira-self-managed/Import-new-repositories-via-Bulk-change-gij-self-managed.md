@@ -1,7 +1,9 @@
 ---
 
-title: Import new repositories via Bulk change
+title: Import new repositories to Jira Data Center via Bulk change
 description: Download the Bulk change template file to prepare a TSV for importing new repository configurations into Git Integration for Jira.
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Download the Bulk change template file to prepare a TSV for importing new repository configurations into Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Download the Bulk change template file to prepare a TSV for importing new repository configurations into Git Integration for Jira"
+    rank_math_description: "Download the Bulk change template file to prepare a TSV for importing new repository configurations into Git Integration for Jira."
 ---
 
-Before you can add new repository configuration via bulk change, you need to download the template file:
+Before you can add new repository configuration to Git Integration for Jira Data Center via bulk change, you need to download the template file:
 
 1.  On the manage git configuration page, go to Bulk change ➜ **Import Configuration**. The following dialog is displayed.
 

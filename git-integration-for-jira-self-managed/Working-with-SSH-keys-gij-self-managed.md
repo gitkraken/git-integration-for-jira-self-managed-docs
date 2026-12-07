@@ -1,7 +1,9 @@
 ---
 
-title: Working with SSH keys
-description: "Generate RSA SSH key pairs on Windows, Linux or macOS and add the private key to Git Integration for Jira to connect repositories securely."
+title: Working with SSH keys in Jira Data Center
+description: "Generate RSA SSH key pairs on Windows, Linux, or macOS and add the private key to Git Integration for Jira Data Center to connect repositories securely."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Generate RSA SSH key pairs on Windows, Linux, or macOS and add the private key to Git Integration for Jira Data Center to connect repositories securely."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,16 +29,15 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Generate RSA SSH key pairs on Windows, Linux or macOS and add the private key to Git Integration for Jira to connect repositories securely"
+    rank_math_description: "Generate RSA SSH key pairs on Windows, Linux, or macOS and add the private key to Git Integration for Jira Data Center to connect repositories securely."
 ---
 
-SSH keys are required in order to provide secure connection with the remote git host. The Git Integration for Jira app uses one set of keys for accessing all configured repositories.
+SSH keys are required in order to provide secure connection with the remote git host. The Git Integration for Jira Data Center app uses one set of keys for accessing all configured repositories.
 
 > **Info:** <b>VERSION 4.0+</b><br>
 > OpenSSH is now fully supported.
 
 <br>
-
-Follow this guide if you are one of the users who are limited to or wanted to use SSH to securely connect to your git repositories.
 
 ### Introduction
 
@@ -95,7 +96,7 @@ For Windows, we recommend to use <a href='https://www.putty.org/'><b>PuTTY</b><
 
 <img src='/wp-content/uploads/gij-puttygen-key-dlg.png' width=442 height=434 style='display:block;margin:25px auto;max-width:100%' />
 
-1. Launch **PuTTYgen** and refer to the above image for the rest of the steps on this section.
+1. Launch **PuTTYgen** and refer to the image for the rest of the steps on this section.
 
 2. Set _**Type of key to generate**_ to **RSA**.
 

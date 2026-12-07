@@ -1,7 +1,9 @@
 ---
 
-title: Branch and pull request settings (formerly Git Integration Options)
-description: "Configure branch creation, branch name templates, and pull or merge request creation and indexing options, including Team Insights sharing."
+title: Branch and pull request settings in Jira Data Center
+description: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Configure branch creation, branch name templates, and pull or merge request creation and indexing options, including Team Insights sharing"
+    rank_math_description: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting affects git branches creation default names and toggles for git pull/merge request options for the Jira issue.
+The branch and pull request settings (formerly Git Integration Options) in Git Integration for Jira Data Center set the default names for new branches and turn branch and pull/merge request features on or off for Jira issues.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-branch-and-pr-settings-group.png' style='display:block;margin:25px auto;max-width:100%' />
 

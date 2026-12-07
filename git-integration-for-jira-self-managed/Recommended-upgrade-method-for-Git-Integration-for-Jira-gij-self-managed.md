@@ -2,6 +2,8 @@
 
 title: Recommended upgrade method for Git Integration for Jira
 description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
 product: Git Integration for Jira Data Center
 feature: Upgrades and Migration
 content_type: install
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "arrow-big-up-lines"
     card_color: "blue"
     card_description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall"
+    rank_math_description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
 ---
 
 <!-- getting started -->

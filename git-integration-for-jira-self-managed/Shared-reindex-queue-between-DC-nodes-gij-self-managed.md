@@ -1,7 +1,9 @@
 ---
 
-title: Shared reindex queue between DC nodes
-description: Learn how the shared reindex queue skips duplicate requests and throttles webhooks to improve indexing across Jira Data Center nodes.
+title: Shared reindex queue between Jira Data Center nodes
+description: "The shared reindex queue in Git Integration for Jira Data Center skips duplicate requests and throttles webhooks to improve indexing across nodes."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "The shared reindex queue in Git Integration for Jira Data Center skips duplicate requests and throttles webhooks to improve indexing across nodes."
 product: Git Integration for Jira Data Center
 feature: Data Center Clustering
 content_type: concept
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "server-2"
     card_color: "purple"
     card_description: "Learn how the shared reindex queue skips duplicate requests and throttles webhooks to improve indexing across Jira Data Center nodes"
+    rank_math_description: "The shared reindex queue in Git Integration for Jira Data Center skips duplicate requests and throttles webhooks to improve indexing across nodes."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>GIT INTEGRATION: DATA CENTER</b>
 
-With Git Integration for Jira app v4.0, the shared reindex queue improvement offers vast performance improvements between DC nodes.
+The shared reindex queue, introduced in Git Integration for Jira Data Center v4.0, is a persistent queue that all Jira Data Center nodes share. Any node can take a request from the queue, and each repository is processed on only one node at a time.
 
 &nbsp;
 <hr>
@@ -39,7 +42,7 @@ With Git Integration for Jira app v4.0, the shared reindex queue improvement off
 
 ### Main features
 
-This implementation added two new features that handle the reindex queue between DC nodes.
+The shared reindex queue implementation added 2 new features that handle the queue between DC nodes.
 
 #### The Skipping feature
 
@@ -84,7 +87,7 @@ The scanning operations for integrations (during the integration connection) go 
 
 ### Advantages
 
-The new implementation eliminates all the above drawbacks. Git Integration for Jira v4.0 introduces a new persistent reindex queue that is shared between nodes.
+The shared reindex queue eliminates the drawbacks of the earlier implementation. Git Integration for Jira v4.0 introduces a new persistent reindex queue that is shared between nodes.
 
 *   File locks are held only for a short time during the queue handling and will not be used to sync the repository access.
 
@@ -98,7 +101,7 @@ The new implementation eliminates all the above drawbacks. Git Integration for J
 
 ### Known issues
 
-The new implementation provides better utility and performance gains. However, it requires cluster lock usage to enforce synchronization between nodes.
+The shared reindex queue provides better utility and performance gains. However, it requires cluster lock usage to enforce synchronization between nodes.
 
 &nbsp;
 

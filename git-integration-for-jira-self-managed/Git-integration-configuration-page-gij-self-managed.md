@@ -1,7 +1,9 @@
 ---
 
-title: Git integration configuration page
-description: "Learn what you can do on the Manage git repositories page: add integrations, connect repositories, bulk change, reindex and open webhooks."
+title: Git Integration for Jira Data Center configuration page
+description: "The Manage git repositories page in Git Integration for Jira Data Center is where you add integrations, connect repositories, run Bulk change, and reindex."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "The Manage git repositories page in Git Integration for Jira Data Center is where you add integrations, connect repositories, run Bulk change, and reindex."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Learn what you can do on the Manage git repositories page: add integrations, connect repositories, bulk change, reindex and open webhooks"
+    rank_math_description: "The Manage git repositories page in Git Integration for Jira Data Center is where you add integrations, connect repositories, run Bulk change, and reindex."
 ---
 
 ![](/wp-content/uploads/gij-gitserver-manage-git-repo-screen.png)
 
 <br>
 
-On this page, you will be able to setup your git repositories and connect them to Jira via Manage git repositories page. Utilize the following features for git integration and configuration:
+On the Manage git repositories page of Git Integration for Jira Data Center, you can set up your git repositories and connect them to Jira. Use the following features for git integration and configuration:
 
 - [Add new integration panel](#add-new-integration-panel)
 - [Connect to Git repository](#connect-to-git-repository)

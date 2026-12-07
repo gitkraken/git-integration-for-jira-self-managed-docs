@@ -1,7 +1,9 @@
 ---
 
-title: Service proxy has been destroyed exceptions in log
-description: "Fix Service proxy has been destroyed errors by updating UPM, then re-enabling or reinstalling the app and cleaning up old plugin folders."
+title: Service proxy has been destroyed exceptions in the Jira Data Center log
+description: "Clear Service proxy has been destroyed errors in Git Integration for Jira Data Center by updating UPM, then re-enabling or reinstalling the app."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Clear Service proxy has been destroyed errors in Git Integration for Jira Data Center by updating UPM, then re-enabling or reinstalling the app."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Fix Service proxy has been destroyed errors by updating UPM, then re-enabling or reinstalling the app and cleaning up old plugin folders"
+    rank_math_description: "Clear Service proxy has been destroyed errors in Git Integration for Jira Data Center by updating UPM, then re-enabling or reinstalling the app."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Errors/failures in the Git Integration for Jira application are seen sporadically.
+Git Integration for Jira Data Center fails sporadically, and repositories can stop indexing with a `service proxy has been destroyed` exception in the Jira log.
 
 ### Diagnosis
 

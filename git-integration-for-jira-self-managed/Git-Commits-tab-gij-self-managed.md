@@ -1,7 +1,9 @@
 ---
 
-title: Git Commits tab - Jira issue page
-description: "Read commit details on the Git Commits tab of a Jira issue, including authors, branches, code diffs, web links and Open in GitKraken or GitLens."
+title: Git Commits tab on the Jira Data Center issue page
+description: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
 product: Git Integration for Jira Data Center
 feature: Git Commits Tab
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Read commit details on the Git Commits tab of a Jira issue, including authors, branches, code diffs, web links and Open in GitKraken or GitLens"
+    rank_math_description: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
 ---
 
-The Git Commits tab shows commit information such as commit authors, date of commit, commit messages, access to view code diffs, commit id and view full commit.
+The Git Commits tab of Git Integration for Jira Data Center shows commit information such as commit authors, date of commit, commit messages, access to view code diffs, commit id, and view full commit.
 
 <img src='/wp-content/uploads/gij-gitserver-git-commits-tab-enum-419.png' style='display:block;margin:25px auto;max-width:100%' />
 

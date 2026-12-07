@@ -1,7 +1,9 @@
 ---
 
-title: Diff settings
+title: Diff settings in Git Integration for Jira Data Center
 description: Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs"
+    rank_math_description: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
@@ -40,7 +43,7 @@ custom_fields:
 
 ### Max diff line count
 
-Set the maximum size of diffs that is allowed to be displayed in the diff dialog. Setting this option to a higher value will affect diff display performance.
+Set the maximum size of diffs that Git Integration for Jira Data Center displays in the diff dialog. Setting this option to a higher value will affect diff display performance.
 
 ### File encoding
 

@@ -1,7 +1,9 @@
 ---
 
-title: Gerrit
+title: Gerrit in Git Integration for Jira Data Center
 description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging"
     git_hosts: ["gerrit"]
+    rank_math_description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
 ---
 ![](/wp-content/uploads/gerrit-banner-logo.png)
 
@@ -35,7 +38,7 @@ custom_fields:
 
 ## Integrate Gerrit with Jira Data Center
 
-Quickly learn how to connect Gerrit git repositories via Git Integration for Jira Data Center.
+Gerrit servers connect to Git Integration for Jira Data Center by Host URL and a Gerrit username and password, and single Gerrit repositories connect by their SSH, HTTP, or HTTPS URL.
 For the Jira Cloud version of this document click [Here](/git-integration-for-jira-cloud/gerrit-gij-self-managed)
 
 <br>

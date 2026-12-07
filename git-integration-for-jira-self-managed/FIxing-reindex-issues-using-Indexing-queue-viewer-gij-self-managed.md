@@ -1,7 +1,9 @@
 ---
 
-title: Fixing reindex issues using Indexing Queue Viewer
-description: "Use the Indexing Queue Viewer to find stuck indexing tasks, track integration index progress, check node reindexing and find repositories in error state."
+title: Fixing reindex issues using Indexing Queue Viewer in Jira Data Center
+description: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
+post_date: "2024-09-27 12:02:59"
+post_excerpt: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
 product: Git Integration for Jira Data Center
 feature: Indexing Queue
 content_type: troubleshooting
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "list-check"
     card_color: "red"
     card_description: "Use the Indexing Queue Viewer to find stuck indexing tasks, track integration index progress, check node reindexing and find repositories in error state"
+    rank_math_description: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
 ---
 
 <!-- TROUBLESHOOTING -->
 
-Use the Indexing Queue Viewer to check and look for reindex related issues.
+Use the Indexing Queue Viewer in Git Integration for Jira Data Center to check and look for reindex related issues.
 
 &nbsp;
 

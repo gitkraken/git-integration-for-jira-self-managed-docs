@@ -1,7 +1,9 @@
 ---
 
-title: Removing integration or repository configuration
+title: Removing integration or repository configuration in Jira Data Center
 description: "Delete an integration, repository or tracked folder from the Git Integration for Jira configuration list and optionally its cloned files."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Delete an integration, repository or tracked folder from the Git Integration for Jira configuration list and optionally its cloned files."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Delete an integration, repository or tracked folder from the Git Integration for Jira configuration list and optionally its cloned files"
+    rank_math_description: "Delete an integration, repository or tracked folder from the Git Integration for Jira configuration list and optionally its cloned files."
 ---
 
-Delete a repository or integration if it isn't needed or is broken in the Git Integration for Jira app configuration list.
+Delete a repository, integration, or tracked folder from the Git Integration for Jira Data Center configuration list if it is not needed or is broken.
 
 <img src='/wp-content/uploads/gij-gitserver-remove-repo.png' style='display:block;margin:25px auto;max-width:100%' />
 

@@ -1,7 +1,9 @@
 ---
 
-title: Why don't I see the Create Branch or Pull Request features?
-description: Find out why Create branch and Create pull or merge request actions are missing in Jira issues and enable them with an Auto-Connect integration.
+title: Why are Create Branch and Pull Request missing in Jira Data Center?
+description: "If Create branch and Create pull/merge request are missing from Jira issues, connect an Auto-Connect integration in Git Integration for Jira Data Center."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "If Create branch and Create pull/merge request are missing from Jira issues, connect an Auto-Connect integration in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: troubleshooting
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "purple"
     card_description: "Find out why Create branch and Create pull or merge request actions are missing in Jira issues and enable them with an Auto-Connect integration"
+    rank_math_description: "If Create branch and Create pull/merge request are missing from Jira issues, connect an Auto-Connect integration in Git Integration for Jira Data Center."
 ---
 
 ### Problem
 
-Users cannot see the **Create branch** or **Create Pull/Merge Request** actions in the Jira issue sidebar.
+Users cannot see the **Create branch** or **Create Pull/Merge Request** actions of Git Integration for Jira Data Center in the Jira issue sidebar.
 
 ![](/wp-content/uploads/gij-jira-issue-page-default-view-dev-panel-sel.png)
 

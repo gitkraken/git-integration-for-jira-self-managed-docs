@@ -1,7 +1,9 @@
 ---
 
-title: Enable/disable Repository Browser via git repository configuration page
-description: Turn the Repository Browser on or off for a repository and choose which tags it shows from the repository settings page.
+title: Enable/disable the Jira Data Center Repository Browser per repository
+description: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
 product: Git Integration for Jira Data Center
 feature: Repository Browser
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "folder-open"
     card_color: "blue"
     card_description: "Turn the Repository Browser on or off for a repository and choose which tags it shows from the repository settings page"
+    rank_math_description: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
 ---
 
-Access the Repository Browser via Jira dashboard menu Git ➜ **Repository browser** or alternatively, go to Jira Administration ➜ _**Apps**_ ➜ _Git Integration for Jira_ _(sidebar)_ ➜ **Repository browser**.
+The Repository Browser is enabled or disabled for each repository in its Git Integration for Jira Data Center repository settings. Access the Repository Browser via Jira dashboard menu Git ➜ **Repository browser** or alternatively, go to Jira Administration ➜ _**Apps**_ ➜ _Git Integration for Jira_ _(sidebar)_ ➜ **Repository browser**.
 
 &nbsp;
 

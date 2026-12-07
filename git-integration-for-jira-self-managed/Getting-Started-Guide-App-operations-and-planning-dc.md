@@ -1,7 +1,9 @@
 ---
 
-title: Application Operations and Planning
-description: "Plan your Git Integration for Jira setup: integration types, storage needs, indexing behavior and how to structure integrations to avoid rate limits."
+title: Git Integration for Jira Data Center Operations and Planning
+description: "Git Integration for Jira Data Center clones repositories to your Jira server, so plan storage, indexing, and how to split repositories across integrations."
+post_date: "2024-08-06 17:50:31"
+post_excerpt: "Git Integration for Jira Data Center clones repositories to your Jira server, so plan storage, indexing, and how to split repositories across integrations."
 product: Git Integration for Jira Data Center
 feature: Getting Started
 content_type: concept
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "rocket"
     card_color: "purple"
     card_description: "Plan your Git Integration for Jira setup: integration types, storage needs, indexing behavior and how to structure integrations to avoid rate limits"
+    rank_math_description: "Git Integration for Jira Data Center clones repositories to your Jira server, so plan storage, indexing, and how to split repositories across integrations."
 ---
+Git Integration for Jira Data Center clones the repositories in your integrations to your Jira server, so plan your integration types, disk space, and integration structure before you connect your Git services. The server needs at least the total disk space of your repositories plus 5% for app data.
+
 ## Integration Types
 ---
 ### Full Featured
@@ -43,7 +48,7 @@ Git Integration for Jira clones all repositories included in an integration to y
 
 ## Indexing Behavior
 ---
-Now that you have determined what kind of integration type fits your needs, let’s learn how Git Integration for Jira indexes updates from your repositories.
+Git Integration for Jira Data Center indexes updates from your repositories on a configurable schedule and, with webhooks, in near real time.
 
 ### Full Featured Integrations
 By default, full featured integrations go through 2 different stages of indexing, Initial or First time indexing which only happens once, and normal indexing.
@@ -56,14 +61,14 @@ The initial indexing phase only happens the first time that an integration is ad
 This scan allows us to link any Git data that previously referenced Jira issues in the appropriate places in order to provide the most comprehensive historical git data in Jira possible. Because we are performing more intensive operations, this initial indexing phase tends to take more time than subsequent indexes. The total index time varies greatly for users, but in general demands more time for repositories with  longer Git histories, or with many branches and pull/merge requests. The number of repositories included in the integration will also have an impact on this indexing time.
 
 ### Normal Indexing Operations
-GIJ operates on a configurable scheduled timer. GIJ will connect to your repository service and pull all updates from your repositories however often the reindex interval is set to. The indexing time will vary depending on your instance, so you will have to tune your indexing timer. We will discuss this process in more detail later on in this guide.
+GIJ operates on a configurable scheduled timer. GIJ will connect to your repository service and pull all updates from your repositories however often the reindex interval is set to. The indexing time will vary depending on your instance, so you will have to tune your indexing timer.
 
 ### Indexing Triggers
 We suggest utilizing [Webhooks](https://help.gitkraken.com/git-integration-for-jira-data-center/webhooks-gij-self-managed/) alongside your integrations. These webhooks are sent from your repositories whenever there are updates to your repositories. When we receive the webhook, we will automatically index that repository outside of the normal indexing timer, allowing near real-time updates.
 
 ## Integration structure planning
 ---
-Now that you have a better understanding of what to expect with GIJ, consider taking some time to evaluate how to structure your integrations such as: 
+Before you create your integrations, consider taking some time to evaluate how to structure them, such as: 
 1. Total Number of Repositories you wish to connect to Jira.
 - The higher the number of connected repositories, the more challenging it can become to manage them, especially if you wish to utilize project associations. 
 - The more repository connections, the more likely you are to run into rate limiting issues as well.

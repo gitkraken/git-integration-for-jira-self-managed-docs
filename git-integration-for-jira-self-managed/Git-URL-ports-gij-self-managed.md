@@ -1,7 +1,9 @@
 ---
 
-title: Git URL ports
-description: "Check the default ports for ssh, git, http and https Git URLs and test the connection so Jira can reach your repositories through a firewall."
+title: Git URL ports and firewall access for Jira Data Center
+description: "Check the default ports for ssh, git, http, and https Git URLs, then test the connection so Jira Data Center can reach your repositories through a firewall."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Check the default ports for ssh, git, http, and https Git URLs, then test the connection so Jira Data Center can reach your repositories through a firewall."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,8 +29,9 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Check the default ports for ssh, git, http and https Git URLs and test the connection so Jira can reach your repositories through a firewall"
+    rank_math_description: "Check the default ports for ssh, git, http, and https Git URLs, then test the connection so Jira Data Center can reach your repositories through a firewall."
 ---
-If your Jira and Git servers are running through a firewall, configure the firewall to allow access using the URL schemes for git repositories. For authentication issues, make sure to check first the correct port for its connection.
+If your Jira and Git servers are running through a firewall, configure the firewall to allow access using the URL schemes for git repositories so Git Integration for Jira Data Center can reach your repositories. For authentication issues, make sure to check first the correct port for its connection.
 
 Below are the default ports for common git URL protocols:
 
@@ -49,7 +52,7 @@ Test git connection and repository URL by doing the following:
 
 3.  Clone the repository (or run `git clone <your_repository_url>`)
 
-> **Tip:** The Git Integration for Jira app will run successfully if the above connection test ran without errors.
+> **Tip:** The Git Integration for Jira app will run successfully if the connection test ran without errors.
 
 &nbsp;
 * * *

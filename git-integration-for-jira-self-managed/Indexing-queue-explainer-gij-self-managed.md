@@ -1,7 +1,9 @@
 ---
 
-title: Indexing queue explainer - Administration
-description: "Understand how the database-backed reindexing queue works in Data Center, including priorities, task skipping, webhook sleeping and logging."
+title: How the indexing queue works in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
 product: Git Integration for Jira Data Center
 feature: Indexing Queue
 content_type: concept
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "list-check"
     card_color: "amber"
     card_description: "Understand how the database-backed reindexing queue works in Data Center, including priorities, task skipping, webhook sleeping and logging"
+    rank_math_description: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
 ---
 
 <!-- ADMINISTRATION -->
 
-Git Integration for Jira (GIJ) Data Center (DC) and Server v4.0 introduces a new reindexing queue based on using the Jira database. This article provides in-depth details about this queue implementation that may be helpful for Jira administrators.
+Since v4.0, Git Integration for Jira Data Center uses a reindexing queue stored in the Jira database, which every node in the cluster can read and process.
 
 &nbsp;
 

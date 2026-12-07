@@ -1,7 +1,9 @@
 ---
 
-title: Working with Tracked folders
-description: Use tracked folders to scan a local path on the Jira server and automatically import the Git repositories it contains.
+title: Working with tracked folders in Git Integration for Jira Data Center
+description: "Add a tracked folder in Git Integration for Jira Data Center to import the Git repositories under a local path on the Jira server."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Add a tracked folder in Git Integration for Jira Data Center to import the Git repositories under a local path on the Jira server."
 product: Git Integration for Jira Data Center
 feature: Tracked Folders
 content_type: overview
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "folder-search"
     card_color: "blue"
     card_description: "Use tracked folders to scan a local path on the Jira server and automatically import the Git repositories it contains"
+    rank_math_description: "Add a tracked folder in Git Integration for Jira Data Center to import the Git repositories under a local path on the Jira server."
 ---
 
 <!-- getting started -->
 
 ![](/wp-content/uploads/gij-gitserver-gitcfg-connect2git-menu-add-tracked-folder.png)
 
-This feature scans a locally accessible path for cloned Git repositories and automatically imports those Git repository references into Jira. A repository group called FOLDER is added in the Git Integration for Jira app repository settings.
+The tracked folders feature in Git Integration for Jira Data Center scans a locally accessible path for cloned Git repositories and automatically imports those Git repository references into Jira. A repository group called FOLDER is added in the Git Integration for Jira app repository settings.
 
 > **Info:** The <b><i>Add tracked folder</i></b> feature requires that Jira and the git servers must be on the same filesystem. Make sure that the user that Jira is running with has access permissions to the path with the git repositories.
 

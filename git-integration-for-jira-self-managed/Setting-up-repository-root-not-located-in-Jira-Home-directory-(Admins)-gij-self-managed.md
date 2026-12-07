@@ -1,7 +1,9 @@
 ---
 
-title: Setting up repository root not located in Jira Home directory (Admins)
-description: "Set up a repository root outside the Jira Home directory by cloning externally, moving a cloned repository, or symlinking the git-plugin directory."
+title: Repository root outside the Jira Data Center home directory
+description: "Store Git Integration for Jira Data Center repositories outside the Jira Home directory via Advanced Setup, a moved clone, or a symlinked git-plugin folder."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Store Git Integration for Jira Data Center repositories outside the Jira Home directory via Advanced Setup, a moved clone, or a symlinked git-plugin folder."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Set up a repository root outside the Jira Home directory by cloning externally, moving a cloned repository, or symlinking the git-plugin directory"
+    rank_math_description: "Store Git Integration for Jira Data Center repositories outside the Jira Home directory via Advanced Setup, a moved clone, or a symlinked git-plugin folder."
 ---
 
-There are three possible ways to setup a repository root that is not located in the Jira home directory:
+There are three possible ways to set up a Git Integration for Jira Data Center repository root that is not located in the Jira home directory:
 
 1.  Clone the repository outside of Jira then connect to it via Manage git repositories page ➜ Connect to Git Repository ➜ **Advanced Setup**.
 

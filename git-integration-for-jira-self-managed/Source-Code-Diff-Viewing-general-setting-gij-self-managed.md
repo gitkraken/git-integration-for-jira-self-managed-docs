@@ -1,7 +1,9 @@
 ---
 
-title: Source Code Diff Viewing general setting
-description: "Enable or disable source code diff viewing in Git Commits, Git Roll Up and Repository Browser, overriding repository settings."
+title: Source Code Diff Viewing general setting for Jira Data Center
+description: "With Source Code Diff Viewing disabled, Git Integration for Jira Data Center hides code diffs in Git Commits, Git Roll Up, and the Repository Browser."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "With Source Code Diff Viewing disabled, Git Integration for Jira Data Center hides code diffs in Git Commits, Git Roll Up, and the Repository Browser."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Enable or disable source code diff viewing in Git Commits, Git Roll Up and Repository Browser, overriding repository settings"
+    rank_math_description: "With Source Code Diff Viewing disabled, Git Integration for Jira Data Center hides code diffs in Git Commits, Git Roll Up, and the Repository Browser."
 ---
 
 > **Info:** For detailed information on this feature, see <a href='/git-integration-for-jira-data-center/viewing-commit-code-diffs-gij-self-managed'>Documentation: Viewing commit code diffs</a>.
@@ -41,7 +44,7 @@ custom_fields:
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-code-diff.png' style='display:block;margin:25px auto;max-width:100%' />
 
-This setting allows users to view source code commit diffs inside Jira:
+The Source Code Diff Viewing setting in Git Integration for Jira Data Center allows users to view source code commit diffs inside Jira:
 
 *   Jira issues ➜ Git Commits tab
 

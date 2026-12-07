@@ -1,7 +1,9 @@
 ---
 
-title: Enable/Disable Existing Repository API
-description: Enable or disable a connected repository by its ID with a PUT call to the Repository REST API.
+title: Enable/Disable Existing Repository API in Jira Data Center
+description: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
+post_date: "2025-01-17 10:38:06"
+post_excerpt: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Enable or disable a connected repository by its ID with a PUT call to the Repository REST API"
+    rank_math_description: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
 ---
+
+With `disable=true`, the Enable/Disable Existing Repository API marks a Git Integration for Jira Data Center repository as DISABLED in the repository configuration list, and `disable=false` enables it again.
 
 > **Warning:** Only Jira admins can perform the Enable/Disable Existing Repository API call.
 

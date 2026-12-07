@@ -1,7 +1,9 @@
 ---
 
-title: Pull request filters
-description: Hide pull requests and branches on Jira issues with regex filters set at the integration or integration repository level.
+title: Pull request filters in Git Integration for Jira Data Center
+description: "Hide pull requests and branches on Jira Data Center issues with regex filters set at the integration or integration repository level."
+post_date: "2023-06-07 12:34:11"
+post_excerpt: "Hide pull requests and branches on Jira Data Center issues with regex filters set at the integration or integration repository level."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "purple"
     card_description: "Hide pull requests and branches on Jira issues with regex filters set at the integration or integration repository level"
+    rank_math_description: "Hide pull requests and branches on Jira Data Center issues with regex filters set at the integration or integration repository level."
 ---
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b> <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.19+</b>
 
-This feature allows administrators to hide pull requests and branches based on a filter/regex. The Git Integration for Jira app supports integration or repository level filter.
+Pull request filters in Git Integration for Jira Data Center allow administrators to hide pull requests and branches based on a filter/regex. The Git Integration for Jira app supports integration or repository level filter.
 
 The PR filter is available on the following locations:
 

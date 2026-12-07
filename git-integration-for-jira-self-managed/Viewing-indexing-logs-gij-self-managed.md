@@ -1,7 +1,9 @@
 ---
 
-title: Viewing indexing logs
-description: Open the indexing log for a repository or integration from the Actions menu and send it to support for analysis.
+title: Viewing indexing logs in Git Integration for Jira Data Center
+description: "Open the indexing log of a repository or integration in Git Integration for Jira Data Center from the Actions menu, and send it to support for analysis."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Open the indexing log of a repository or integration in Git Integration for Jira Data Center from the Actions menu, and send it to support for analysis."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "refresh"
     card_color: "blue"
     card_description: "Open the indexing log for a repository or integration from the Actions menu and send it to support for analysis"
+    rank_math_description: "Open the indexing log of a repository or integration in Git Integration for Jira Data Center from the Actions menu, and send it to support for analysis."
 ---
 
-Click <img src='/wp-content/uploads/actions-icon.png' />&nbsp; Actions ➜ <b>View log</b> for the selected integration or repository on the manage repositories configuration list.
+To see the indexing log of an integration or repository in Git Integration for Jira Data Center, click <img src='/wp-content/uploads/actions-icon.png' />&nbsp; Actions ➜ <b>View log</b> for it on the manage repositories configuration list.
 
 <img src='/wp-content/uploads/gij-gitserver-view-logs-actions.png' style='display:block;margin:25px auto;max-width:100%' />
 

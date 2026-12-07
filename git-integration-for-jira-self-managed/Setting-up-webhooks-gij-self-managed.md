@@ -1,7 +1,9 @@
 ---
 
-title: Setting up webhooks
+title: Setting up Git Integration for Jira Data Center webhooks
 description: Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host.
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "webhook"
     card_color: "blue"
     card_description: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host"
+    rank_math_description: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host."
 ---
 
 Before you can use webhooks, it needs to be enabled in the Git Integration for Jira webhook settings.
