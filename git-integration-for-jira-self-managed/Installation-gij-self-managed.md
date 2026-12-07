@@ -1,7 +1,9 @@
 ---
 
-title: Installation - Documentation
+title: Git Integration for Jira Data Center Installation
 description: "Install Git Integration for Jira Data Center from the Atlassian Marketplace, the Jira plugin manager or by uploading the app manually."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Install Git Integration for Jira Data Center from the Atlassian Marketplace, the Jira plugin manager or by uploading the app manually."
 product: Git Integration for Jira Data Center
 feature: Installation
 content_type: install
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "download"
     card_color: "blue"
     card_description: "Install Git Integration for Jira Data Center from the Atlassian Marketplace, the Jira plugin manager or by uploading the app manually"
+    rank_math_description: "Install Git Integration for Jira Data Center from the Atlassian Marketplace, the Jira plugin manager or by uploading the app manually."
 ---
 
-Install our product via the Atlassian Marketplace, Jira Plugin Manager or with manual installation (using the Upload method).
+Install Git Integration for Jira Data Center via the Atlassian Marketplace, Jira Plugin Manager, or with manual installation (using the Upload method).
 
 ---
 

@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class Tag
-description: "Tag, the ScriptRunner API model for Git tag information."
+description: "Tag is the Git Integration for Jira Data Center ScriptRunner model for a Git tag, with its name, message, creation date, commit, and repository."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "Tag is the Git Integration for Jira Data Center ScriptRunner model for a Git tag, with its name, message, creation date, commit, and repository."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "Tag, the ScriptRunner API model for Git tag information"
+    rank_math_description: "Tag is the Git Integration for Jira Data Center ScriptRunner model for a Git tag, with its name, message, creation date, commit, and repository."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.publicmodels](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [Tag](#) (this page)
 
-Tag information.
+For each Git tag, the Tag class in the Git Integration for Jira Data Center ScriptRunner API returns its name, message, creation date, commit, and repository.
 
 
 ## Summary

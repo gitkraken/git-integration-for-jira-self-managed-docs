@@ -1,7 +1,9 @@
 ---
 
-title: Repository API
-description: "Find the Repository REST API endpoints for listing, adding, updating and deleting repositories in the app configuration."
+title: Repository API in Git Integration for Jira Data Center
+description: "Find the Repository REST API endpoints for listing, adding, updating, and deleting repositories in Git Integration for Jira Data Center."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "Find the Repository REST API endpoints for listing, adding, updating, and deleting repositories in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Find the Repository REST API endpoints for listing, adding, updating and deleting repositories in the app configuration"
+    rank_math_description: "Find the Repository REST API endpoints for listing, adding, updating, and deleting repositories in Git Integration for Jira Data Center."
 ---
 
 **Updated: February 14, 2020**
 
-The Repository REST API allows query of the project repository list; as well as adding, updating and deleting repositories from the Git add-on repository configuration.
+The Repository REST API lets you query the project repository list, and add, update, and delete repositories in the Git Integration for Jira Data Center repository configuration.
 
 ---
 

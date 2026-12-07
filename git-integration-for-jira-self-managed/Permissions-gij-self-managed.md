@@ -1,7 +1,9 @@
 ---
 
-title: Permissions
-description: "Learn which Jira permissions, such as View Development Tools, users need to see commit information and code diffs on Jira issues."
+title: Jira Permissions for Git Integration for Jira Data Center
+description: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
 product: Git Integration for Jira Data Center
 feature: Permissions
 content_type: reference
@@ -24,7 +26,10 @@ custom_fields:
     nav_order: 50
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
 ---
+
+Users, administrators included, need the **View Development Tools** permission in Jira to see Git Integration for Jira Data Center commit information on Jira issue pages.
 
 > **Warning:** <b>Depreciation notes</b>
 > <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0+</b> -- We are dropping support for Jira 7.x.x.<br>

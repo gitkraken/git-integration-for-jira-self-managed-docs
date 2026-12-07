@@ -1,7 +1,9 @@
 ---
 
-title: Bulk Change API
-description: Automate import and export of repository configuration with the Bulk Change REST API using Python scripts and Jira admin credentials.
+title: Git Integration for Jira Data Center Bulk Change API
+description: "Script the import and export of Git Integration for Jira Data Center repository configuration with the Bulk Change REST API and a Jira admin account."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "Script the import and export of Git Integration for Jira Data Center repository configuration with the Bulk Change REST API and a Jira admin account."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Automate import and export of repository configuration with the Bulk Change REST API using Python scripts and Jira admin credentials"
+    rank_math_description: "Script the import and export of Git Integration for Jira Data Center repository configuration with the Bulk Change REST API and a Jira admin account."
 ---
 
-The bulk change API extends the possibility of importing and exporting repository configuration by automating the process via scripts.
+The Bulk Change API in Git Integration for Jira Data Center automates the import and export of repository configuration with scripts.
 
 ---
 

@@ -1,7 +1,9 @@
 ---
 
-title: Discard cloned files in Jira home directory
-description: Learn about the deprecated setting that deleted cloned repository files from the Jira home directory after indexing to save disk space.
+title: Discard cloned files in the Jira Data Center home directory
+description: "The deprecated Discard cloned files setting in Git Integration for Jira Data Center deleted cloned repository files from the Jira home directory after indexing."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "The deprecated Discard cloned files setting in Git Integration for Jira Data Center deleted cloned repository files from the Jira home directory after indexing."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Learn about the deprecated setting that deleted cloned repository files from the Jira home directory after indexing to save disk space"
+    rank_math_description: "The deprecated Discard cloned files setting in Git Integration for Jira Data Center deleted cloned repository files from the Jira home directory after indexing."
 ---
 
 <b style='background-color:#FFEBE6; padding:1px 5px; color:#C02909; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>DEPRECATED</b>
@@ -39,7 +42,7 @@ custom_fields:
 
 <br>
 
-This feature will reduce Jira server storage by deleting files from cloned git repositories after indexing. Discarding files can save disk space but may limit some features such as displaying diffs of files.
+The deprecated Discard cloned files setting in Git Integration for Jira Data Center deleted files from cloned Git repositories after indexing to reduce Jira server storage. Discarding files can save disk space but may limit some features such as displaying diffs of files.
 
 <img src='/wp-content/uploads/gij-gitserver-discard-cloned-files-gencfg.png' style='display:block;margin:25px auto;max-width:100%' />
 

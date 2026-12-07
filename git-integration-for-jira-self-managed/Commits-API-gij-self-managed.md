@@ -1,7 +1,9 @@
 ---
 
-title: Commits API
-description: Find the Commits REST API endpoints for getting commits linked to an issue and reading or updating commit issue associations.
+title: Commits API for Git Integration for Jira Data Center
+description: "Find the Git Integration for Jira Data Center REST API endpoints that get the commits linked to a Jira issue and read or update commit issue associations."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "Find the Git Integration for Jira Data Center REST API endpoints that get the commits linked to a Jira issue and read or update commit issue associations."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Find the Commits REST API endpoints for getting commits linked to an issue and reading or updating commit issue associations"
+    rank_math_description: "Find the Git Integration for Jira Data Center REST API endpoints that get the commits linked to a Jira issue and read or update commit issue associations."
 ---
 
-Obtain commit information associated with an issue by calling the commits API.
+Get commit information associated with a Jira issue by calling the Git Integration for Jira Data Center Commits API.
 
 ---
 

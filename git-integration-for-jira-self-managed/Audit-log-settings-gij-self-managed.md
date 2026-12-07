@@ -1,7 +1,9 @@
 ---
 
-title: Audit log settings
+title: Git Integration for Jira Data Center audit log settings
 description: "Choose which Git Integration for Jira events are written to the Jira audit log and how to view them, with notes on database performance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose which Git Integration for Jira events are written to the Jira audit log and how to view them, with notes on database performance."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Choose which Git Integration for Jira events are written to the Jira audit log and how to view them, with notes on database performance"
+    rank_math_description: "Choose which Git Integration for Jira events are written to the Jira audit log and how to view them, with notes on database performance."
 ---
 
 > **Tip:** <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 3.8+</b>&nbsp; <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-These settings affect which audit logs are displayed on the Jira system administration audit log page.
+The audit log settings in Git Integration for Jira Data Center affect which audit logs are displayed on the Jira system administration audit log page.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-audit-log.png' width=627 height=122 style='display:block;margin:25px auto;max-width:100%' />
 

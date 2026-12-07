@@ -1,7 +1,9 @@
 ---
 
-title: Creating reindex triggers for a single repository
-description: Send a webhook POST with the repository origin URL and secret key to queue reindexing of a single repository instead of all of them.
+title: Creating Reindex Triggers for a Single Repository in Jira Data Center
+description: "Send a JSON webhook POST with a repository's origin URL so Git Integration for Jira Data Center queues just that repository for reindexing."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Send a JSON webhook POST with a repository's origin URL so Git Integration for Jira Data Center queues just that repository for reindexing."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "webhook"
     card_color: "green"
     card_description: "Send a webhook POST with the repository origin URL and secret key to queue reindexing of a single repository instead of all of them"
+    rank_math_description: "Send a JSON webhook POST with a repository's origin URL so Git Integration for Jira Data Center queues just that repository for reindexing."
 ---
 
-To create a webhook that triggers the reindex of a single repository, the following requirements are required::
+A webhook can trigger the reindex of a single repository in Git Integration for Jira Data Center. The webhook request must meet the following requirements:
 
 *   The `git_http_url` matches the **Repository Origin** URL from the Jira git configuration page (Jira dashboard menu Git ➜ Manage repositories ➜Actions ➜ **Edit integration settings**).
 

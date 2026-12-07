@@ -1,7 +1,9 @@
 ---
 
-title: Retrieve an Integration API
-description: Get the parameter details of a single integration by its ID with the Retrieve an Integration REST API.
+title: Retrieve an Integration API in Git Integration for Jira Data Center
+description: "Get the parameter details of one Git Integration for Jira Data Center integration by its ID with the Retrieve an Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Get the parameter details of one Git Integration for Jira Data Center integration by its ID with the Retrieve an Integration REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the parameter details of a single integration by its ID with the Retrieve an Integration REST API"
+    rank_math_description: "Get the parameter details of one Git Integration for Jira Data Center integration by its ID with the Retrieve an Integration REST API."
 ---
 
-Retrieves the parameter details of an integration from the git repository configuration.
+Retrieves the parameter details of an integration from the Git Integration for Jira Data Center repository configuration.
 
 > **Warning:** Only Jira admins can perform the Retrieve an Integration API call.
 

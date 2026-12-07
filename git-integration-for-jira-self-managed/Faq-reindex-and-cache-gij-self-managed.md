@@ -1,7 +1,9 @@
 ---
 
-title: Reindex and cache FAQ
-description: "Answers to questions about what reindexing does, controlling and triggering reindex, rebuilding plugin indexes and clearing the app cache manually."
+title: Reindex and cache FAQ for Jira Data Center
+description: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: faq
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "refresh"
     card_color: "purple"
     card_description: "Answers to questions about what reindexing does, controlling and triggering reindex, rebuilding plugin indexes and clearing the app cache manually"
+    rank_math_description: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
 ---
 
-This page contains related questions about git notes, reindex tracking and control.
+A reindex in Git Integration for Jira Data Center updates the local repository from the remote and updates the local indexes that hold information about every commit. Synchronization runs as a background job, GitRevisionIndexerJob, so new commits appear after its next run, and webhooks or the Reindex API can start a reindex sooner.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [What does re-index do?](#what-does-re-index-do)
 - [Is there any way to control the reindex?](#is-there-any-way-to-control-the-reindex)

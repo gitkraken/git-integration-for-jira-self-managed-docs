@@ -1,7 +1,9 @@
 ---
 
-title: Jira index error IndexNotFoundException - no segments\* file found
-description: Fix repositories that stop indexing with an IndexNotFoundException no segments file found error by running a full Jira system reindex.
+title: IndexNotFoundException no segments file found in Jira Data Center
+description: "Run a full Jira system reindex when Git Integration for Jira Data Center repositories stop indexing with IndexNotFoundException no segments file found."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Run a full Jira system reindex when Git Integration for Jira Data Center repositories stop indexing with IndexNotFoundException no segments file found."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "refresh"
     card_color: "red"
     card_description: "Fix repositories that stop indexing with an IndexNotFoundException no segments file found error by running a full Jira system reindex"
+    rank_math_description: "Run a full Jira system reindex when Git Integration for Jira Data Center repositories stop indexing with IndexNotFoundException no segments file found."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Some or all repositories are not indexing which may be caused by a system or disk failure.
+Some or all repositories are not indexing in Git Integration for Jira Data Center, which may be caused by a system or disk failure.
 
 ### Diagnosis
 

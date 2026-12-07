@@ -1,7 +1,9 @@
 ---
 
-title: Using smart commits (Integration basics)
-description: "Use smart commits to log time, add comments and transition Jira issues from a commit message, and enable them per repository."
+title: Smart commit basics for Jira Data Center
+description: "With smart commits in Git Integration for Jira Data Center, one commit message can log time, add a comment, and resolve a Jira issue."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "With smart commits in Git Integration for Jira Data Center, one commit message can log time, add a comment, and resolve a Jira issue."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "green"
     card_description: "Use smart commits to log time, add comments and transition Jira issues from a commit message, and enable them per repository"
+    rank_math_description: "With smart commits in Git Integration for Jira Data Center, one commit message can log time, add a comment, and resolve a Jira issue."
 ---
 
-Smart commits enable users to perform actions on Jira issues from a single commit. In a commit message, enter the issue key and some desired action such as resolving an issue, closing an issue, time tracking or all of them.
+Smart commits in Git Integration for Jira Data Center enable users to perform actions on Jira issues from a single commit. In a commit message, enter the issue key and some desired action such as resolving an issue, closing an issue, time tracking or all of them.
 
 ![](/wp-content/uploads/gij-gitserver-git-commits-tab-example-new.png)
 

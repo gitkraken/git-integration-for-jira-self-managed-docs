@@ -1,7 +1,9 @@
 ---
 
-title: Git Integration + ScriptRunner
-description: "Use ScriptRunner with the GIJFacade API to script Git actions in Jira, with example Groovy scripts for logging and workflow transitions."
+title: Git Integration for Jira Data Center and ScriptRunner
+description: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
+post_date: "2022-06-21 16:00:18"
+post_excerpt: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "Use ScriptRunner with the GIJFacade API to script Git actions in Jira, with example Groovy scripts for logging and workflow transitions"
+    rank_math_description: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
 ---
 
-[ScriptRunner for Jira Data Center/Server](https://marketplace.atlassian.com/apps/6820/scriptrunner-for-jira?hosting=datacenter&tab=overview) is an app available on the Atlassian Marketplace that allows you to extend Jira functionality through the use of built-in and custom groovy scripts. It provides administrators with an in-line editor where you can write groovy scripts.
+Git Integration for Jira Data Center provides a Java API, the GIJFacade interface, that groovy scripts in [ScriptRunner for Jira Data Center/Server](https://marketplace.atlassian.com/apps/6820/scriptrunner-for-jira?hosting=datacenter&tab=overview) can use to work with Git data. ScriptRunner is an app available on the Atlassian Marketplace that allows you to extend Jira functionality through the use of built-in and custom groovy scripts. It provides administrators with an in-line editor where you can write groovy scripts.
 
 These scripts can be scheduled as a job or to be run on an issue transition within Jira workflows or etc. Out-of-the-box, you can find several built-in scripts ready to go, or you may try some recipes to start using a bit of groovy for custom scripts.
 
@@ -37,7 +40,7 @@ These scripts can be scheduled as a job or to be run on an issue transition with
 
 ### Available APIs
 
-Which APIs or functions can be used while creating these scripts? See [ScriptRunner API quick reference](https://scriptrunner.adaptavist.com/latest/jira/behaviours-api-quickref.html) at Adaptavist.
+Which APIs or functions can be used while creating ScriptRunner scripts? See [ScriptRunner API quick reference](https://scriptrunner.adaptavist.com/latest/jira/behaviours-api-quickref.html) at Adaptavist.
 
 > **Tip:** The Git Integration for Jira app provides additional Java API (<a href='/git-integration-for-jira-data-center/scriptrunner-javadoc-git-services-GIJFacade-gij-self-managed'>GIJFacade interface</a>) allowing you to operate with git information. The API is close to <a href='/git-integration-for-jira-data-center/REST-API-gij-self-managed'>Git Integration for Jira REST API</a> and provides similar functionality (and more):<br>
 > <ul>
@@ -208,7 +211,7 @@ Steps:
 
 ### Example 3: How to log more than a brief information?
 
-*   As mentioned above, a commit is logged using brief information by default.
+*   A commit is logged using brief information by default.
   
     For example, files are not logged but are present in commit objects when you retrieve them with help of `gijFacade.getCommitsForIssue("TST-4", true)`.
   

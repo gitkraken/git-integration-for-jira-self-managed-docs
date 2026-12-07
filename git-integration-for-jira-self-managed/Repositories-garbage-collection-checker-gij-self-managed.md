@@ -1,7 +1,9 @@
 ---
 
-title: Repositories garbage collection checker
+title: Repositories garbage collection checker in Jira Data Center
 description: Set the loose object and packed file limits that trigger garbage collection on cloned repositories in Git Integration for Jira.
+post_date: "2022-05-05 20:12:10"
+post_excerpt: "Set the loose object and packed file limits that trigger garbage collection on cloned repositories in Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Set the loose object and packed file limits that trigger garbage collection on cloned repositories in Git Integration for Jira"
+    rank_math_description: "Set the loose object and packed file limits that trigger garbage collection on cloned repositories in Git Integration for Jira."
 ---
 
 <!-- GENERAL SETTINGS -->
@@ -38,7 +41,7 @@ custom_fields:
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-adv-repo-gcc.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-These group of settings control Git repositories garbage collection. Garbage collection process will prune all loose objects, pack loose references and repack all reachable objects into new pack files and remove the old ones.
+The repositories garbage collection checker settings in Git Integration for Jira Data Center control Git repository garbage collection. Garbage collection process will prune all loose objects, pack loose references and repack all reachable objects into new pack files and remove the old ones.
 
 > **Tip:** The higher the change rate of the repository, the more often it would benefit from garbage collection.
 

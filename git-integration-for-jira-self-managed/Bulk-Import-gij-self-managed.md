@@ -1,7 +1,9 @@
 ---
 
-title: Bulk Import API
-description: "Import repository configuration from a TSV file with the Bulk Import REST API, confirm deletions, and check the field parameters."
+title: Git Integration for Jira Data Center Bulk Import API
+description: "The Bulk Import REST API loads Git Integration for Jira Data Center repository configuration from a TSV file and deletes only the repositories you confirm."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "The Bulk Import REST API loads Git Integration for Jira Data Center repository configuration from a TSV file and deletes only the repositories you confirm."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Import repository configuration from a TSV file with the Bulk Import REST API, confirm deletions, and check the field parameters"
+    rank_math_description: "The Bulk Import REST API loads Git Integration for Jira Data Center repository configuration from a TSV file and deletes only the repositories you confirm."
 ---
 
-Starts the process of importing configuration and returns the result at once.
+The Bulk Import API starts importing Git Integration for Jira Data Center repository configuration from a TSV file and returns the result at once.
 
 > **Warning:** Only Jira admins can perform the Bulk Import API call.
 

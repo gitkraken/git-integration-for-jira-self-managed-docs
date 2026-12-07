@@ -1,7 +1,9 @@
 ---
 
-title: Removing existing repositories via Bulk change
-description: Remove multiple repositories at once by marking them for deletion in the Bulk change TSV file and importing it.
+title: Removing existing repositories from Jira Data Center via Bulk change
+description: "To remove multiple repositories from Git Integration for Jira Data Center at once, mark them for deletion in the Bulk change TSV file and import it."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "To remove multiple repositories from Git Integration for Jira Data Center at once, mark them for deletion in the Bulk change TSV file and import it."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Remove multiple repositories at once by marking them for deletion in the Bulk change TSV file and importing it"
+    rank_math_description: "To remove multiple repositories from Git Integration for Jira Data Center at once, mark them for deletion in the Bulk change TSV file and import it."
 ---
 
 To delete multiple repositories from the Git Integration for Jira app git repository/integration configuration:

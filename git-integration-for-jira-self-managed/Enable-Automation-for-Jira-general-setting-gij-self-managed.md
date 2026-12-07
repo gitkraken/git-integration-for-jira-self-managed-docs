@@ -1,7 +1,9 @@
 ---
 
-title: Enable Automation for Jira general setting
-description: Enable or disable the Automation for Jira general setting to show or hide Git Integration triggers for Jira Automation in your Jira instance.
+title: Enable Automation for Jira general setting in Jira Data Center
+description: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: how-to
@@ -17,7 +19,8 @@ llms_include: false
 tags: [general settings, jira automation, workflow integrations, automation triggers]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
@@ -26,7 +29,7 @@ taxonomy:
 
 <br>
 
-Enable/disable Automation for Jira setting to show or hide this feature in your Jira instance.
+Enable or disable the Automation for Jira setting in Git Integration for Jira Data Center to show or hide the app's Git triggers in Jira Automation.
 
 To access this setting:
 

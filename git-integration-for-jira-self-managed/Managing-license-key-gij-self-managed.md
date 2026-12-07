@@ -1,7 +1,9 @@
 ---
 
-title: Managing license key
+title: Managing the Git Integration for Jira Data Center license key
 description: Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps.
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps."
 product: Git Integration for Jira Data Center
 feature: Licensing
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "license"
     card_color: "blue"
     card_description: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps"
+    rank_math_description: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps."
 ---
 
-In most cases, when a new license for an app is purchased, the new license key can be retrieved from Atlassian. Replace the trial license key with the purchased one in the **Manage apps** configuration page.
+In most cases, when you purchase a license for Git Integration for Jira Data Center, you can get the new license key from Atlassian. Replace the trial license key with the purchased one in the **Manage apps** configuration page.
 
 > **Info:** The evaluation license key is automatically configured upon the first installation of the Git Integration for Jira app.
 

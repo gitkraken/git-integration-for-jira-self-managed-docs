@@ -1,7 +1,9 @@
 ---
 
-title: Adding Webhooks for Bitbucket
-description: Add a Bitbucket repository webhook for push and pull request events so Git Integration for Jira reindexes the repository immediately.
+title: Adding Bitbucket Webhooks for Git Integration for Jira Data Center
+description: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "green"
     card_description: "Add a Bitbucket repository webhook for push and pull request events so Git Integration for Jira reindexes the repository immediately"
     git_hosts: ["bitbucket"]
+    rank_math_description: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
 ---
+
+Add a webhook under **Repository Settings** ➜ **Webhooks** in Bitbucket so that pushes, and optionally pull requests, trigger a reindex in Git Integration for Jira Data Center.
 
 > **Info:** Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
 > <p>Supported webhook events:</p>

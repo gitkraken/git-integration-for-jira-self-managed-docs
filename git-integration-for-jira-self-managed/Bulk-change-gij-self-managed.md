@@ -1,7 +1,9 @@
 ---
 
-title: Bulk change
-description: "Learn how Bulk change lets you import or export Git repository configuration in Jira, and where to find the Bulk change API for automation."
+title: Bulk change in Git Integration for Jira Data Center
+description: "Bulk change in Git Integration for Jira Data Center imports or exports repository configuration as a TSV file, and the Bulk change API automates it by script."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Bulk change in Git Integration for Jira Data Center imports or exports repository configuration as a TSV file, and the Bulk change API automates it by script."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: overview
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Learn how Bulk change lets you import or export Git repository configuration in Jira, and where to find the Bulk change API for automation"
+    rank_math_description: "Bulk change in Git Integration for Jira Data Center imports or exports repository configuration as a TSV file, and the Bulk change API automates it by script."
 ---
 ![](/wp-content/uploads/gij-gitserver-gitcfg-bulk-change.png)
 
 <br>
 
-The **Bulk change** feature provides an easier way to import or export repository configuration.
+The **Bulk change** feature in Git Integration for Jira Data Center lets you import or export repository configuration as a TSV file.
 
 <p>&nbsp;</p>
 

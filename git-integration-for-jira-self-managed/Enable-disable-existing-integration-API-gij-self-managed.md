@@ -1,7 +1,9 @@
 ---
 
-title: Enable/Disable Existing Integration API
-description: Enable or disable a connected integration by its ID with a PUT call to the Integration REST API.
+title: Enable/Disable Existing Integration API in Jira Data Center
+description: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
+post_date: "2025-01-17 10:38:06"
+post_excerpt: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Enable or disable a connected integration by its ID with a PUT call to the Integration REST API"
+    rank_math_description: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
 ---
+
+The Enable/Disable Existing Integration API turns a Git Integration for Jira Data Center integration off or back on by its ID with a PUT request.
 
 > **Warning:** Only Jira admins can perform the Enable/Disable Existing Integration API call.
 

@@ -1,7 +1,9 @@
 ---
 
-title: Fix performance issues for nested cloned repositories with enabled Git Service Permissions mode
-description: Fix slow performance and high CPU on GIJ 4.19 and earlier when Git Service Permissions mode is on and nested repositories fail to clone during reindex.
+title: Fix nested repository performance issues in Jira Data Center
+description: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: troubleshooting
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "gauge"
     card_color: "red"
     card_description: "Fix slow performance and high CPU on GIJ 4.19 and earlier when Git Service Permissions mode is on and nested repositories fail to clone during reindex"
+    rank_math_description: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
 ---
+
+Git Integration for Jira Data Center 4.19 and earlier can slow down, with high CPU usage, when **Enforce Git service permissions** is on and each reindex keeps trying to clone nested repositories that fail. Upgrade to version 4.20 or later, or exclude those repositories with a JMESPath filter.
 
 <!-- TROUBLESHOOTING -->
 

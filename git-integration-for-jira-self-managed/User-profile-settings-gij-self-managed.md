@@ -1,7 +1,9 @@
 ---
 
-title: User profile settings
-description: Switch your Jira email notification format from text to HTML in user profile preferences so commit notification emails display in HTML.
+title: User profile settings for commit emails in Jira Data Center
+description: "Switch your Jira Data Center email format from text to HTML in your profile preferences so Git Integration for Jira commit emails display in HTML."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Switch your Jira Data Center email format from text to HTML in your profile preferences so Git Integration for Jira commit emails display in HTML."
 product: Git Integration for Jira Data Center
 feature: Commit Email Notifications
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "mail"
     card_color: "blue"
     card_description: "Switch your Jira email notification format from text to HTML in user profile preferences so commit notification emails display in HTML"
+    rank_math_description: "Switch your Jira Data Center email format from text to HTML in your profile preferences so Git Integration for Jira commit emails display in HTML."
 ---
 
-By default, Jira email notification format is text-only.
+By default, Jira email notification format is text-only, and so are the commit notification emails from Git Integration for Jira Data Center.
 
 <img src='/wp-content/uploads/gij-commit-email-view-text.png' width=589 height=256 style='display:block;margin:25px auto;max-width:100%' />
 

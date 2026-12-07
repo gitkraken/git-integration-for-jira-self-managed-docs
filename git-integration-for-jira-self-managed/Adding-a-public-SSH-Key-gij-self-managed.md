@@ -1,7 +1,9 @@
 ---
 
-title: Adding a public SSH Key
+title: Adding a public SSH key to your git host for Jira Data Center
 description: Add a public SSH key to your remote git host so its repositories can be connected to Git Integration for Jira over SSH.
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Add a public SSH key to your remote git host so its repositories can be connected to Git Integration for Jira over SSH."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "Add a public SSH key to your remote git host so its repositories can be connected to Git Integration for Jira over SSH"
+    rank_math_description: "Add a public SSH key to your remote git host so its repositories can be connected to Git Integration for Jira over SSH."
 ---
 
 Add a public SSH key to your remote git host to prepare its repositories for connection with the Git Integration for Jira app.

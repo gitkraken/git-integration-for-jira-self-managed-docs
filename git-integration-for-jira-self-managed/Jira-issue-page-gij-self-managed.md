@@ -1,7 +1,9 @@
 ---
 
-title: Jira issue page
-description: "See the Git tabs and panel features added to each Jira issue page, including Git Roll Up, Git Commits, branches, pull requests and tags."
+title: Git features on the Jira Data Center issue page
+description: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
 product: Git Integration for Jira Data Center
 feature: Development Panel
 content_type: overview
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "layout-sidebar-right"
     card_color: "blue"
     card_description: "See the Git tabs and panel features added to each Jira issue page, including Git Roll Up, Git Commits, branches, pull requests and tags"
+    rank_math_description: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
 ---
 
 If the Git Integration for Jira app is configured and licensed successfully, new tabs are added to each Jira issue.

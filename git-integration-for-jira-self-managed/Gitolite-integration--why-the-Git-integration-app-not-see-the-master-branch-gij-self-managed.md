@@ -1,7 +1,9 @@
 ---
 
-title: Gitolite integration - Why the Git integration app not see the master branch?
-description: Fix Gitolite repositories on the Jira server that show No commits or missing branch errors by correcting file permissions and the UMASK setting.
+title: Gitolite master branch missing in Git Integration for Jira Data Center
+description: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
 product: Git Integration for Jira Data Center
 feature: Tracked Folders
 content_type: troubleshooting
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "red"
     card_description: "Fix Gitolite repositories on the Jira server that show No commits or missing branch errors by correcting file permissions and the UMASK setting"
     git_hosts: ["gitolite"]
+    rank_math_description: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-After creating a new bare repository and integrating it to Jira Server via Git Integration for Jira app, I'm not able to see the last changes I made which contains smart commit tags thru the Repository Browser.
+After you create a new bare Gitolite repository and add it to Git Integration for Jira Data Center, the Repository Browser may not show your latest changes, including commits with smart commit tags.
 
 &nbsp;
 

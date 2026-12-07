@@ -1,7 +1,9 @@
 ---
 
-title: GitHub.com | GitHub Enterprise JMESPath filter examples
-description: Use example JMESPath expressions to include or exclude GitHub.com and GitHub Enterprise repositories by name when adding an integration.
+title: GitHub.com and GitHub Enterprise JMESPath Filters in Jira Data Center
+description: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: reference
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "amber"
     card_description: "Use example JMESPath expressions to include or exclude GitHub.com and GitHub Enterprise repositories by name when adding an integration"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
 ---
 
 ![](/wp-content/uploads/gij-github-mobile-logo-dark.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitHub integrations.
+In Git Integration for Jira Data Center, an optional JMESPath filter can be configured when adding GitHub integrations.
 
 &nbsp;
 

@@ -1,7 +1,9 @@
 ---
 
-title: Scheduled jobs general setting
-description: Configure the repository reindex interval and garbage collection job interval using scanning intervals or cron expressions.
+title: Scheduled jobs general setting for Jira Data Center
+description: "Git Integration for Jira Data Center schedules repository reindexing and garbage collection checks by an interval in minutes or a cron expression."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Git Integration for Jira Data Center schedules repository reindexing and garbage collection checks by an interval in minutes or a cron expression."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Configure the repository reindex interval and garbage collection job interval using scanning intervals or cron expressions"
+    rank_math_description: "Git Integration for Jira Data Center schedules repository reindexing and garbage collection checks by an interval in minutes or a cron expression."
 ---
 
 <!-- GENERAL SETTINGS -->
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting allows administrators to configure duration of jobs and the GC checkers.
+The Scheduled jobs settings in Git Integration for Jira Data Center set how often repository reindexing and the garbage collection and revision validation checkers run.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-scheduler-jobs.png' style='margin:25px auto;max-width:100%;display:block;' />
 

@@ -1,7 +1,9 @@
 ---
 
-title: Javadocs example - Create/delete/reindex a repository
-description: "Groovy ScriptRunner example that connects a repository, runs a synchronous reindex and optionally deletes it using GIJFacade."
+title: Create and reindex a repository with ScriptRunner in Jira Data Center
+description: "A ScriptRunner Groovy script connects a public GitHub repository to Git Integration for Jira Data Center, reindexes it synchronously, and can then delete it."
+post_date: "2022-07-13 11:45:23"
+post_excerpt: "A ScriptRunner Groovy script connects a public GitHub repository to Git Integration for Jira Data Center, reindexes it synchronously, and can then delete it."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: reference
@@ -17,8 +19,11 @@ llms_include: false
 tags: [scriptrunner, groovy, gijfacade, create repository, delete repository, reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "A ScriptRunner Groovy script connects a public GitHub repository to Git Integration for Jira Data Center, reindexes it synchronously, and can then delete it."
 ---
+
+After `gijFacade.createRepository()` connects a public GitHub repository to Git Integration for Jira Data Center, this ScriptRunner script reindexes it with `gijFacade.doReindexSynchronized()` and logs whether the reindex succeeded.
 
 ```groovy
 import com.onresolve.scriptrunner.runner.customisers.WithPlugin

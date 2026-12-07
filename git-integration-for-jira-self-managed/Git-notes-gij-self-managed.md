@@ -1,7 +1,9 @@
 ---
 
-title: Git notes
-description: "Add Jira issue keys and smart commit actions to existing commits with git notes, from the command line or with TortoiseGit, so they get indexed."
+title: Git notes in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
 product: Git Integration for Jira Data Center
 feature: Linking Commits to Issues
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "link"
     card_color: "blue"
     card_description: "Add Jira issue keys and smart commit actions to existing commits with git notes, from the command line or with TortoiseGit, so they get indexed"
+    rank_math_description: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
 ---
 
 The Git Integration for Jira app displays <a href='https://git-scm.com/docs/git-notes' target='_blank'>git notes</a> in the **Git Commits** tab:

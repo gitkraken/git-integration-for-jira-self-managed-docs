@@ -1,7 +1,9 @@
 ---
 
-title: Azure DevOps Services | Visual Studio Team Services (VSTS)
+title: Azure DevOps Services (VSTS) in Git Integration for Jira Data Center
 description: "Connect Azure DevOps Services or VSTS repositories to Jira Data Center with a personal access token, then link commits and create branches and pull requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect Azure DevOps Services or VSTS repositories to Jira Data Center with a personal access token, then link commits and create branches and pull requests."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect Azure DevOps Services or VSTS repositories to Jira Data Center with a personal access token, then link commits and create branches and pull requests"
     git_hosts: ["azure-devops"]
+    rank_math_description: "Connect Azure DevOps Services or VSTS repositories to Jira Data Center with a personal access token, then link commits and create branches and pull requests."
 ---
 
 > **Info:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/azure-devops-visual-studio-team-services-vsts-gij-cloud'>See the corresponding article</a>.
@@ -42,7 +45,7 @@ custom_fields:
 
 ## Integrate Azure DevOps/Visual Studio Team Services (VSTS) with Jira Data Center/Server
 
-Quickly learn how to connect Azure DevOps Repos/VSTS git repositories via Git Integration for Jira Data Center/Server.
+Git Integration for Jira Data Center imports the git repositories of an Azure DevOps Services or VSTS account with a personal access token, and connects or disconnects repositories as they are added to or removed from Azure DevOps.
 
 The Git Integration for Jira app supports Azure Repos.
 
@@ -80,7 +83,7 @@ The Git Integration for Jira DC app support the latest version of VSTS. Visual S
 
 ### Using Full feature integration
 
-This process requires an existing Microsoft account with Azure DevOps or VSTS **git** projects.
+Full feature integration requires an existing Microsoft account with Azure DevOps or VSTS **git** projects.
 
 We recommend using the Add new integration panel to connect multiple repositories from your Azure DevOps/VSTS account. This setup uses full feature integration offering functions and features not found on single repository connections.
 
@@ -155,7 +158,7 @@ Azure DevOps/VSTS git repositories are now connected to Jira Server.
 
 ### Single repository integration (Manual integration)
 
-> **Tip:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Tip:** Single repository integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing VSTS/Azure git repository. Look for the the VSTS/Azure repository URL on the repository project page.
 
@@ -196,7 +199,7 @@ For single repository connections, web link setup is optional. However, git link
 
 ### Linking Azure DevOps/VSTS git commits to Jira Data Center/Server
 
-This process requires a Azure DevOps/VSTS git repository.
+Linking commits to Jira requires an Azure DevOps/VSTS git repository.
 
 1.  On your web browser, login to your Azure DevOps/VSTS account then go to your working repository.
 
@@ -241,7 +244,7 @@ For more information on this feature, see [Documentation: Viewing commit code di
 
 ### Working with branches and pull requests
 
-This process requires a Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
+Creating branches and pull requests requires an Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
 
 &nbsp;
 

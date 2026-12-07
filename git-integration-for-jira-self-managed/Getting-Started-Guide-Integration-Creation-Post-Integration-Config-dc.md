@@ -1,7 +1,9 @@
 ---
 
-title: Integration creation and Post integration Configuration
-description: "Create your Git integrations in stages, then configure display names, required user PATs, Git service permissions and the reindex interval."
+title: Integration Creation and Configuration for Jira Data Center
+description: "Add integrations to Git Integration for Jira Data Center in stages, then set display names, Require user PAT, Git service permissions, and the reindex interval."
+post_date: "2024-08-06 17:50:31"
+post_excerpt: "Add integrations to Git Integration for Jira Data Center in stages, then set display names, Require user PAT, Git service permissions, and the reindex interval."
 product: Git Integration for Jira Data Center
 feature: Getting Started
 content_type: how-to
@@ -27,11 +29,14 @@ custom_fields:
     card_icon: "rocket"
     card_color: "purple"
     card_description: "Create your Git integrations in stages, then configure display names, required user PATs, Git service permissions and the reindex interval"
+    rank_math_description: "Add integrations to Git Integration for Jira Data Center in stages, then set display names, Require user PAT, Git service permissions, and the reindex interval."
 ---
+Create your Git Integration for Jira Data Center integrations one or two at a time, and let each finish its initial indexing before you add the next. Then edit each integration's display name, turn on **Require user PAT** and **Enforce Git service permissions**, and tune the reindex interval.
+
 ## Integration Creation
 ---
 ### Creating your integrations
-Ready for the fun part? It is time to create your integrations! For detailed step by step instructions on how to create the integrations by Git service, please refer to our Integration guides [Integration Guides](https://help.gitkraken.com/git-integration-for-jira-data-center/integration-guides-gij-self-managed/).
+For detailed step by step instructions on how to create the integrations by Git service, please refer to our [Integration Guides](https://help.gitkraken.com/git-integration-for-jira-data-center/integration-guides-gij-self-managed/).
 
 All of the planning and decision making from the previous steps get put to work during the integration creation process. You should now have confidence choosing which repositories to include, and which Project Association permissions to apply to limit visibility. We suggest that you disable any features that you will not be using before creating your integrations as discussed previously.
 

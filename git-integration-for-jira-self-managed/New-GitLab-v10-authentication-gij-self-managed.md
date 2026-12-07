@@ -1,7 +1,9 @@
 ---
 
-title: New GitLab v10+ authentication
+title: GitLab v10+ authentication in Git Integration for Jira Data Center
 description: Use GitLab personal access tokens instead of passwords to connect GitLab.com or GitLab Server v10 and newer to Git Integration for Jira.
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Use GitLab personal access tokens instead of passwords to connect GitLab.com or GitLab Server v10 and newer to Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: Personal Access Tokens
 content_type: concept
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "Use GitLab personal access tokens instead of passwords to connect GitLab.com or GitLab Server v10 and newer to Git Integration for Jira"
     git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Use GitLab personal access tokens instead of passwords to connect GitLab.com or GitLab Server v10 and newer to Git Integration for Jira."
 ---
 
-GitLab v10+ stopped accepting username/password credentials for API access and will only recognize Personal Access Tokens (PAT) and OAuth authentications. Service users are strongly advised to switch from using username/password for GitLab.com and newer versions of GitLab Server (CE/EE) to using Personal Access Tokens.
+GitLab v10+ stopped accepting username/password credentials for API access and will only recognize Personal Access Tokens (PAT) and OAuth authentications. Service users who connect GitLab.com or newer versions of GitLab Server (CE/EE) to Git Integration for Jira Data Center are strongly advised to switch from username/password to Personal Access Tokens.
 
 For GitLab Server service users, they won't see the issue until they upgrade their GitLab Servers to version 10 and higher. Git Integration for Jira app offers pre-v10 GitLab Server users as a Legacy connection option.
 

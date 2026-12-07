@@ -1,7 +1,9 @@
 ---
 
-title: Setting Project Permissions
-description: Limit which Jira projects are associated with an integration or repository to control where Git content is shown.
+title: Setting Project Permissions for Git Repositories in Jira Data Center
+description: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
 product: Git Integration for Jira Data Center
 feature: Permissions
 content_type: how-to
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "lock"
     card_color: "amber"
     card_description: "Limit which Jira projects are associated with an integration or repository to control where Git content is shown"
+    rank_math_description: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
 ---
 
 <!-- HOW TO ARTICLES -->
 
 ### Introduction
 
-By default - integrations (GitLab, GitHub, etc) and individual repositories are associated with all Jira projects. Jira administrators can limit which Jira projects are associated to integrations or individual repositories.
+By default, integrations (GitLab, GitHub, etc.) and individual repositories in Git Integration for Jira Data Center are associated with all Jira projects. Jira administrators can limit which Jira projects are associated to integrations or individual repositories.
 
 > **Info:** <b>Related Features</b><br>
 > Associating a Jira project with an integration or repository will limit repository content displaying in:<br><br>

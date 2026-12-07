@@ -1,7 +1,9 @@
 ---
 
-title: Gerrit JMESPath filter examples
-description: Use example JMESPath expressions to include or exclude Gerrit repositories by name when adding a Gerrit integration.
+title: JMESPath filter examples for Gerrit in Jira Data Center
+description: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: JMESPath Filters
 content_type: reference
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "amber"
     card_description: "Use example JMESPath expressions to include or exclude Gerrit repositories by name when adding a Gerrit integration"
     git_hosts: ["gerrit"]
+    rank_math_description: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
 ---
 
 ![](/wp-content/uploads/gerrit-banner-logo.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding Gerrit integrations.
+An optional JMESPath filter can be configured when adding Gerrit integrations to Git Integration for Jira Data Center.
 
 &nbsp;
 

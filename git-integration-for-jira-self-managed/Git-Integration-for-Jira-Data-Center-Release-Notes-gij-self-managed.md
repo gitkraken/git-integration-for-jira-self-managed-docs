@@ -2,6 +2,8 @@
 
 title: Git Integration for Jira Data Center/Server - Release Notes
 description: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
 product: Git Integration for Jira Data Center
 feature: Release Notes
 content_type: release-notes
@@ -24,6 +26,7 @@ custom_fields:
     nav_order: 40
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
 ---
 
 We publish new features, bug fixes, security updates/patches, and Jira compatibility regularly. Below are highlights of the changes.

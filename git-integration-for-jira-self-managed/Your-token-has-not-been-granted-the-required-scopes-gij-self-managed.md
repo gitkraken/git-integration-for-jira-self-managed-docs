@@ -1,7 +1,9 @@
 ---
 
 title: Your token has not been granted the required scopes
-description: Fix GitHub pull request indexing errors about insufficient token scopes by updating the personal access token with the extended scopes now required.
+description: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
+post_date: "2024-08-05 15:40:10"
+post_excerpt: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
 product: Git Integration for Jira Data Center
 feature: Personal Access Tokens
 content_type: troubleshooting
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "red"
     card_description: "Fix GitHub pull request indexing errors about insufficient token scopes by updating the personal access token with the extended scopes now required"
     git_hosts: ["github"]
+    rank_math_description: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Encountered some new errors on the Github PAT integration having issues indexing pull requests. The errors were pinpointing to insufficient roles on the personal access token.
+Pull request indexing can fail in Git Integration for Jira Data Center for a GitHub integration that uses a personal access token (PAT). The errors point to insufficient scopes on the personal access token.
 
 Error message:
 ```java

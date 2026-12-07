@@ -1,7 +1,9 @@
 ---
 
-title: Git integration features
-description: "Enable or disable GitKraken and GitLens deep links, Last Updated changes, the development panel, Git tags, JQL search and the activity stream."
+title: Git integration features settings in Jira Data Center
+description: "Git Integration for Jira Data Center lets admins turn GitKraken and GitLens deep links, Git tags, JQL search, and activity stream commits on or off."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Git Integration for Jira Data Center lets admins turn GitKraken and GitLens deep links, Git tags, JQL search, and activity stream commits on or off."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Enable or disable GitKraken and GitLens deep links, Last Updated changes, the development panel, Git tags, JQL search and the activity stream"
+    rank_math_description: "Git Integration for Jira Data Center lets admins turn GitKraken and GitLens deep links, Git tags, JQL search, and activity stream commits on or off."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-These group of settings affect how new commits are updated; how tags are displayed on Jira issues; and give administrators control -- if commit information in JQL searches and Git activity stream is shown or not.
+The Git integration features settings turn Git Integration for Jira Data Center features on or off: GitKraken and GitLens deep links, the Git integration panel and its Git tags on issue pages, JQL searching, and commits in the Jira activity stream. They also set whether new commits change the _Last Updated_ field of Jira issues.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-git-integration-options-417.png' style='display:block;margin:25px auto;max-width:100%;' />
 

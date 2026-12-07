@@ -1,7 +1,9 @@
 ---
 
-title: Connection Reset when Accessing the Database
+title: Connection reset when accessing the database in Jira Data Center
 description: Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure.
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure"
+    rank_math_description: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure."
 ---
 
 <!-- TROUBLESHOOTING -->

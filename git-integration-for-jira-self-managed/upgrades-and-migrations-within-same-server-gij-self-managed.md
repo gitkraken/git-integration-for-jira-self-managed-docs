@@ -1,7 +1,9 @@
 ---
 
-title: Upgrades and migrations within same server
-description: "Upgrade or migrate Jira on the same server, including Jira home path changes and Server to Data Center moves, without losing repository settings."
+title: Upgrades and migrations within the same server for Jira Data Center
+description: "Upgrade or migrate Jira on the same server with Git Integration for Jira Data Center, including Jira home path changes and Server to Data Center moves."
+post_date: "2022-09-08 17:13:15"
+post_excerpt: "Upgrade or migrate Jira on the same server with Git Integration for Jira Data Center, including Jira home path changes and Server to Data Center moves."
 product: Git Integration for Jira Data Center
 feature: Upgrades and Migration
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "arrow-big-up-lines"
     card_color: "amber"
     card_description: "Upgrade or migrate Jira on the same server, including Jira home path changes and Server to Data Center moves, without losing repository settings"
+    rank_math_description: "Upgrade or migrate Jira on the same server with Git Integration for Jira Data Center, including Jira home path changes and Server to Data Center moves."
 ---
 
 <!-- ADMINISTRATION -->
 
-The following instructions are for in-place upgrades + migrations of Jira on the same server (typically when upgrading version of Jira). See [Migration to another server](/git-integration-for-jira-data-center/migration-to-another-server-gij-self-managed) instructions for migrations to another server.
+When you upgrade or migrate Jira on the same server, typically to a newer Jira version, the steps for Git Integration for Jira Data Center depend on whether the Jira home path changes. See [Migration to another server](/git-integration-for-jira-data-center/migration-to-another-server-gij-self-managed) instructions for migrations to another server.
 
 
 > **Info:** We strongly recommend performing your migration in a test environment first. Do not migrate your production Jira server application until you are satisfied that your test environment upgrade is successful.
@@ -40,7 +43,7 @@ The following instructions are for in-place upgrades + migrations of Jira on the
 
 # GitServer ➜ GitServer
 
-Do note that the steps outlined in this section are also applicable to Jira Data Center instances.
+The steps for migrations within the same server also apply to Jira Data Center instances.
 
 ## Migration within the same server when Jira HOME path is unchanged
 

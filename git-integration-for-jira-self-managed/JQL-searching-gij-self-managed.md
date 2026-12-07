@@ -1,7 +1,9 @@
 ---
 
-title: JQL searching
-description: "Use the gitCommitsReferenced and gitBranch JQL fields to filter Jira issues by linked Git commits and branches, and learn the 65,000 issue limit."
+title: JQL searching with Git Integration for Jira Data Center
+description: "Filter Jira Data Center issues by linked Git commits and branches with the gitCommitsReferenced and gitBranch JQL fields from Git Integration for Jira."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Filter Jira Data Center issues by linked Git commits and branches with the gitCommitsReferenced and gitBranch JQL fields from Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: JQL Search
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "search"
     card_color: "blue"
     card_description: "Use the gitCommitsReferenced and gitBranch JQL fields to filter Jira issues by linked Git commits and branches, and learn the 65,000 issue limit"
+    rank_math_description: "Filter Jira Data Center issues by linked Git commits and branches with the gitCommitsReferenced and gitBranch JQL fields from Git Integration for Jira."
 ---
 
 The Git Integration for Jira app has added JQL operators and fields to query Jira using JQL and git context via the Jira search. Our custom fields serve as additional criteria that allow you to filter Jira issues based on associated Git branches and commit references.

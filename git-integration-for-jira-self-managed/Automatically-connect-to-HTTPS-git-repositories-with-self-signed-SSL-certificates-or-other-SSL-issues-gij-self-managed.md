@@ -1,7 +1,9 @@
 ---
 
-title: Automatically connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues
-description: Connect a self-hosted git server with a self-signed or expired SSL certificate through the Add new integration panel by ignoring certificate errors.
+title: Auto-connect self-signed HTTPS repositories to Jira Data Center
+description: "Connect a self-hosted git server with a self-signed or expired SSL certificate to Git Integration for Jira Data Center by ignoring certificate errors."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Connect a self-hosted git server with a self-signed or expired SSL certificate to Git Integration for Jira Data Center by ignoring certificate errors."
 product: Git Integration for Jira Data Center
 feature: Proxy and SSL
 content_type: how-to
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "Connect a self-hosted git server with a self-signed or expired SSL certificate through the Add new integration panel by ignoring certificate errors"
     git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "Connect a self-hosted git server with a self-signed or expired SSL certificate to Git Integration for Jira Data Center by ignoring certificate errors."
 ---
 
-Perform auto-connect integration with HTTPS git repositories that have self-signed SSL certificates or other SSL issues. For this guide, we will use GitLab as an example:
+The Add new integration panel in Git Integration for Jira Data Center can connect HTTPS git repositories that have self-signed SSL certificates or other SSL issues by ignoring certificate errors. The steps use GitLab as an example:
 
 1.  On your Jira dashboard, go to menu Git ➜ **Manage repositories**.
 

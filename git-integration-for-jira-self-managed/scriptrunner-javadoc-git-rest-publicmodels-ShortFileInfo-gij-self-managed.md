@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class Commit.ShortFileInfo
-description: "Commit.ShortFileInfo, the ScriptRunner API model for the file changes in a commit."
+description: "Read the changed files of a commit in Git Integration for Jira Data Center ScriptRunner scripts with Commit.ShortFileInfo, including lines added and deleted."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "Read the changed files of a commit in Git Integration for Jira Data Center ScriptRunner scripts with Commit.ShortFileInfo, including lines added and deleted."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "Commit.ShortFileInfo, the ScriptRunner API model for the file changes in a commit"
+    rank_math_description: "Read the changed files of a commit in Git Integration for Jira Data Center ScriptRunner scripts with Commit.ShortFileInfo, including lines added and deleted."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.publicmodels](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [ShortFileInfo](#) (this page)
 
-File changes information.
+ShortFileInfo describes how a Git commit changed one file in the Git Integration for Jira Data Center ScriptRunner API, with the file path and the lines added, changed, and deleted.
 
 
 ## Summary

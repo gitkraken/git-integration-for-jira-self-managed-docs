@@ -1,7 +1,9 @@
 ---
 
-title: Associating project permissions
-description: Restrict which Jira projects can see development information from a repository or integration by setting project associations.
+title: Associating project permissions in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
 product: Git Integration for Jira Data Center
 feature: Permissions
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "lock"
     card_color: "blue"
     card_description: "Restrict which Jira projects can see development information from a repository or integration by setting project associations"
+    rank_math_description: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
 ---
 
-Integrations and/or repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
+Integrations and/or repositories in Git Integration for Jira Data Center can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
 
 This feature is displayed on the following locations:
 

@@ -1,7 +1,9 @@
 ---
 
-title: Features
+title: Git Integration for Jira Data Center Features
 description: "Browse the list of Git Integration for Jira Data Center feature topics, from manager permissions and indexing to deep linking and automation."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Browse the list of Git Integration for Jira Data Center feature topics, from manager permissions and indexing to deep linking and automation."
 product: Git Integration for Jira Data Center
 feature: Documentation Overview
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     home_group: "links"
     home_order: 10
     card_description: "Learn more about all of the offered features"
+    rank_math_description: "Browse the list of Git Integration for Jira Data Center feature topics, from manager permissions and indexing to deep linking and automation."
 ---
 
-On this page you will find topics related to the supported features of the app.
+Git Integration for Jira Data Center features include indexing controls, Smart Commits, branch and pull/merge request creation from Jira issues, deep linking to the GitKraken Git client and GitLens, and the ScriptRunner and Jira Automation integrations.
 
 ---
 

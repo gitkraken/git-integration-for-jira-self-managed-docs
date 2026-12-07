@@ -1,7 +1,9 @@
 ---
 
-title: Commit-msg Hook
-description: "Install the commit-msg client-side hook, a Python script that rejects local commits whose messages lack a valid Jira issue key."
+title: Commit-msg Client-side Hook for Jira Data Center
+description: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
 product: Git Integration for Jira Data Center
 feature: Client-side Hooks
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "terminal-2"
     card_color: "green"
     card_description: "Install the commit-msg client-side hook, a Python script that rejects local commits whose messages lack a valid Jira issue key"
+    rank_math_description: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
 ---
 
-Every developer must have this hook on his local machine in order to:
+The commit-msg hook is a client-side Python script that rejects local commits whose messages lack a valid Jira Data Center issue key. Every developer must have this hook on their local machine in order to:
 
 *   Commit codes locally several times then pushes it to the server.
 *   Merge auto-commits with auto-messages without referencing to a Jira ticket.

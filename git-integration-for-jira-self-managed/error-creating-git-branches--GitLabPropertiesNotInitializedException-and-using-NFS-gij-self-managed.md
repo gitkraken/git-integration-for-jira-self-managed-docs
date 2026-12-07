@@ -1,7 +1,9 @@
 ---
 
-title: Error creating git branches and also using NFS
-description: Fix GitLabPropertiesNotInitializedException and similar errors when creating branches by checking repo.auto.json and NFS file locking support.
+title: Error creating git branches with NFS in Jira Data Center
+description: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
+post_date: "2023-05-23 13:54:35"
+post_excerpt: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: troubleshooting
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "red"
     card_description: "Fix GitLabPropertiesNotInitializedException and similar errors when creating branches by checking repo.auto.json and NFS file locking support"
+    rank_math_description: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
 ---
+
+Creating git branches with Git Integration for Jira Data Center can fail with `GitLabPropertiesNotInitializedException` when `repo.auto.json` holds invalid JSON or the NFS server cannot lock that file.
 
 <!-- I'm removing the long word from the title because it just clips through the right pane of the HC page -->
 

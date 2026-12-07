@@ -1,7 +1,9 @@
 ---
 
-title: SSH key file format is invalid
+title: SSH key file format is invalid in Git Integration for Jira Data Center
 description: Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira.
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "key"
     card_color: "red"
     card_description: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira"
+    rank_math_description: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira."
 ---
 
 <!-- TROUBLESHOOTING -->

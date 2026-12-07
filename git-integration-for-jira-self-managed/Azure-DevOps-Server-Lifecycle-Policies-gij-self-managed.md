@@ -1,7 +1,9 @@
 ---
 
-title: Azure DevOps Server Lifecycle Policies
+title: Azure DevOps Server Lifecycle Policies for Jira Data Center
 description: Find Microsoft lifecycle and support policy links for Azure DevOps Server used with Git Integration for Jira Data Center.
+post_date: "2022-05-05 22:26:34"
+post_excerpt: "Find Microsoft lifecycle and support policy links for Azure DevOps Server used with Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Policies (EOL / SLA)
 content_type: policy
@@ -25,11 +27,12 @@ custom_fields:
     nav_parent: "git-services-support-page"
     page_type: "content"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Find Microsoft lifecycle and support policy links for Azure DevOps Server used with Git Integration for Jira Data Center."
 ---
 
 <!-- this page is under Support page and EOL policies -->
 
-For information on product lifecycle and policies, see the topic links below:
+For information on the Azure DevOps Server product lifecycle and policies, see the topic links below:
 
 Search product lifecycle
 [https://support.microsoft.com/en-us/lifecycle/search/10453](https://support.microsoft.com/en-us/lifecycle/search/10453)

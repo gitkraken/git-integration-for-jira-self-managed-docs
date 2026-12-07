@@ -1,7 +1,9 @@
 ---
 
-title: Smart commits -- Basic commands
-description: "Learn the smart commit commands for comments, time logging, transitions, assignment, fix and affects versions and labels, with syntax and examples."
+title: Basic smart commit commands in Git Integration for Jira Data Center
+description: "Write #comment, #time, #assign, #fixversion, #label, and transition smart commits in Git Integration for Jira Data Center, with syntax and examples for each."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Write #comment, #time, #assign, #fixversion, #label, and transition smart commits in Git Integration for Jira Data Center, with syntax and examples for each."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Learn the smart commit commands for comments, time logging, transitions, assignment, fix and affects versions and labels, with syntax and examples"
+    rank_math_description: "Write #comment, #time, #assign, #fixversion, #label, and transition smart commits in Git Integration for Jira Data Center, with syntax and examples for each."
 ---
 
-There are smart commits commands that you can use in your commit messages. Read on to learn more details on each smart commit command and how they work.
+Smart commit commands in your commit messages let Git Integration for Jira Data Center comment on Jira issues, log time, transition and assign issues, and add fix versions, affects versions, and labels.
 
 ## \#comment
 
@@ -43,7 +46,7 @@ Examples:<br>
 `GIT-264 #comment Resolved conflicts.`<br>
 `GIT-1720 #comment Plugin version change from 2.8.2 to 2.8.3. Build number change from 69 to 70.`
 
-The above examples will add the specified comment text against the Jira issues.
+The examples will add the specified comment text against the Jira issues.
 
 > **Warning:** The committers’ email address in the git configuration must match with the email address of the corresponding Jira user (or vice versa) to comment on issues.
 
@@ -61,7 +64,7 @@ Examples:<br>
 `GIT-264 #time 1w 6d 13h 52m Total work logged.`<br>
 `GIT-1720 #time 1h 20m `Merged to master. Released to marketplace.`
 
-The above examples will add the respective time and worklog comment text against the Jira issues.
+The examples will add the respective time and worklog comment text against the Jira issues.
 
 > **Tip:** The Jira time tracking feature allows users to log the length of time spent working on issues. Jira administrators must have enabled this feature for this smart commit to work.
 

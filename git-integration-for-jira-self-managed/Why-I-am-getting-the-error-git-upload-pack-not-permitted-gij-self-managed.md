@@ -1,7 +1,9 @@
 ---
 
-title: Why I am getting the error, "git-upload-pack not permitted"?
-description: "Fix git-upload-pack not permitted errors by checking credentials, access permissions and proxy settings, and by comparing JGit debug logs with git output."
+title: Fix "git-upload-pack not permitted" errors in Jira Data Center
+description: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
+post_date: "2022-05-06 16:43:16"
+post_excerpt: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: troubleshooting
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "red"
     card_description: "Fix git-upload-pack not permitted errors by checking credentials, access permissions and proxy settings, and by comparing JGit debug logs with git output"
+    rank_math_description: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
 ---
 
-You are getting this error because of wrong login credentials or a permission issue.
+The `git-upload-pack not permitted` error in Git Integration for Jira Data Center comes from wrong login credentials or a permission issue.
 
 &nbsp;
 * * *
@@ -55,7 +58,7 @@ Check the integration properties for the **Username** and **Password/PAT** f
 
 ### Not Having Enough Access Permissions
 
-The other cause is not having enough access permissions to clone repositories. Try to clone a repository via the git client console using the correct `<JIRA_user>` on a Jira server. If an error is raised, the Git Integration for Jira app will also do the same.
+Another cause of the `git-upload-pack not permitted` error is not having enough access permissions to clone repositories. Try to clone a repository via the git client console using the correct `<JIRA_user>` on a Jira server. If an error is raised, the Git Integration for Jira app will also do the same.
 
 To install Git Integration for Jira app and clone a repository:
 

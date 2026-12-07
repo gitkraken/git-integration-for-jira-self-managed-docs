@@ -1,7 +1,9 @@
 ---
 
-title: Deep linking feature
-description: "Learn how deep linking lets you open repositories, commits, branches and tags from Jira in the GitKraken Git client or GitLens."
+title: Deep linking feature in Git Integration for Jira Data Center
+description: "Open repositories, commits, branches, and tags from Git Integration for Jira Data Center in the GitKraken Git client or the GitLens VS Code extension."
+post_date: "2023-03-21 15:23:49"
+post_excerpt: "Open repositories, commits, branches, and tags from Git Integration for Jira Data Center in the GitKraken Git client or the GitLens VS Code extension."
 product: Git Integration for Jira Data Center
 feature: Deep Linking
 content_type: overview
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "external-link"
     card_color: "purple"
     card_description: "Learn how deep linking lets you open repositories, commits, branches and tags from Jira in the GitKraken Git client or GitLens"
+    rank_math_description: "Open repositories, commits, branches, and tags from Git Integration for Jira Data Center in the GitKraken Git client or the GitLens VS Code extension."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 <br>
 
-Deep linking allows you to quickly move between Jira and your Git source code.
+Deep linking in Git Integration for Jira Data Center allows you to quickly move between Jira and your Git source code.
 
 We've added the ability to deep link from repositories, commits, branches, and tags throughout the Git Integration for Jira app into the [GitKraken Git client](https://www.gitkraken.com) and [GitLens VS Code extension](https://www.gitkraken.com/gitlens).
 

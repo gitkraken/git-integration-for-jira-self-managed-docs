@@ -1,7 +1,9 @@
 ---
 
-title: Viewing commit code diffs
-description: "Open the commit code diff dialog from the Repository Browser, project Git Commits tab or issue Git tabs and expand hidden lines."
+title: Viewing commit code diffs in Jira Data Center
+description: "The commit code diff dialog in Jira Data Center opens from the Repository Browser and Git tabs, and each click on a hidden-lines label shows up to 20 lines."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "The commit code diff dialog in Jira Data Center opens from the Repository Browser and Git tabs, and each click on a hidden-lines label shows up to 20 lines."
 product: Git Integration for Jira Data Center
 feature: Code Diff Viewing
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "file-diff"
     card_color: "blue"
     card_description: "Open the commit code diff dialog from the Repository Browser, project Git Commits tab or issue Git tabs and expand hidden lines"
+    rank_math_description: "The commit code diff dialog in Jira Data Center opens from the Repository Browser and Git tabs, and each click on a hidden-lines label shows up to 20 lines."
 ---
 
-Access the commit code diff dialog via the following locations:
+In Git Integration for Jira Data Center, the commit code diff dialog shows the file changes in a commit. Access the commit code diff dialog via the following locations:
 
 *   View a file on the **Repository Browser** _(Git menu ➜ **Repository browser**)_.
 

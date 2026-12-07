@@ -1,7 +1,9 @@
 ---
 
-title: Working with Custom API Path
-description: "Use a Custom API Path to limit which GitHub or GitLab repositories an integration retrieves, with example REST paths."
+title: Custom API Path for GitHub and GitLab in Jira Data Center
+description: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: reference
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "amber"
     card_description: "Use a Custom API Path to limit which GitHub or GitLab repositories an integration retrieves, with example REST paths"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed"]
+    rank_math_description: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
 ---
 
-The Custom API Path is a relative path that starts with "/".  The maximum allowed length is 2000 characters. The integration will use the relative REST API path to retrieve the list of tracked repositories.
+The Custom API Path in Git Integration for Jira Data Center is a relative path that starts with "/".  The maximum allowed length is 2000 characters. The integration will use the relative REST API path to retrieve the list of tracked repositories.
 
 The Custom API Path is called in the integration setup, settings changes, on a regular scheduled reindex and for a manual reindex.
 

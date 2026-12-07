@@ -1,7 +1,9 @@
 ---
 
-title: Git tags
-description: "Learn how lightweight and annotated Git tags appear in the Jira issue Git panel, how tags associate with issues, and how to enable and reindex tags safely."
+title: Git tags on Jira Data Center issues
+description: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
 product: Git Integration for Jira Data Center
 feature: Git Tags
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "tag"
     card_color: "blue"
     card_description: "Learn how lightweight and annotated Git tags appear in the Jira issue Git panel, how tags associate with issues, and how to enable and reindex tags safely"
+    rank_math_description: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
 ---
 
 The Git Integration for Jira app supports both lightweight and annotated tags. The tags are loaded separately from the rest of the Git Source Code.

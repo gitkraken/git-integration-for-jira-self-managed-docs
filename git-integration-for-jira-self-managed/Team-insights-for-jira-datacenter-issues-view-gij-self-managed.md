@@ -1,7 +1,9 @@
 ---
 
-title: Issues View - TIJ DC 
-description: "Use the Team Insights for Jira Issues View to review issue activity, sprint timelines and filter issues by activity, contributors and project."
+title: Issues View in Team Insights for Jira Data Center
+description: "The Issues View in Team Insights for Jira Data Center lists Jira issues with their activity and sprint timeline, filtered by activity, contributors, or project."
+post_date: "2024-12-31 07:27:18"
+post_excerpt: "The Issues View in Team Insights for Jira Data Center lists Jira issues with their activity and sprint timeline, filtered by activity, contributors, or project."
 product: Git Integration for Jira Data Center
 feature: Team Insights
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "chart-bar"
     card_color: "blue"
     card_description: "Use the Team Insights for Jira Issues View to review issue activity, sprint timelines and filter issues by activity, contributors and project"
+    rank_math_description: "The Issues View in Team Insights for Jira Data Center lists Jira issues with their activity and sprint timeline, filtered by activity, contributors, or project."
 ---
 
 ![](/wp-content/uploads/tij-datacenter-issues-view-start.png)
 
-The default view for the Team Insights for Jira app is the Issues View.
+The default view for the Team Insights for Jira Data Center app is the Issues View.
 
 You can switch to another view such as Issues or Epics (coming soon) by clicking their specific tabs. In Issues View, the epics issue list can be displayed along with the other general Jira issues.
 

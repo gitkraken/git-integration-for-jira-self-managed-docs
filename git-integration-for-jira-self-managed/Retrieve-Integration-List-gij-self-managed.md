@@ -1,7 +1,9 @@
 ---
 
-title: Retrieve Integration List API
-description: Get the list of connected integrations and their parameters with the Retrieve Integration List REST API.
+title: Retrieve Integration List API for Jira Data Center
+description: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the list of connected integrations and their parameters with the Retrieve Integration List REST API"
+    rank_math_description: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
 ---
 
-Retrieves the list of integrations and their respective parameter details from the git repository configuration.
+The Retrieve Integration List API returns the list of integrations and their parameter details from the Git Integration for Jira Data Center repository configuration.
 
 > **Warning:** Only Jira admins can perform the Retrieve Integration List API call.
 

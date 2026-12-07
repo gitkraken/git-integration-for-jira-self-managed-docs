@@ -1,7 +1,9 @@
 ---
 
-title: Associate Pull/Merge Requests to Issues Based on Commits
-description: Link pull/merge requests to Jira issues based on their commits and configure the related pull/merge request indexing settings in General settings.
+title: Associate Pull/Merge Requests to Jira Data Center Issues by Commits
+description: "Link pull/merge requests to Jira issues based on their commits with the pull/merge request indexing settings in Git Integration for Jira Data Center."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "Link pull/merge requests to Jira issues based on their commits with the pull/merge request indexing settings in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: concept
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "purple"
     card_description: "Link pull/merge requests to Jira issues based on their commits and configure the related pull/merge request indexing settings in General settings"
     git_hosts: ["github", "gitlab", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Link pull/merge requests to Jira issues based on their commits with the pull/merge request indexing settings in Git Integration for Jira Data Center."
 ---
 
 <!-- This falls under Features sidenav -->
 
 ### Introduction
 
-Starting with **v3.7.2+** of the Git Integration for Jira Server and Data Center app, we have added a new setting that allows for pull request (PR) and merge request (MR) indexing via API in **General Settings**. Additionally, in earlier versions, automatic indexing of PR/MRs cannot be avoided for auto-connect integrations.
+Git Integration for Jira Data Center can associate pull requests (PR) and merge requests (MR) with Jira issues based on their commits. Starting with **v3.7.2+**, a setting in **General Settings** controls PR/MR indexing via API; in earlier versions, automatic indexing of PR/MRs cannot be avoided for auto-connect integrations.
 
 Pull/merge requests appear automatically in the Git Integration panel based on the commits associated with the pull/merge request. This allows users who did not mention a Jira issue key in the PR/MR title or description, they will still be linked.
 
@@ -88,7 +91,7 @@ Turning this setting `ON` does not call commits on acquiring for existing pull/m
 
 #### What to do with the rate limit issues?
 
-With the index settings above, the rate limit issues can be ignored. At least, the user may turn the feature off, connect an integration, wait until the reindexing is completed, and then turn the feature back on.
+With the index settings, the rate limit issues can be ignored. At least, the user may turn the feature off, connect an integration, wait until the reindexing is completed, and then turn the feature back on.
 
 &nbsp;
 

@@ -1,7 +1,9 @@
 ---
 
-title: Creating and configuring SSH keys
-description: "Generate an RSA PEM SSH key pair on Windows, macOS or Linux, add the public key to your Git host and the private key to the app."
+title: Creating and configuring SSH keys for Jira Data Center
+description: "Generate an RSA PEM key pair on Windows, macOS, or Linux, then add the public key to your Git host and the private key to Git Integration for Jira Data Center."
+post_date: "2022-11-08 13:25:50"
+post_excerpt: "Generate an RSA PEM key pair on Windows, macOS, or Linux, then add the public key to your Git host and the private key to Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "key"
     card_color: "amber"
     card_description: "Generate an RSA PEM SSH key pair on Windows, macOS or Linux, add the public key to your Git host and the private key to the app"
+    rank_math_description: "Generate an RSA PEM key pair on Windows, macOS, or Linux, then add the public key to your Git host and the private key to Git Integration for Jira Data Center."
 ---
 
 <!-- how tos -->

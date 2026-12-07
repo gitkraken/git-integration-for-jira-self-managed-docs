@@ -1,7 +1,9 @@
 ---
 
-title: Adding Webhooks for GitHub
+title: GitHub Repository Webhooks for Jira Data Center
 description: Add a GitHub repository webhook for push and pull request events so Git Integration for Jira indexes new commits and pull requests right away.
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Add a GitHub repository webhook for push and pull request events so Git Integration for Jira indexes new commits and pull requests right away."
 product: Git Integration for Jira Data Center
 feature: Webhooks
 content_type: how-to
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "green"
     card_description: "Add a GitHub repository webhook for push and pull request events so Git Integration for Jira indexes new commits and pull requests right away"
     git_hosts: ["github"]
+    rank_math_description: "Add a GitHub repository webhook for push and pull request events so Git Integration for Jira indexes new commits and pull requests right away."
 ---
+
+To have Git Integration for Jira Data Center index GitHub commits and pull requests instantly, add a webhook to the repository with the app's secret URL as its payload URL. Select the **Pushes** and **Pull requests** events.
 
 > **Info:** Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
 > <div class='nextpara'>Supported webhook events:</div>
@@ -81,7 +86,7 @@ Configure webhook by logging in to your GitHub account:
 
 The Git Integration for Jira app supports GitHub pull request webhooks now.
 
-You will need to enable two (2) event triggers in your GitHub webhooks configuration _(Repo ➜ Settings ➜ Webhooks)_ for it to work properly. Under event triggers section, choose _**Let me select individual events**_ and then select both "**Pushes**" and "**Pull request**" triggers instead as outlined above in step **6**.
+You will need to enable two (2) event triggers in your GitHub webhooks configuration _(Repo ➜ Settings ➜ Webhooks)_ for it to work properly. Under event triggers section, choose _**Let me select individual events**_ and then select both "**Pushes**" and "**Pull request**" triggers instead as outlined in step **6**.
 
 ![](/wp-content/uploads/gij-github-pull-request-event-trigger-webhook.png)
 

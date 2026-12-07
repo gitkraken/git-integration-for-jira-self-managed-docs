@@ -1,7 +1,9 @@
 ---
 
-title: Smart commits helper
-description: Read the smart commit helper indicators next to commits to see whether a commit was processed as a smart commit or failed with an error.
+title: Smart commits helper in Git Integration for Jira Data Center
+description: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Read the smart commit helper indicators next to commits to see whether a commit was processed as a smart commit or failed with an error"
+    rank_math_description: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
 ---
 
-The smart commit helper is available at the following locations in Jira:
+The smart commit helper in Git Integration for Jira Data Center shows whether a commit was processed as a smart commit or failed with a smart commit error. It is available at the following locations in Jira:
 
 *   Issue ➜ **Git Commits tab**
 

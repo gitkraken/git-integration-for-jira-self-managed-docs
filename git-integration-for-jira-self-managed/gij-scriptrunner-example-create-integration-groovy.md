@@ -1,7 +1,9 @@
 ---
 
-title: Javadocs example - Connect to an integration
-description: Groovy ScriptRunner example that creates a GitLab integration with a JMESPath API filter using GIJFacade.createIntegration.
+title: Connect to an integration with ScriptRunner in Jira Data Center
+description: "Connect a GitLab integration with a personal access token and JMESPath filter to Git Integration for Jira Data Center from a ScriptRunner script."
+post_date: "2022-07-25 13:12:43"
+post_excerpt: "Connect a GitLab integration with a personal access token and JMESPath filter to Git Integration for Jira Data Center from a ScriptRunner script."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: reference
@@ -17,8 +19,11 @@ llms_include: false
 tags: [scriptrunner, groovy, gijfacade, create integration, jmespath]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Connect a GitLab integration with a personal access token and JMESPath filter to Git Integration for Jira Data Center from a ScriptRunner script."
 ---
+
+`gijFacade.createIntegration()` connects a new integration to Git Integration for Jira Data Center from ScriptRunner; this example builds a GitLab `IntegrationRequest` with a personal access token, a display name, and a JMESPath API filter.
 
 ```groovy
 import com.onresolve.scriptrunner.runner.customisers.WithPlugin

@@ -1,7 +1,9 @@
 ---
 
-title: View integration or repository properties
-description: "View the basic properties of a connected repository or integration, such as status, last indexed time, host URL, root and origin."
+title: View integration or repository properties in Jira Data Center
+description: "Each repository or integration connected to Git Integration for Jira Data Center has a details view with its status, last indexed time, and host URL."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Each repository or integration connected to Git Integration for Jira Data Center has a details view with its status, last indexed time, and host URL."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "View the basic properties of a connected repository or integration, such as status, last indexed time, host URL, root and origin"
+    rank_math_description: "Each repository or integration connected to Git Integration for Jira Data Center has a details view with its status, last indexed time, and host URL."
 ---
 <img src='/wp-content/uploads/gij-gitserver-gitmgr-view-details-01.png' style='display:block;margin:25px auto;max-width:100%' />
 
 &nbsp;
 
-Click the view <img src='/wp-content/uploads/eye-icon.png' style='margin:0 3px'> icon to see basic git repository details for the selected integration/repository:
+Click the view <img src='/wp-content/uploads/eye-icon.png' style='margin:0 3px'> icon to see basic git repository details for the selected integration/repository in Git Integration for Jira Data Center:
 
 <table>
     <thead>

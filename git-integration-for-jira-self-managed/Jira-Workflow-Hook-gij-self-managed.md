@@ -1,7 +1,9 @@
 ---
 
-title: Jira Workflow Hook
-description: "Use JavaScript workflow hooks as an alternative to smart commits to act on Jira issues, documented in the external GitHub repository."
+title: Jira Workflow Hook in Git Integration for Jira Data Center
+description: "Act on Jira Data Center issues with JavaScript workflow hooks instead of Smart Commits, as documented in the jira-git-workflow-hooks repository on GitHub."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Act on Jira Data Center issues with JavaScript workflow hooks instead of Smart Commits, as documented in the jira-git-workflow-hooks repository on GitHub."
 product: Git Integration for Jira Data Center
 feature: Workflow Hooks
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "git-merge"
     card_color: "green"
     card_description: "Use JavaScript workflow hooks as an alternative to smart commits to act on Jira issues, documented in the external GitHub repository"
+    rank_math_description: "Act on Jira Data Center issues with JavaScript workflow hooks instead of Smart Commits, as documented in the jira-git-workflow-hooks repository on GitHub."
 ---
 
-Use JavaScript as another workflow to operate Jira aside from Smart Commits.
+Jira workflow hooks in Git Integration for Jira Data Center use JavaScript to operate Jira, as an alternative to Smart Commits.
 
 For more information, see <a href='https://github.com/BigBrassBand/jira-git-workflow-hooks' target='_blank'><b>https://github.com/BigBrassBand/jira-git-workflow-hooks »</b></a>.
 

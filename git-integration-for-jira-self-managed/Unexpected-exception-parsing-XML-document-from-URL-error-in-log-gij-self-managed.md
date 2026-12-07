@@ -1,7 +1,9 @@
 ---
 
 title: Unexpected exception parsing XML document from URL error in log
-description: Fix the Unexpected exception parsing XML document from URL error that can stop the app from enabling by clearing the corrupted Jira plugins cache.
+description: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Fix the Unexpected exception parsing XML document from URL error that can stop the app from enabling by clearing the corrupted Jira plugins cache"
+    rank_math_description: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
 ---
 
 <!-- TROUBLESHOOTING -->

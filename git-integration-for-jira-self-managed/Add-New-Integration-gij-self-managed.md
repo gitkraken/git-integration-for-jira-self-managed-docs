@@ -1,7 +1,9 @@
 ---
 
-title: Add New Integration API
-description: "Add a new Git host integration to the repository configuration with a POST call to the Integration REST API, with every request parameter explained."
+title: Add New Integration API in Git Integration for Jira Data Center
+description: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Add a new Git host integration to the repository configuration with a POST call to the Integration REST API, with every request parameter explained"
+    rank_math_description: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
 ---
 
-Adds a new integration to the git configuration list via the API call.
+The Add New Integration API adds a new integration to the Git Integration for Jira Data Center git configuration list.
 
 > **Warning:** Only Jira admins can perform the Add New Integration API call.
 

@@ -1,7 +1,9 @@
 ---
 
-title: Branches API
-description: "Get the list of Git branches associated with a Jira issue through the Branches REST API, with request formats and example responses."
+title: Branches API in Git Integration for Jira Data Center
+description: "Get the branches linked to a Jira issue, through its commits or by branch name, with the Branches REST API requests in Git Integration for Jira Data Center."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "Get the branches linked to a Jira issue, through its commits or by branch name, with the Branches REST API requests in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the list of Git branches associated with a Jira issue through the Branches REST API, with request formats and example responses"
+    rank_math_description: "Get the branches linked to a Jira issue, through its commits or by branch name, with the Branches REST API requests in Git Integration for Jira Data Center."
 ---
 
-The Branches REST API will obtain list of branches associated to a Jira issue.
+The Git Integration for Jira Data Center Branches REST API returns the list of branches associated with a Jira issue.
 
 > **Warning:** There are two types of users who can perform the Branches API call:
 > <ol style='margin-bottom:-10px'>
@@ -149,7 +152,7 @@ Result:
 
 ### I made the correct request but I don't see the expected branches in the results?
 
-If the issue displays these branches while the request does not, the likely explanation is that, the request is being executed by a user who lacks sufficient permissions to access the repository. (See the yellow infobox above.)
+If the issue displays these branches while the request does not, the likely explanation is that, the request is being executed by a user who lacks sufficient permissions to access the repository. (See the yellow infobox.)
 
 For a quick check, it is possible to omit the issue key in the request.
 

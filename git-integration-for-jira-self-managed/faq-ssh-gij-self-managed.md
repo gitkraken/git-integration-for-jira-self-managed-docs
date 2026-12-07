@@ -1,7 +1,9 @@
 ---
 
-title: SSH FAQ
-description: "Learn how to create SSH keys on Windows, macOS and Linux, add them to your Git host and Jira, and connect SSH Git repositories to Jira."
+title: Git Integration for Jira Data Center SSH FAQ
+description: "To connect SSH Git repositories to Git Integration for Jira Data Center, create a key pair on Windows, macOS, or Linux and add the public key to your Git host."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "To connect SSH Git repositories to Git Integration for Jira Data Center, create a key pair on Windows, macOS, or Linux and add the public key to your Git host."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: faq
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "key"
     card_color: "purple"
     card_description: "Learn how to create SSH keys on Windows, macOS and Linux, add them to your Git host and Jira, and connect SSH Git repositories to Jira"
+    rank_math_description: "To connect SSH Git repositories to Git Integration for Jira Data Center, create a key pair on Windows, macOS, or Linux and add the public key to your Git host."
 ---
 
-This page contains related questions on Git Integration for Jira app SSH connections in Jira.
+SSH Git repositories connect to Git Integration for Jira Data Center with an SSH key pair: the public key goes to your Git host, and the private key goes to the app when you connect the repository.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Help%20on%20SSH%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Help%20on%20SSH%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [Creating and configuring SSH keys (Windows/MacOS/Linux)](#creating-and-configuring-ssh-keys-windowsmacoslinux)
     - [1\. Acquire SSH Git Repository URL](#1-acquire-ssh-git-repository-url)

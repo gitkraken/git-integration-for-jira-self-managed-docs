@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class GIJException
-description: "GIJException, the public exception thrown by the Git Integration for Jira ScriptRunner API, with its constructors and inherited methods."
+description: "GIJException is the public exception thrown by the Git Integration for Jira Data Center ScriptRunner API, with its GitPluginException constructor."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "GIJException is the public exception thrown by the Git Integration for Jira Data Center ScriptRunner API, with its GitPluginException constructor."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "GIJException, the public exception thrown by the Git Integration for Jira ScriptRunner API, with its constructors and inherited methods"
+    rank_math_description: "GIJException is the public exception thrown by the Git Integration for Jira Data Center ScriptRunner API, with its GitPluginException constructor."
 ---
 
 * Package [com.bigbrassband.jira.git.exceptions](#)
@@ -35,7 +38,7 @@ custom_fields:
 All implemented interfaces :
 *  *[Serializable](https://docs.oracle.com/javase/8/docs/api/java/io/Serializable.html)* 
 
-It's a public Git Plugin Exception.
+GIJException is the public Git Plugin Exception thrown by the Git Integration for Jira Data Center ScriptRunner API.
 
 
 ## Summary

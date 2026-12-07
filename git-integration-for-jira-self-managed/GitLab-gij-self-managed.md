@@ -1,7 +1,9 @@
 ---
 
-title: GitLab.com
+title: Connect GitLab.com to Jira Data Center
 description: "Connect GitLab.com repositories to Jira Data Center with a personal or group access token, set permissions, and create branches and merge requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect GitLab.com repositories to Jira Data Center with a personal or group access token, set permissions, and create branches and merge requests."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect GitLab.com repositories to Jira Data Center with a personal or group access token, set permissions, and create branches and merge requests"
     git_hosts: ["gitlab"]
+    rank_math_description: "Connect GitLab.com repositories to Jira Data Center with a personal or group access token, set permissions, and create branches and merge requests."
 ---
 
 > **Info:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/gitlab-com-gij-cloud'>See the corresponding article</a>.
@@ -40,7 +43,7 @@ custom_fields:
 
 ## Integrate GitLab.com with Jira Data Center/Server
 
-GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users are strongly advised to switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
+For GitLab.com, Git Integration for Jira Data Center connects with a personal access token, preferably from a GitLab user created for the integration, with `read_repository` scope to view commits or `api` scope to also create branches and merge requests. GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) prefers this type of authentication for accessing the git repositories. Service users are strongly advised to switch from using username/password to using Personal Access Tokens (PAT) for GitLab.com.
 
 > **Danger:** <b>GitLab API</b><br>
 > Support for Gitlab API v3 is deprecated. We recommend to use <b>GitLab API v4</b> when adding new integrations for increased security.
@@ -49,8 +52,6 @@ GitLab introduced personal access tokens (PAT) since version 8.8 and now (v10+) 
 > Starting v4.19+, we will be dropping support for GitLab legacy integrations.<br>
 
 &nbsp;
-
-Quickly learn how to connect GitLab.com git repositories via Git Integration for Jira app.
 
 &nbsp;
 * * *
@@ -122,7 +123,7 @@ The Git Integration for Jira app natively supports group access tokens (GAT), al
 
 ### Using Full feature integration
 
-This process requires an existing GitLab.com account.
+Full feature integration requires an existing GitLab.com account.
 
 We recommend using the Add new integration panel to connect multiple repositories from your GitLab.com account. This setup uses full feature integration offering functions and features not found on single repository connections.
 
@@ -207,7 +208,7 @@ There will be a slight delay in adding 2FA-enabled repositories compared to othe
 
 ### Single repository (Manual integration)
 
-> **Info:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Info:** Single repository integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing GitLab git repository. Look for the GitLab repository URL on the repository project page.
 
@@ -259,7 +260,7 @@ For more information about this feature, see [Documentation: Viewing commit code
 
 ### Working with branches and merge requests
 
-This process requires a GitLab git repository and a PAT with `api` scope.
+Creating branches and merge requests requires a GitLab git repository and a PAT with `api` scope.
 
 For GitLab Group, the user must have the **Write** permissions and the `api` PAT scope.
 

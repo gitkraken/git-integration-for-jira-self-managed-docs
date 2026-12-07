@@ -1,7 +1,9 @@
 ---
 
-title: Show tracked or integration repositories
-description: "Open the list of repositories inside a tracked folder or integration, filter it, and enable or disable individual repositories."
+title: Show tracked or integration repositories in Jira Data Center
+description: "Open the repositories inside a tracked folder or integration in Git Integration for Jira Data Center, filter the list, and enable or disable each one."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Open the repositories inside a tracked folder or integration in Git Integration for Jira Data Center, filter the list, and enable or disable each one."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Open the list of repositories inside a tracked folder or integration, filter it, and enable or disable individual repositories"
+    rank_math_description: "Open the repositories inside a tracked folder or integration in Git Integration for Jira Data Center, filter the list, and enable or disable each one."
 ---
 
-On the <b>Manage Git Repositories</b> page, click the <img src='/wp-content/uploads/actions-icon.png' /> icon under the <b>Actions</b> column then select:
+On the <b>Manage Git Repositories</b> page in Git Integration for Jira Data Center, click the <img src='/wp-content/uploads/actions-icon.png' /> icon under the <b>Actions</b> column then select:
 
 *   For tracked folders  –  **Show tracked repositories**.
 

@@ -1,7 +1,9 @@
 ---
 
-title: GitHub App integration
+title: GitHub App integration with Jira Data Center
 description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
+post_date: "2022-08-16 11:05:27"
+post_excerpt: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -29,9 +31,10 @@ custom_fields:
     card_color: "green"
     card_description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting"
     git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
 ---
 
-GitHub offers a variety of integration options, including: API, OAuth, and more recently GitHub Apps. There are a number of benefits to using GitHub app over OAuth:
+In Git Integration for Jira Data Center, a GitHub App connects the repositories of a GitHub organization on GitHub.com, GitHub Enterprise Cloud, or GitHub Enterprise Server, after an admin installs it in that organization. GitHub offers a variety of integration options, including: API, OAuth, and more recently GitHub Apps. There are a number of benefits to using GitHub app over OAuth:
 
 *   GitHub apps are by nature an organization installation. A separate GitHub account or service user is not required.
 

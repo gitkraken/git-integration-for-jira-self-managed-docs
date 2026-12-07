@@ -1,7 +1,9 @@
 ---
 
-title: Managing repository or integration configuration
-description: "Understand the columns of the repository and integration list, including status values, and where to manage connections via Actions."
+title: Managing repository or integration configuration in Jira Data Center
+description: "The repository list in Git Integration for Jira Data Center shows each repository or integration's index status, with an Actions menu for managing it."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "The repository list in Git Integration for Jira Data Center shows each repository or integration's index status, with an Actions menu for managing it."
 product: Git Integration for Jira Data Center
 feature: Repository Setup
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "database"
     card_color: "blue"
     card_description: "Understand the columns of the repository and integration list, including status values, and where to manage connections via Actions"
+    rank_math_description: "The repository list in Git Integration for Jira Data Center shows each repository or integration's index status, with an Actions menu for managing it."
 ---
 
-Manage connected repositories or integration via the ![](/wp-content/uploads/actions-icon.png) **Actions** commands on the git configuration page.
+Manage connected repositories or integration in Git Integration for Jira Data Center via the ![](/wp-content/uploads/actions-icon.png) **Actions** commands on the git configuration page.
 
 ### Introduction
 

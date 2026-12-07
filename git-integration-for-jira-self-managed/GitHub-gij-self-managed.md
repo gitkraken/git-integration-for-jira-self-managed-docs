@@ -1,7 +1,9 @@
 ---
 
-title: GitHub.com
+title: Connect GitHub.com to Jira Data Center
 description: "Connect GitHub.com repositories to Jira Data Center with a personal access token, set organization permissions, and create branches and pull requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect GitHub.com repositories to Jira Data Center with a personal access token, set organization permissions, and create branches and pull requests."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect GitHub.com repositories to Jira Data Center with a personal access token, set organization permissions, and create branches and pull requests"
     git_hosts: ["github"]
+    rank_math_description: "Connect GitHub.com repositories to Jira Data Center with a personal access token, set organization permissions, and create branches and pull requests."
 ---
 
 > **Tip:** These instructions apply to instances on Free, Team, Cloud Enterprise (including <a href="https://docs.github.com/en/enterprise-cloud@latest/admin/managing-iam/understanding-iam-for-enterprises/about-enterprise-managed-users" target="_blank"><b>EMU</b></a>) plans hosted on GitHub.com.
@@ -44,7 +47,7 @@ custom_fields:
 
 ## Integrate GitHub.com with Jira Data Center/Server
 
-Quickly learn how to connect GitHub.com git repositories via Git Integration for Jira Data Center app.
+Connect GitHub.com repositories to Git Integration for Jira Data Center with a personal access token through the Add new integration panel, or connect a single repository over SSH or HTTPS.
 
 &nbsp;
 * * *
@@ -251,7 +254,7 @@ There will be a slight delay in adding 2FA-enabled repositories compared to othe
 
 ### Single repository (Manual integration)
 
-> **Warning:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Warning:** Single repository (manual) integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing GitHub git repository. Look for the GitHub repository URL on the repository project page.
 

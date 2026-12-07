@@ -1,7 +1,9 @@
 ---
 
-title: Retrieve Repository List
-description: "Get the list of repositories mapped to a Jira project, or all repositories, with the Retrieve Repository List REST API."
+title: Retrieve Repository List API in Git Integration for Jira Data Center
+description: "Get the Git Integration for Jira Data Center repositories mapped to a Jira project, or all of them, with the Retrieve Repository List REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Get the Git Integration for Jira Data Center repositories mapped to a Jira project, or all of them, with the Retrieve Repository List REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the list of repositories mapped to a Jira project, or all repositories, with the Retrieve Repository List REST API"
+    rank_math_description: "Get the Git Integration for Jira Data Center repositories mapped to a Jira project, or all of them, with the Retrieve Repository List REST API."
 ---
 
-Retrieves list of repositories mapped to a given project.
+Retrieves the list of Git Integration for Jira repositories mapped to a given project.
 
 > **Info:** Any Jira user can perform the Retrieve Repository List API call.
 

@@ -1,7 +1,9 @@
 ---
 
-title: Proxy settings on adding integrations (except AWS CodeCommit)
-description: Configure Jira HTTP and HTTPS proxy parameters for Git host integrations and check whether connections go through a proxy.
+title: Proxy settings for Jira Data Center integrations except AWS CodeCommit
+description: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
 product: Git Integration for Jira Data Center
 feature: Proxy and SSL
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "shield-lock"
     card_color: "amber"
     card_description: "Configure Jira HTTP and HTTPS proxy parameters for Git host integrations and check whether connections go through a proxy"
+    rank_math_description: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
 ---
+
+To add Git Integration for Jira Data Center integrations (other than AWS CodeCommit) through a proxy, set both the HTTP and HTTPS proxy parameters for Jira.
 
 <!-- how to -->
 

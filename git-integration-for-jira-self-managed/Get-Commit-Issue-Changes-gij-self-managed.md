@@ -1,7 +1,9 @@
 ---
 
-title: Get Commit Issue Changes API
-description: List the Jira issues associated with a specific commit in a repository using the Get Commit Issue Changes REST API.
+title: Get Commit Issue Changes API for Jira Data Center
+description: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "List the Jira issues associated with a specific commit in a repository using the Get Commit Issue Changes REST API"
+    rank_math_description: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
 ---
 
 <!-- commits REST API -->
 
-Returns the list of issues associated with the commit from the specified repository.
+The Get Commit Issue Changes API in Git Integration for Jira Data Center returns the list of issues associated with the commit from the specified repository.
 
 > **Info:** There are two types of users who can perform the Get Commit Issue Changes API call:
 > <ol style='margin-bottom:-20px'>

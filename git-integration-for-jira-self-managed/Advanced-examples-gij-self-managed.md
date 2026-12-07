@@ -1,7 +1,9 @@
 ---
 
-title: Smart commits - Advanced examples
-description: "See smart commit examples that combine actions and issues, including time logging, comments, resolving and multi-line commit messages."
+title: Advanced smart commit examples for Jira Data Center
+description: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: reference
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "See smart commit examples that combine actions and issues, including time logging, comments, resolving and multi-line commit messages"
+    rank_math_description: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
 ---
+
+A single smart commit in Git Integration for Jira Data Center can run several actions on several Jira issues, and a smart commit message can span multiple lines.
 
 <!-- smart commits advanced examples -->
 
@@ -90,7 +95,7 @@ in Jira on several lines
 \#time 1h 30m
 ```
 
-_This is the equivalent smart commit message based from the above example._
+_This is the equivalent smart commit message based from the example._
 
 * * *
 

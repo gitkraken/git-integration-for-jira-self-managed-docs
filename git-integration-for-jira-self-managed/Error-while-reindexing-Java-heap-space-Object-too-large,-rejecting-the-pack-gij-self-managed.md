@@ -1,7 +1,9 @@
 ---
 
-title: Error while reindexing - Java heap space / Object too large, rejecting the pack
-description: "Resolve reindex errors for Git objects over 2GB by cleaning repository history, moving large files to Git LFS, or filtering the repository out."
+title: Reindex error Java heap space / Object too large in Jira Data Center
+description: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: troubleshooting
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "refresh"
     card_color: "red"
     card_description: "Resolve reindex errors for Git objects over 2GB by cleaning repository history, moving large files to Git LFS, or filtering the repository out"
+    rank_math_description: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
 ---
 
 <!-- TROUBLESHOOTING -->

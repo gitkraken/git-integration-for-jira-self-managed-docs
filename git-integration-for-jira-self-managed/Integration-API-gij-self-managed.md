@@ -1,7 +1,9 @@
 ---
 
-title: Integration API
-description: "Find the Integration REST API endpoints for adding, updating, removing and retrieving Git host integrations."
+title: Integration API for Git Integration for Jira Data Center
+description: "The Integration REST API in Git Integration for Jira Data Center adds, updates, removes, and retrieves Git host integrations, for Jira admins only."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "The Integration REST API in Git Integration for Jira Data Center adds, updates, removes, and retrieves Git host integrations, for Jira admins only."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Find the Integration REST API endpoints for adding, updating, removing and retrieving Git host integrations"
+    rank_math_description: "The Integration REST API in Git Integration for Jira Data Center adds, updates, removes, and retrieves Git host integrations, for Jira admins only."
 ---
 
-Add or manage one or more repositories/integrations using the Integration REST API.
+Add or manage one or more Git Integration for Jira repositories/integrations using the Integration REST API.
 
 Only Jira admins can perform the Integration API call.
 

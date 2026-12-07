@@ -1,7 +1,9 @@
 ---
 
-title: Import existing repositories via Bulk change
+title: Import existing repositories via Bulk change in Jira Data Center
 description: Import a TSV file with Bulk change to update the settings of repositories already configured in Git Integration for Jira.
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Import a TSV file with Bulk change to update the settings of repositories already configured in Git Integration for Jira."
 product: Git Integration for Jira Data Center
 feature: Bulk Change
 content_type: how-to
@@ -27,10 +29,11 @@ custom_fields:
     card_icon: "table-import"
     card_color: "blue"
     card_description: "Import a TSV file with Bulk change to update the settings of repositories already configured in Git Integration for Jira"
+    rank_math_description: "Import a TSV file with Bulk change to update the settings of repositories already configured in Git Integration for Jira."
 ---
 For administrators who have several repositories, the Git Integration for Jira app allows you to import multiple repository configuration using a **.tsv** file. This will make managing large Git repository lists more efficient.
 
-If you already have the formatted .tsv file ready for import such as the exported bulk change configuration from a couple of pages back:
+If you already have the formatted .tsv file ready for import such as the exported bulk change configuration:
 
 1.  On the manage git configuration page, go to Bulk change ➜ **2\. Import configuration**. The following dialog is displayed.
 

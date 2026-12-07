@@ -1,7 +1,9 @@
 ---
 
-title: Smart commits overview
-description: "Get an overview of smart commits, their basic syntax and the configuration requirements for acting on Jira issues from commit messages."
+title: Smart commits overview in Git Integration for Jira Data Center
+description: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
 product: Git Integration for Jira Data Center
 feature: Smart Commits
 content_type: concept
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "purple"
     card_description: "Get an overview of smart commits, their basic syntax and the configuration requirements for acting on Jira issues from commit messages"
+    rank_math_description: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
 ---
 
 ### Introduction
 
-Smart commits allows your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
+Smart commits in Git Integration for Jira Data Center allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
 
 The Git Integration for Jira app, the smart commit processing is **active by default** and can be enabled/disabled via the repository configuration:
 

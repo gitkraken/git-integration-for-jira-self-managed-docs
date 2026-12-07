@@ -1,7 +1,9 @@
 ---
 
-title: Pull or merge requests (Development panel)
-description: "Create pull or merge requests from the Jira development panel, link them to issues through the title, and cancel pull request reindexing."
+title: Pull or merge requests in the Jira Data Center development panel
+description: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: how-to
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "Create pull or merge requests from the Jira development panel, link them to issues through the title, and cancel pull request reindexing"
     git_hosts: ["github", "gitlab", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
 ---
 
-The **Pull Requests** (GitHub or other connected git hosts) or **Merge Requests** (if GitLab is connected) section lists the merge/pull requests and their status. All merge/pull requests from all types of sources are shown here (for now, GitLab/GitHub/Azure/TFS/VSTS).
+In Git Integration for Jira Data Center, the **Pull Requests** (GitHub or other connected git hosts) or **Merge Requests** (if GitLab is connected) section of the developer panel lists the merge/pull requests and their status. All merge/pull requests from all types of sources are shown here (for now, GitLab/GitHub/Azure/TFS/VSTS).
 
 The displayed information depends on which supported git hosts are connected to Jira. For example:
 
@@ -83,7 +86,7 @@ If the [Require User PAT option](/git-integration-for-jira-data-center/require
 
 ### GitLab merge request
 
-If you want to create a merge request for GitLab, click **Create merge request**. It has the same process described in the pull request creation steps above.
+If you want to create a merge request for GitLab, click **Create merge request**. It has the same process described in the pull request creation steps.
 
 The merge request is displayed on the developer panel and will also be associated to the mentioned Jira issue by fulfilling the following condition:
 

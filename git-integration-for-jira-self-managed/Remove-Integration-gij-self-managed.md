@@ -1,7 +1,9 @@
 ---
 
-title: Remove Integration API
-description: "Delete an integration from the app configuration, and optionally its files, with a DELETE call to the Integration REST API."
+title: Remove Integration API for Git Integration for Jira Data Center
+description: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Delete an integration from the app configuration, and optionally its files, with a DELETE call to the Integration REST API"
+    rank_math_description: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
 ---
 
 Deletes the existing integration from the Git Integration for Jira app repository configuration.

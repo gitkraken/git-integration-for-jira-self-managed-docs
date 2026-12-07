@@ -1,7 +1,9 @@
 ---
 
-title: App Support
+title: Git Integration for Jira Data Center App Support
 description: "Check which Jira Data Center versions and JDK releases each Git Integration for Jira version supports, plus Jira Server end-of-life and migration guidance."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Check which Jira Data Center versions and JDK releases each Git Integration for Jira version supports, plus Jira Server end-of-life and migration guidance."
 product: Git Integration for Jira Data Center
 feature: Support
 content_type: policy
@@ -24,6 +26,7 @@ custom_fields:
     nav_order: 170
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Check which Jira Data Center versions and JDK releases each Git Integration for Jira version supports, plus Jira Server end-of-life and migration guidance."
 ---
 
 The Git Integration for Jira app (GIJ) currently supports the following Jira versions:
@@ -41,8 +44,6 @@ The Git Integration for Jira app (GIJ) currently supports the following Jira ver
 > Starting Git Integration for Jira v4.0+ app, support for Jira 7 is entirely dropped.<br>
 > Starting Git Integration for Jira v4.12+ app, we are dropping support for Java 8.0-8.11.
 > The last Jira Server release is v9.12+.
-
-We are committed to provide you with an efficient and reliable support. Scroll down to see helpful tips to get started.
 
 &nbsp;
 

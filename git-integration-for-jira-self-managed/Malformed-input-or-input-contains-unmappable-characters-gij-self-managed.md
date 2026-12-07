@@ -1,7 +1,9 @@
 ---
 
-title: Malformed input or input contains unmappable characters
-description: Fix indexing failures caused by Malformed input or unmappable characters by checking UTF-8 encoding and collation across Jira components.
+title: Malformed input or unmappable characters error in Jira Data Center
+description: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
 product: Git Integration for Jira Data Center
 feature: Troubleshooting
 content_type: troubleshooting
@@ -27,13 +29,14 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Fix indexing failures caused by Malformed input or unmappable characters by checking UTF-8 encoding and collation across Jira components"
+    rank_math_description: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Errors/failures in the Git Integration for Jira application indexing.
+Indexing in Git Integration for Jira Data Center fails with `Malformed input or input contains unmappable characters` errors.
 
 &nbsp;
 

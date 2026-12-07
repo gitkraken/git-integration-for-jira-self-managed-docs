@@ -1,7 +1,9 @@
 ---
 
-title: When a GIJ license expires, it shows up as a session error to the user
+title: Session error when a Git Integration for Jira license expires
 description: Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license.
+post_date: "2024-10-21 12:04:29"
+post_excerpt: "Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license."
 product: Git Integration for Jira Data Center
 feature: Licensing
 content_type: troubleshooting
@@ -17,12 +19,13 @@ llms_include: false
 tags: [session error, sessiontokennotfoundexception, license expired, trial]
 taxonomy:
     category: git-integration-for-jira-cloud
-
+custom_fields:
+    rank_math_description: "Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license."
 ---
 
 ### Problem
 
-I'm getting an error message that says it's a session error, `SessionTokenNotFoundException`, and I cannot proceed to use any GIJ features anymore.
+I'm getting an error message that says it's a session error, `SessionTokenNotFoundException`, and I cannot proceed to use any Git Integration for Jira features anymore.
 
 &nbsp;
 

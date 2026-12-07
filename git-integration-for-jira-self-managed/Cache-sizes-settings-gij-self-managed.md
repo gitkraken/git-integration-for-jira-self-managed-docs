@@ -1,7 +1,9 @@
 ---
 
-title: Cache sizes settings
+title: Git Integration for Jira Data Center cache sizes settings
 description: "Tune the revision, branch, and tag cache sizes Git Integration for Jira keeps in memory and estimate a good value for your instance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Tune the revision, branch, and tag cache sizes Git Integration for Jira keeps in memory and estimate a good value for your instance."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Tune the revision, branch, and tag cache sizes Git Integration for Jira keeps in memory and estimate a good value for your instance"
+    rank_math_description: "Tune the revision, branch, and tag cache sizes Git Integration for Jira keeps in memory and estimate a good value for your instance."
 ---
 
 > **Info:** These settings are part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
@@ -38,11 +41,11 @@ custom_fields:
 
 ### What is revision cache size?
 
-It displays how many commits/revisions are stored in the memory. The cache size is measured per piece where the approximate revision size is 256 bytes. For instance, there are 4000 revisions per 1 Mb. Set the revision cache size value to 4000 to allocate 1Mb of heap for the cache.
+The revision cache size is the number of commits/revisions that Git Integration for Jira Data Center stores in memory. The cache size is measured per piece where the approximate revision size is 256 bytes. For instance, there are 4000 revisions per 1 Mb. Set the revision cache size value to 4000 to allocate 1Mb of heap for the cache.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-cache-sizes-new.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-The above settings are the sizes of their respective memory cache. Higher values can affect the performance of the retrieved revisions from Git.
+The settings are the sizes of their respective memory cache. Higher values can affect the performance of the retrieved revisions from Git.
 
 &nbsp;
 

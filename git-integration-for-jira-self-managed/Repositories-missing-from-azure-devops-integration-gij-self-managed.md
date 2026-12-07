@@ -1,7 +1,9 @@
 ---
 
-title: Repositories missing from Azure DevOps integration
-description: "Find out why Azure DevOps repositories are missing from an integration and fix user permissions, access level, or TFVC repository format."
+title: Azure DevOps repositories missing from Jira Data Center
+description: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: troubleshooting
@@ -28,13 +30,14 @@ custom_fields:
     card_color: "red"
     card_description: "Find out why Azure DevOps repositories are missing from an integration and fix user permissions, access level, or TFVC repository format"
     git_hosts: ["azure-devops"]
+    rank_math_description: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Some or all repositories in Azure DevOps integrations are not seen or showing by the integration user.
+Some or all repositories in an Azure DevOps integration do not show up in Git Integration for Jira Data Center.
 
 &nbsp;
 

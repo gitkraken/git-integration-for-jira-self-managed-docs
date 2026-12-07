@@ -1,7 +1,9 @@
 ---
 
-title: Require Personal Access Tokens for user actions (create branch/pull request)
-description: "Require Jira users to provide their own personal access tokens for creating branches and pull requests, keeping user attribution."
+title: Require Personal Access Tokens for user actions in Jira Data Center
+description: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
 product: Git Integration for Jira Data Center
 feature: Personal Access Tokens
 content_type: how-to
@@ -28,7 +30,10 @@ custom_fields:
     card_color: "amber"
     card_description: "Require Jira users to provide their own personal access tokens for creating branches and pull requests, keeping user attribution"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server", "aws-codecommit"]
+    rank_math_description: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
 ---
+
+The **Require User PAT** setting on a Git Integration for Jira Data Center integration makes each Jira user enter their own personal access token before creating a branch or pull request from a Jira issue.
 
 <!-- how to -->
 

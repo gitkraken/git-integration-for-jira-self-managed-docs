@@ -1,7 +1,9 @@
 ---
 
-title: Manually link git commits to Jira issues
-description: "Manually add, edit or remove the Jira issues associated with a git commit using the Change commit issues dialog."
+title: Manually link git commits to Jira Data Center issues
+description: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
 product: Git Integration for Jira Data Center
 feature: Linking Commits to Issues
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "link"
     card_color: "blue"
     card_description: "Manually add, edit or remove the Jira issues associated with a git commit using the Change commit issues dialog"
+    rank_math_description: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
 ---
+
+In Git Integration for Jira Data Center, you can add, edit, or delete the Jira issue keys linked to a git commit in the **Change commit issues** dialog. Saving the change triggers a reindex of the repository to show the new links.
 
 <div class='embed-container embed-container--16-10'>
     <iframe width='709' height='443' src='https://fast.wistia.com/embed/iframe/cq3r68b9ou?videoFoam=true' frameborder='0' allowfullscreen ></iframe>

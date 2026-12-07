@@ -1,7 +1,9 @@
 ---
 
-title: Get Commits API
-description: "Get the commits associated with a Jira issue, optionally with changed files, using the Get Commits REST API."
+title: Get Commits API in Git Integration for Jira Data Center
+description: "The Get Commits REST API in Git Integration for Jira Data Center returns the commits associated with a Jira issue, optionally with the changed files."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "The Get Commits REST API in Git Integration for Jira Data Center returns the commits associated with a Jira issue, optionally with the changed files."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Get the commits associated with a Jira issue, optionally with changed files, using the Get Commits REST API"
+    rank_math_description: "The Get Commits REST API in Git Integration for Jira Data Center returns the commits associated with a Jira issue, optionally with the changed files."
 ---
 
 <!-- Commits REST API -->
 
-Call the Get Commits REST API to obtain commit information associated with an issue.
+Call the Get Commits REST API in Git Integration for Jira Data Center to get commit information associated with a Jira issue.
 
 > **Warning:** To perform the Get Commits API call, the Jira user must have the permission to **read** the requested issue.
 

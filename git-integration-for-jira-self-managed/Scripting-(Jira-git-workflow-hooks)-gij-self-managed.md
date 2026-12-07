@@ -1,7 +1,9 @@
 ---
 
-title: Scripting (Jira git workflow hooks)
-description: "Use JavaScript workflow hooks to act on Jira from commits and pull requests, and how the Git Data Processing Age Limit setting affects them."
+title: Scripting with Git workflow hooks in Jira Data Center
+description: "Run JavaScript workflow hooks on commits and pull requests in Git Integration for Jira Data Center, within the Git Data Processing Age Limit."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Run JavaScript workflow hooks on commits and pull requests in Git Integration for Jira Data Center, within the Git Data Processing Age Limit."
 product: Git Integration for Jira Data Center
 feature: Workflow Hooks
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "git-merge"
     card_color: "blue"
     card_description: "Use JavaScript workflow hooks to act on Jira from commits and pull requests, and how the Git Data Processing Age Limit setting affects them"
+    rank_math_description: "Run JavaScript workflow hooks on commits and pull requests in Git Integration for Jira Data Center, within the Git Data Processing Age Limit."
 ---
 
 > **Info:** <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>ADVANCED</b> <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>DEVELOPERS</b><br>
@@ -35,7 +38,7 @@ custom_fields:
 <br>
 
 
-Use JavaScript as another workflow to operate Jira aside from Smart Commits with Git Integration for Jira app.
+Workflow hooks in Git Integration for Jira Data Center run JavaScript scripts that operate Jira, aside from Smart Commits, when the app processes commits and pull or merge requests.
 
 > **Info:** <b>VERSION 3.8.0.4+</b><br>
 > Debug logging is added to all places, from the initial point down to the script execution.

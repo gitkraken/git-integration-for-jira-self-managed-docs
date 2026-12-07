@@ -1,7 +1,9 @@
 ---
 
 title: Jira Data Center (High availability and clustering)
-description: "Learn how Git Integration for Jira works on clustered Jira Data Center: shared repositories, per-node indexes, node changes and the trustFolderStat setting."
+description: "On a Jira Data Center cluster, Git Integration for Jira keeps repositories in the shared folder and indexes on each node, so node changes need a full reindex."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "On a Jira Data Center cluster, Git Integration for Jira keeps repositories in the shared folder and indexes on each node, so node changes need a full reindex."
 product: Git Integration for Jira Data Center
 feature: Data Center Clustering
 content_type: concept
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "server-2"
     card_color: "blue"
     card_description: "Learn how Git Integration for Jira works on clustered Jira Data Center: shared repositories, per-node indexes, node changes and the trustFolderStat setting"
+    rank_math_description: "On a Jira Data Center cluster, Git Integration for Jira keeps repositories in the shared folder and indexes on each node, so node changes need a full reindex."
 ---
 
 The Git Integration for Jira app supports the Data Center version of Jira. We recommend Jira 8 or higher for Data Center editions of Jira.

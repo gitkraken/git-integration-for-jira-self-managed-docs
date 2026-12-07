@@ -1,7 +1,9 @@
 ---
 
-title: Recommended reindex interval setting
-description: Set the automatic reindex interval in General settings and compare it with the last run duration in the indexing queue to improve Jira performance.
+title: Recommended reindex interval for Git Integration for Jira Data Center
+description: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
 product: Git Integration for Jira Data Center
 feature: Indexing (Reindex)
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "refresh"
     card_color: "blue"
     card_description: "Set the automatic reindex interval in General settings and compare it with the last run duration in the indexing queue to improve Jira performance"
+    rank_math_description: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
 ---
 
-The configuration of the scheduler jobs are no longer accessible in the Jira administration page. For this case, the Git Integration for Jira app offers Jira administrators this capability via the [General settings](/git-integration-for-jira-data-center/general-settings-gij-self-managed) page.
+Jira administrators set how often Git Integration for Jira Data Center reindexes repositories in the app's [General settings](/git-integration-for-jira-data-center/general-settings-gij-self-managed) page, since scheduler jobs are no longer configurable in the Jira administration page. To improve Jira performance, set the reindex interval greater than the `Last run duration` shown in the indexing queue.
 
 > **Note:** <b>VERSION 3.7+</b><br>
 > The <b><i>Repository reindexing</i></b> and <b><i>Garbage collection and revision validation checkers</i></b> settings are now moved into the <a href='/git-integration-for-jira-data-center/scheduled-jobs-gij-self-managed'><b>Scheduled Jobs</b></a> settings group.

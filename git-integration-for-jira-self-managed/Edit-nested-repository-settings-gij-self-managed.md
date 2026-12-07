@@ -1,7 +1,9 @@
 ---
 
-title: Edit nested repository settings
-description: "Edit a nested repository's settings in GIJ 5.x and earlier, including repository root, origin, main branch, SSL and feature options."
+title: Edit nested repository settings in Jira Data Center
+description: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
+post_date: "2025-04-08 09:13:06"
+post_excerpt: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
 product: Git Integration for Jira Data Center
 feature: Nested Repositories
 content_type: how-to
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "folders"
     card_color: "blue"
     card_description: "Edit a nested repository's settings in GIJ 5.x and earlier, including repository root, origin, main branch, SSL and feature options"
+    rank_math_description: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
 ---
+
+From the Manage repositories configuration page in Git Integration for Jira Data Center, you can edit a nested repository's settings, such as its origin, main branch, and SSL Verify. The steps differ between app versions earlier than 5.x and version 5.x.
 
 ## Pre-GIJ version 5.x.x
 

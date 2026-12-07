@@ -1,7 +1,9 @@
 ---
 
-title: Azure DevOps Server | Team Foundation Services (TFS)
+title: Connect Azure DevOps Server or TFS to Jira Data Center
 description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests"
     git_hosts: ["azure-devops-server"]
+    rank_math_description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
 ---
 
 > **Tip:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/azure-devops-server-team-foundation-services-tfs-gij-cloud'>See the corresponding article</a>.
@@ -42,7 +45,7 @@ custom_fields:
 
 ## Integrate Azure DevOps Server/TFS with Jira Data Center/Server
 
-Quickly learn how to connect Azure DevOps Server/TFS git repositories via Git Integration for Jira Data Center/Server.
+With the Host URL and credentials of an Azure DevOps Server or Team Foundation Server (TFS), Git Integration for Jira Data Center imports the git repositories from all of the server's collections, or from one collection you specify.
 
 The Git Integration for Jira app supports Azure Repos.
 
@@ -95,7 +98,7 @@ The Git Integration for Jira DC app supports the following Microsoft git service
 
 ### Using Full feature integration
 
-Formerly called Auto-connect integration. This process requires at least an existing _**Contributor**_ user access to Azure DevOps Server/TFS git projects.
+Full feature integration, formerly called Auto-connect integration, requires at least an existing _**Contributor**_ user access to Azure DevOps Server/TFS git projects.
 
 We recommend using the Add new integration panel to connect multiple repositories from your Azure DevOps Server/TFS. This setup uses full feature integration offering functions and features not found on single repository connections.
 
@@ -197,7 +200,7 @@ The Azure DevOps Server/TFS repositories are now connected to Jira Data Center/S
 
 ### Single repository integration (Manual integration)
 
-> **Info:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Info:** Single repository integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing Azure DevOps Server/TFS git repository. Look for the repository URL on the repository project page.
 
@@ -297,7 +300,7 @@ For more information on this feature, see [Viewing commit code diffs](/git-integ
 
 ### Working with branches and pull requests
 
-This process requires a Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
+Creating branches and pull requests requires an Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
 
 #### Default branch
 

@@ -1,7 +1,9 @@
 ---
 
-title: Require User PAT general setting
-description: Require Jira users to add personal access tokens before they can create branches or pull and merge requests from Jira.
+title: Require User PAT general setting in Jira Data Center
+description: "Require Jira users to add personal access tokens in Git Integration for Jira Data Center before they can create branches or pull and merge requests from Jira."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Require Jira users to add personal access tokens in Git Integration for Jira Data Center before they can create branches or pull and merge requests from Jira."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Require Jira users to add personal access tokens before they can create branches or pull and merge requests from Jira"
+    rank_math_description: "Require Jira users to add personal access tokens in Git Integration for Jira Data Center before they can create branches or pull and merge requests from Jira."
 ---
 
 > **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
@@ -43,7 +46,7 @@ custom_fields:
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-req-pat-tokens.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-When enabled, this setting requires Jira users to configure personal access tokens to allow them to create branches or pull requests from Jira.
+When enabled, the Require User PAT setting in Git Integration for Jira Data Center requires Jira users to configure personal access tokens to allow them to create branches or pull requests from Jira.
 
 <img src='/wp-content/uploads/gij-gitserver-create-pullreq-dlg-reqPAT.png' style='margin:25px auto;max-width:100%;display:block;' />
 

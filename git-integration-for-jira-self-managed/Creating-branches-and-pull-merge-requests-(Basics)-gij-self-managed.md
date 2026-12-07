@@ -1,7 +1,9 @@
 ---
 
-title: Creating branches and pull/merge requests (Integration basics)
-description: "Create branches and pull or merge requests from the Jira issue developer panel, and learn how the default branch is picked up."
+title: Creating branches and pull/merge requests from Jira Data Center issues
+description: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
 product: Git Integration for Jira Data Center
 feature: Branches and Pull Requests
 content_type: how-to
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "green"
     card_description: "Create branches and pull or merge requests from the Jira issue developer panel, and learn how the default branch is picked up"
+    rank_math_description: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
 ---
 
 The Git Integration for Jira app adds two features on the Jira issue developer panel – **Create Branch**, and **Create Pull/Merge Request**. For more information about the developer panel, see the [Jira Git Integration Developer Panel](/git-integration-for-jira-data-center/jira-git-integration-development-panel-gij-self-managed) documentation.

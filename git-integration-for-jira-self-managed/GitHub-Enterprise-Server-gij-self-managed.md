@@ -1,7 +1,9 @@
 ---
 
-title: GitHub Enterprise Server
+title: GitHub Enterprise Server integration for Jira Data Center
 description: "Connect GitHub Enterprise Server repositories to Jira Data Center with a personal access token, set permissions, and create branches and pull requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect GitHub Enterprise Server repositories to Jira Data Center with a personal access token, set permissions, and create branches and pull requests."
 product: Git Integration for Jira Data Center
 feature: Integrations
 content_type: integration
@@ -28,6 +30,7 @@ custom_fields:
     card_color: "green"
     card_description: "Connect GitHub Enterprise Server repositories to Jira Data Center with a personal access token, set permissions, and create branches and pull requests"
     git_hosts: ["github-enterprise"]
+    rank_math_description: "Connect GitHub Enterprise Server repositories to Jira Data Center with a personal access token, set permissions, and create branches and pull requests."
 ---
 
 > **Tip:** These instructions apply to self-hosted GitHub Enterprise Server.
@@ -44,7 +47,7 @@ custom_fields:
 
 ## Integrate GitHub Enterprise Server with Jira Data Center/Server
 
-Quickly learn how to connect GitHub Enterprise Server git repositories via Git Integration for Jira Server.
+For self-hosted GitHub Enterprise Server, enter the server's Host URL and a personal access token in the Add new integration panel to connect its repositories to Git Integration for Jira Data Center.
 
 &nbsp;
 * * *
@@ -257,7 +260,7 @@ GitHub Enterprise Server repositories are now connected to Jira Server.
 
 ### Single repository (Manual integration)
 
-> **Info:** This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
+> **Info:** Single repository (manual) integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing GitHub Enterprise Server git repository. Look for the git clone URL on the repository project page.
 

@@ -1,7 +1,9 @@
 ---
 
-title: Reindex POST API
-description: "Start a reindex of one or all repositories, with optional priority, using the Reindex POST REST API."
+title: Reindex POST API for Git Integration for Jira Data Center
+description: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: reference
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "api"
     card_color: "blue"
     card_description: "Start a reindex of one or all repositories, with optional priority, using the Reindex POST REST API"
+    rank_math_description: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
 ---
 
-Starts the reindex process in a separate thread and returns the result immediately.
+Starts the Git Integration for Jira reindex process in a separate thread and returns the result immediately.
 
 > **Warning:** There are two types of users who can perform the Reindex POST API call:
 > <ol style='margin-bottom:-20px'>

@@ -1,7 +1,9 @@
 ---
 
-title: Installation via Atlassian Marketplace
+title: Install Git Integration for Jira Data Center via Atlassian Marketplace
 description: Install Git Integration for Jira Data Center from the Atlassian Marketplace by buying it or starting a free 30-day trial.
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Install Git Integration for Jira Data Center from the Atlassian Marketplace by buying it or starting a free 30-day trial."
 product: Git Integration for Jira Data Center
 feature: Installation
 content_type: install
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "download"
     card_color: "blue"
     card_description: "Install Git Integration for Jira Data Center from the Atlassian Marketplace by buying it or starting a free 30-day trial"
+    rank_math_description: "Install Git Integration for Jira Data Center from the Atlassian Marketplace by buying it or starting a free 30-day trial."
 ---
+
+You can buy Git Integration for Jira Data Center or start a free 30-day trial from its Atlassian Marketplace page, and a trial license key is configured in the app automatically.
 
 1.  Go to the [**Git Integration for Jira**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?tab=overview&hosting=datacenter) app Atlassian Marketplace page.
 

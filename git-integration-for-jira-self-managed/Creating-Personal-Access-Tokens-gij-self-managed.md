@@ -1,7 +1,9 @@
 ---
 
-title: Creating Personal Access Tokens
-description: "Create personal access tokens for GitHub, GitLab, Azure DevOps, TFS and AWS CodeCommit, and update a token on an existing integration or repository."
+title: Creating Personal Access Tokens for Jira Data Center
+description: "Create the personal access token or AWS CodeCommit access key that Git Integration for Jira Data Center uses for each Git host, and update it later."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Create the personal access token or AWS CodeCommit access key that Git Integration for Jira Data Center uses for each Git host, and update it later."
 product: Git Integration for Jira Data Center
 feature: Personal Access Tokens
 content_type: how-to
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "amber"
     card_description: "Create personal access tokens for GitHub, GitLab, Azure DevOps, TFS and AWS CodeCommit, and update a token on an existing integration or repository"
     git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server", "aws-codecommit"]
+    rank_math_description: "Create the personal access token or AWS CodeCommit access key that Git Integration for Jira Data Center uses for each Git host, and update it later."
 ---
 
-This page contains steps for creating personal access tokens (PATs) for specific git hosts. Use the table of contents to navigate to the selected git host.
+A personal access token (PAT) from GitHub, GitLab, Azure DevOps, or TFS lets Git Integration for Jira Data Center access your git repositories; for AWS CodeCommit, an IAM access key ID and secret access key take its place.
 
 &nbsp;
 <hr>

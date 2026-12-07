@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class IntegrationType
-description: "IntegrationType, the ScriptRunner API enumeration of the integration types Git Integration for Jira supports."
+description: "Look up the IntegrationType value and properties, such as origin or PAT, for each Git host in the Git Integration for Jira Data Center ScriptRunner API."
+post_date: "2022-07-18 09:13:24"
+post_excerpt: "Look up the IntegrationType value and properties, such as origin or PAT, for each Git host in the Git Integration for Jira Data Center ScriptRunner API."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,12 +29,13 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "IntegrationType, the ScriptRunner API enumeration of the integration types Git Integration for Jira supports"
+    rank_math_description: "Look up the IntegrationType value and properties, such as origin or PAT, for each Git host in the Git Integration for Jira Data Center ScriptRunner API."
 ---
 
 * Package [com.bigbrassband.jira.git.services.integration](#)
 * [IntegrationType](#) (this page)
 
-Integration types supported.
+IntegrationType lists the integration types Git Integration for Jira Data Center supports, with the integration properties each one needs to connect to the Git server.
 
 
 ## Summary

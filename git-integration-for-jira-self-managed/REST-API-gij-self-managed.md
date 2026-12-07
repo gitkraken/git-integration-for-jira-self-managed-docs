@@ -1,7 +1,9 @@
 ---
 
-title: REST API
+title: Git Integration for Jira Data Center REST API
 description: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
 product: Git Integration for Jira Data Center
 feature: REST API
 content_type: overview
@@ -24,11 +26,10 @@ custom_fields:
     nav_order: 120
     nav_parent: ""
     page_type: "index"
+    rank_math_description: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
 ---
 
-Welcome to the Git Integration for Jira app REST API reference page index.
-
-On this page, you will find the list of available REST APIs supported by the Git Integration for Jira app.  Click on a topic title to view its content or search through the related topics.
+The Git Integration for Jira Data Center REST API lets you automate bulk configuration import and export, manage repositories and integrations, start and track reindexing, and read the commits, branches, and tags linked to a Jira issue.
 
 > **Info:** Starting Git Integration for Jira DC v5.2.1, the REST API now supports CORS.
 

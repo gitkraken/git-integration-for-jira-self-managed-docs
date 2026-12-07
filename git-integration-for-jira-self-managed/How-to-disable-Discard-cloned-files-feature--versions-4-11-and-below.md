@@ -1,7 +1,9 @@
 ---
 
-title: How to disable "Discard cloned files" feature (Windows/Linux)
-description: "Fully disable the deprecated Discard cloned files setting on Windows or Linux while keeping integration settings, for app versions 4.11 and below."
+title: Disable "Discard cloned files" in Jira Data Center (Windows/Linux)
+description: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
+post_date: "2023-05-05 15:09:20"
+post_excerpt: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
 product: Git Integration for Jira Data Center
 feature: General Settings
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "settings"
     card_color: "amber"
     card_description: "Fully disable the deprecated Discard cloned files setting on Windows or Linux while keeping integration settings, for app versions 4.11 and below"
+    rank_math_description: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
 ---
 
-The Remove Discard files feature is deprecated and the purpose of this article is to guide you on how to completely disable this setting while preserving all integration settings such as project mapping, users' PATS and other integration settings.
+The **Discard cloned files** feature in Git Integration for Jira Data Center is deprecated, and you can disable it completely while preserving integration settings such as project mapping and users' PATs.
 
 > **Info:** This guide applies to Jira instance with GIJ v4.11 and below.
 

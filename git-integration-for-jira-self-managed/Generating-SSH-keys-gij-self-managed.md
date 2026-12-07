@@ -1,7 +1,9 @@
 ---
 
-title: Generating SSH keys
-description: "Find guides for generating and configuring SSH keys on Beanstalk, Bitbucket, Gerrit, GitBlit, GitHub, GitLab, Gitolite and Azure DevOps."
+title: Generating SSH keys for Git Integration for Jira Data Center
+description: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
 product: Git Integration for Jira Data Center
 feature: SSH Keys
 content_type: reference
@@ -28,9 +30,10 @@ custom_fields:
     card_color: "blue"
     card_description: "Find guides for generating and configuring SSH keys on Beanstalk, Bitbucket, Gerrit, GitBlit, GitHub, GitLab, Gitolite and Azure DevOps"
     git_hosts: ["beanstalk", "bitbucket", "gerrit", "gitblit", "github", "gitlab", "gitlab-self-managed", "gitolite", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
 ---
 
-Configure and generate SSH keys for the following git hosting systems by following the reference links on each sub-section:
+To connect git repositories to Git Integration for Jira Data Center over SSH, generate and configure SSH keys with your git host's own guides:
 
 ### Beanstalk
 
@@ -82,7 +85,7 @@ See GitHub supported platforms for generating SSH keys by following [this articl
 
 ### GitLab CE/EE
 
-Follow the above GitLab references for GitLab CE/EE. Then verify that your GitLab server should have the following SSH settings:
+Follow the GitLab references for GitLab CE/EE. Then verify that your GitLab server should have the following SSH settings:
 
 ![](/wp-content/uploads/gij-gitlab-server-ssh-settings-c.png)
 

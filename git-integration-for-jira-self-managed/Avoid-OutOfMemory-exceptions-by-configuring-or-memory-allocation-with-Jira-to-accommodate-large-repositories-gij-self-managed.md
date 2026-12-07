@@ -1,7 +1,9 @@
 ---
 
-title: Avoid OutOfMemory exceptions by configuring or memory allocation with Jira to accommodate large repositories
-description: "Fix OutOfMemory errors when cloning, reindexing or running Git GC on large repositories by increasing the memory allocated to Jira."
+title: Avoid OutOfMemory errors with large repositories in Jira Data Center
+description: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
 product: Git Integration for Jira Data Center
 feature: Performance and Memory
 content_type: troubleshooting
@@ -27,7 +29,10 @@ custom_fields:
     card_icon: "gauge"
     card_color: "red"
     card_description: "Fix OutOfMemory errors when cloning, reindexing or running Git GC on large repositories by increasing the memory allocated to Jira"
+    rank_math_description: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
 ---
+
+Large repositories can cause OutOfMemory errors in Git Integration for Jira Data Center, because the JGit library loads all index files into memory. Increase the memory available to Jira to fix them.
 
 ### Story
 

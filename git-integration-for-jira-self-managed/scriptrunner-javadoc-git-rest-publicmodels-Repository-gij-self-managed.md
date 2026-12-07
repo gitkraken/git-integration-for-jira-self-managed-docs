@@ -1,7 +1,9 @@
 ---
 
 title: ScriptRunner - Javadocs - Class Repository
-description: "Repository, the ScriptRunner API model for a connected repository and its settings, with every getter and setter."
+description: "Repository is the Git Integration for Jira Data Center ScriptRunner model for a connected repository, with a getter and setter for each of its settings."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "Repository is the Git Integration for Jira Data Center ScriptRunner model for a connected repository, with a getter and setter for each of its settings."
 product: Git Integration for Jira Data Center
 feature: ScriptRunner
 content_type: api-reference
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "code"
     card_color: "purple"
     card_description: "Repository, the ScriptRunner API model for a connected repository and its settings, with every getter and setter"
+    rank_math_description: "Repository is the Git Integration for Jira Data Center ScriptRunner model for a connected repository, with a getter and setter for each of its settings."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.publicmodels](#)
@@ -37,6 +40,8 @@ All implemented interfaces :
 
 
 
+
+The Repository class holds a connected repository and its settings in Git Integration for Jira Data Center, and is what `GIJFacade.createRepository()` and `GIJFacade.updateRepository()` take in ScriptRunner scripts.
 
 ## Summary
 #### Constructors

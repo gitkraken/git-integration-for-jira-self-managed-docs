@@ -1,7 +1,9 @@
 ---
 
-title: Viewing list of commits in Repository Browser
-description: "Browse a repository's commits by branch in the Repository Browser, open commit diffs, change commit issues and page through the list."
+title: Viewing the list of commits in the Jira Data Center Repository Browser
+description: "Browse a repository's commits by branch in the Git Integration for Jira Data Center Repository Browser, open commit diffs, and change commit issues."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Browse a repository's commits by branch in the Git Integration for Jira Data Center Repository Browser, open commit diffs, and change commit issues."
 product: Git Integration for Jira Data Center
 feature: Repository Browser
 content_type: how-to
@@ -27,9 +29,10 @@ custom_fields:
     card_icon: "folder-open"
     card_color: "blue"
     card_description: "Browse a repository's commits by branch in the Repository Browser, open commit diffs, change commit issues and page through the list"
+    rank_math_description: "Browse a repository's commits by branch in the Git Integration for Jira Data Center Repository Browser, open commit diffs, and change commit issues."
 ---
 
-In the Repository Browser, select a repository then click the **Commits** tab.
+In the Git Integration for Jira Repository Browser, select a repository then click the **Commits** tab.
 
 The list of commits for the currently selected project is displayed in descending order:
 

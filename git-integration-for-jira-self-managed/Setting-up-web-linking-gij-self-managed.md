@@ -1,7 +1,9 @@
 ---
 
-title: Setting up web linking
-description: "Configure web linking so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab setups."
+title: Setting up web linking in Git Integration for Jira Data Center
+description: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
 product: Git Integration for Jira Data Center
 feature: Web Linking
 content_type: how-to
@@ -27,11 +29,12 @@ custom_fields:
     card_icon: "world-www"
     card_color: "blue"
     card_description: "Configure web linking so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab setups"
+    rank_math_description: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
 ---
 
 <!-- getting started -->
 
-The web linking feature adds links to your git hosting provider directly into the _**Git Commits**_ tab.
+The web linking feature of Git Integration for Jira Data Center adds links to your git hosting provider directly into the _**Git Commits**_ tab.
 
 > **Info:** For manually connected integration, configure web linking options while adding/editing repository settings so that commits can include links to the git host pages.
 
