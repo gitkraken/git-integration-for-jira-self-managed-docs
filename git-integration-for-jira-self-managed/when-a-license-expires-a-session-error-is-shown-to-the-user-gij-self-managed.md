@@ -18,7 +18,7 @@ last_verified: 2024-12
 llms_include: false
 tags: [session error, sessiontokennotfoundexception, license expired, trial]
 taxonomy:
-    category: git-integration-for-jira-cloud
+    category: git-integration-for-jira-data-center
 custom_fields:
     rank_math_description: "Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license."
 ---
