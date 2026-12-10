@@ -2,7 +2,7 @@
 
 > Git Integration for Jira Data Center documentation — connect your Git repositories to Jira Data Center/Server for seamless issue tracking and development visibility.
 
-Generated: 2026-12-07
+Generated: 2026-12-10
 
 ---
 
