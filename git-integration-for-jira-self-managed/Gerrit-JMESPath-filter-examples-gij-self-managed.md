@@ -1,17 +1,43 @@
 ---
 
-title: Gerrit JMESPath filter examples
-description:
+title: JMESPath filter examples for Gerrit in Jira Data Center
+description: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gerrit]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-09
+llms_include: true
+tags: [jmespath, gerrit, repository filters, contains, starts with]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Gerrit JMESPath filter examples"
+    nav_order: 60
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "filter"
+    card_color: "amber"
+    card_description: "Use example JMESPath expressions to include or exclude Gerrit repositories by name when adding a Gerrit integration"
+    git_hosts: ["gerrit"]
+    rank_math_description: "Include or exclude Gerrit repositories by name with example JMESPath filters when you connect a Gerrit integration to Git Integration for Jira Data Center."
 ---
 
 ![](/wp-content/uploads/gerrit-banner-logo.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding Gerrit integrations.
+An optional JMESPath filter can be configured when adding Gerrit integrations to Git Integration for Jira Data Center.
 
 &nbsp;
 
@@ -37,27 +63,9 @@ Lists repositories with the names that start with `'git'` or end with `'test'`.
 
 **2** – Lists repositories with the names that either do not contain the words `'firstword'` OR `'secondword'`.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 * * *

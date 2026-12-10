@@ -1,33 +1,49 @@
 ---
 
-title: Reindex POST API
-description:
+title: Reindex POST API for Git Integration for Jira Data Center
+description: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: "4.17"
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, reindex api, reindex, priority, webhooks]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Reindex POST API"
+    nav_order: 10
+    nav_parent: "reindex-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Start a reindex of one or all repositories, with optional priority, using the Reindex POST REST API"
+    rank_math_description: "Start a reindex of one or all Git Integration for Jira Data Center repositories, with an optional priority, using the Reindex POST REST API."
 ---
 
-Starts the reindex process in a separate thread and returns the result immediately.
+Starts the Git Integration for Jira reindex process in a separate thread and returns the result immediately.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        There are two types of users who can perform the Reindex POST API call:
-        <ol style='margin-bottom:-20px'>
-            <li>Jira <b>administrators</b></li>
-            <li>Jira user who has <b>all</b> of the following:
-            <ul>
-                <li><b>View/browse permissions</b> to the project;</li>
-                <li><b>View Development Tools permissions</b> to the same project; and</li>
-                <li>The repository is <b>associated</b> to the project.</li>
-            </ul></li>
-        </ol>
-    </div>
-    </div>
-</div>
+> **Warning:** There are two types of users who can perform the Reindex POST API call:
+> <ol style='margin-bottom:-20px'>
+> <li>Jira <b>administrators</b></li>
+> <li>Jira user who has <b>all</b> of the following:
+> <ul>
+> <li><b>View/browse permissions</b> to the project;</li>
+> <li><b>View Development Tools permissions</b> to the same project; and</li>
+> <li>The repository is <b>associated</b> to the project.</li>
+> </ul></li>
+> </ol>
 
 &nbsp;
 ### url

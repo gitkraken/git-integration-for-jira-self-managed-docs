@@ -1,12 +1,37 @@
 ---
 
-title: Jira user information card
-description:
+title: Jira user information card in Git Integration for Jira Data Center
+description: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
+product: Git Integration for Jira Data Center
+feature: Git User Identity
+content_type: concept
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [user information card, commit author, git commits tab, repository browser, user profile]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Jira user information card"
+    nav_order: 170
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "user"
+    card_color: "blue"
+    card_description: "See where the Jira user information card appears for commit authors in Git Integration for Jira and what details and actions it offers"
+    rank_math_description: "See where the Jira user information card appears for commit authors in Git Integration for Jira Data Center and what details and actions it offers."
 ---
-The Jira user card is available on the following screens:
+In Git Integration for Jira Data Center, hovering over a user's name opens the Jira user card, with details such as the user's email, time zone, and avatar. The Jira user card is available on the following screens:
 
 *   Git Commits tab _(Commit author name)_
 
@@ -31,16 +56,7 @@ Click **More ▾** to open more options such as:
 
 *   go to the administration section for this user.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <a href='/git-integration-for-jira-data-center/git-user-identity-gij-self-managed'>Git user identity</a> should be configured for the specific user. Otherwise, the user card information will not be displayed for that user.
-    </div>
-    </div>
-</div>
+> **Note:** The <a href='/git-integration-for-jira-data-center/git-user-identity-gij-self-managed'>Git user identity</a> should be configured for the specific user. Otherwise, the user card information will not be displayed for that user.
 
 &nbsp;
 * * *

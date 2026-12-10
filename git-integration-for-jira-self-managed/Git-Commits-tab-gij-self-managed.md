@@ -1,13 +1,38 @@
 ---
 
-title: Git Commits tab - Jira issue page
-description:
+title: Git Commits tab on the Jira Data Center issue page
+description: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
+product: Git Integration for Jira Data Center
+feature: Git Commits Tab
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [git commits tab, issue page, commit details, code diff, web links, files changed]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Git Commits tab – Jira issue page"
+    nav_order: 20
+    nav_parent: "jira-issue-page-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "Read commit details on the Git Commits tab of a Jira issue, including authors, branches, code diffs, web links and Open in GitKraken or GitLens"
+    rank_math_description: "On the Git Commits tab of a Jira Data Center issue, Git Integration for Jira shows each linked commit's author, branch, code diff, and web links."
 ---
 
-The Git Commits tab shows commit information such as commit authors, date of commit, commit messages, access to view code diffs, commit id and view full commit.
+The Git Commits tab of Git Integration for Jira Data Center shows commit information such as commit authors, date of commit, commit messages, access to view code diffs, commit id, and view full commit.
 
 <img src='/wp-content/uploads/gij-gitserver-git-commits-tab-enum-419.png' style='display:block;margin:25px auto;max-width:100%' />
 
@@ -29,18 +54,9 @@ Open an issue then go to the _**Git Commits**_ tab to view commit information:
 | **10** | **Web links** | These are clickable web links that will open the selected file code diff directly to git host portal in a new browser window/tab. |
 | **11** | **Files changed** | List of files affected by the commit. Click the file or git host link to view code diff of this commit.<br><br><img src='/wp-content/uploads/gij-traffic-light-example.png' alt='Git commit traffic light example' width=117 height=16 style='display:block;margin:25px auto;max-width:100%' /><br><br>The traffic light indicator shows the added/modified/deleted lines from the file code diffs. |
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        View the whole commit code diff information by clicking the <b>View full commit</b> button to the right of the commit message.
-        <p style='margin-bottom: -10px'>View code diff information of the particular file by clicking the filename for each file adjacent to the rollup counter markers.
-        </p>
-    </div>
-    </div>
-</div>
+> **Tip:** View the whole commit code diff information by clicking the <b>View full commit</b> button to the right of the commit message.
+> <p style='margin-bottom: -10px'>View code diff information of the particular file by clicking the filename for each file adjacent to the rollup counter markers.
+> </p>
 
 &nbsp;
 * * *

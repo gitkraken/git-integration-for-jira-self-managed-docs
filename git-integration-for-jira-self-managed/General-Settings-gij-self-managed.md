@@ -1,26 +1,44 @@
 ---
 
-title: General Settings
-description:
+title: Git Integration for Jira Data Center General Settings
+description: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [general settings, advanced settings, settings index, configuration]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "General Settings"
+    nav_order: 60
+    nav_parent: "administration-gij-self-managed"
+    page_type: "index"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Find where to open the General Settings page and browse the index of feature, performance and advanced settings for the app"
+    rank_math_description: "General Settings in Git Integration for Jira Data Center turn app features such as the repository browser and user PATs on or off and tune performance."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The General Settings page is only accessible to Jira Administrators.
-    </div>
-    </div>
-</div>
+> **Warning:** The General Settings page is only accessible to Jira Administrators.
 
 The Git Integration for Jira app introduces the General Settings page which contains configuration options for performance and features.
 
 &nbsp;
+
+---
 
 ## Getting started
 
@@ -38,16 +56,7 @@ The **General settings** configuration page can be accessed thru the following
 
 <br>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you're using Jira Cloud, <a href='/git-integration-for-jira-cloud/general-settings-gij-cloud'><b>view this page instead</b></a>.
-    </div>
-    </div>
-</div>
+> **Info:** If you're using Jira Cloud, <a href='/git-integration-for-jira-cloud/general-settings-gij-cloud'><b>view this page instead</b></a>.
 
 &nbsp;
 
@@ -85,16 +94,7 @@ The **General settings** configuration page can be accessed thru the following
 
 After making changes to the configuration settings, click **Save** to apply the changes.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Every git installation has global config file and .git/config file in every git repository. All settings at the global level can be overridden at the repository level. Therefore, different email addresses can be set for every git repository.
-    </div>
-    </div>
-</div>
+> **Tip:** Every git installation has global config file and .git/config file in every git repository. All settings at the global level can be overridden at the repository level. Therefore, different email addresses can be set for every git repository.
 
 
 For more details on git configuration, see [**Customizing Git: Git Configuration**](https://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration).
@@ -103,7 +103,7 @@ For more details on git configuration, see [**Customizing Git: Git Configuratio
 
 ## Advanced settings
 
-These settings have optimal recommended default values and works out of the box -- unless further performance tweaks are needed:
+The advanced settings have optimal recommended default values and work out of the box, unless further performance tweaks are needed:
 
 *   [Repository settings](/git-integration-for-jira-data-center/repository-settings-gij-self-managed)
 

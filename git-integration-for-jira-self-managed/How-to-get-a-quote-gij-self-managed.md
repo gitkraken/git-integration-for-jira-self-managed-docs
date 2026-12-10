@@ -1,10 +1,35 @@
 ---
 
-title: How to get a quote?
-description:
+title: Generate a Data Center Quote for Git Integration for Jira
+description: "Generate a Data Center quote for Git Integration for Jira on the Atlassian Marketplace, attached to an existing license or set manually."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Generate a Data Center quote for Git Integration for Jira on the Atlassian Marketplace, attached to an existing license or set manually."
+product: Git Integration for Jira Data Center
+feature: Licensing
+content_type: how-to
+audience: buyer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [quote, pricing, atlassian marketplace, license, user tiers]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "How to get a quote?"
+    nav_order: 10
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "license"
+    card_color: "amber"
+    card_description: "Generate a Data Center quote for Git Integration for Jira on the Atlassian Marketplace, attached to an existing license or set manually"
+    rank_math_description: "Generate a Data Center quote for Git Integration for Jira on the Atlassian Marketplace, attached to an existing license or set manually."
 ---
 
 You can generate a quote for Git Integration for Jira Data Center by doing the following steps below.

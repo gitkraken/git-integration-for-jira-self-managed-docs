@@ -1,13 +1,38 @@
 ---
 
-title: Localization support
-description:
+title: Git Integration for Jira Data Center localization support
+description: "Switch Git Integration for Jira Data Center to German, Polish, French, Russian, Japanese, Chinese, or Spanish through your Jira user profile preferences."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Switch Git Integration for Jira Data Center to German, Polish, French, Russian, Japanese, Chinese, or Spanish through your Jira user profile preferences."
+product: Git Integration for Jira Data Center
+feature: Localization
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [all]
+version_required: "2.5.7"
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [localization, languages, user preferences, unicode]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Localization support"
+    nav_order: 260
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "language"
+    card_color: "blue"
+    card_description: "Switch Git Integration for Jira to German, Polish, French, Russian, Japanese, Chinese or Spanish through your Jira user profile language preference"
+    rank_math_description: "Switch Git Integration for Jira Data Center to German, Polish, French, Russian, Japanese, Chinese, or Spanish through your Jira user profile preferences."
 ---
 
-Starting **v2.6.25+** of the Git Integration for Jira app, unicode characters are now supported and displayed properly.
+You can switch Git Integration for Jira Data Center to another language from your Jira user profile. Starting **v2.6.25+**, the app also supports and displays Unicode characters properly.
 
 The following language localization for this app are available:
 

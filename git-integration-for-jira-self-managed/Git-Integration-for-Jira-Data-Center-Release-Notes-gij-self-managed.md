@@ -1,10 +1,32 @@
 ---
 
 title: Git Integration for Jira Data Center/Server - Release Notes
-description:
+description: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
+product: Git Integration for Jira Data Center
+feature: Release Notes
+content_type: release-notes
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [release notes, new features, improvements, jira 10 compatibility, indexing, smart commits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "git-integration-for-jira-data-center-release-notes-gij-self-managed"
+    nav_label: "Release Notes"
+    nav_order: 40
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Review new features, improvements and Jira compatibility changes in Git Integration for Jira Data Center releases from 2020 to 2024."
 ---
 
 We publish new features, bug fixes, security updates/patches, and Jira compatibility regularly. Below are highlights of the changes.
@@ -193,7 +215,7 @@ Additionally, the PR/MR will still be linked to the Jira issue even if users did
 
 The following settings are implemented in the **Manage git repositories** page ➜ **General settings** under **Git pull/merge requests**.
 
-![](/wp-content/uploads/gij-gitserverdc-general-settings-branch-pull-req-421.png)
+![](/wp-content/uploads/gij-gitserverdcr-general-settings-branch-pull-req-421.png)
 
 For more information, follow [**this article**](/git-integration-for-jira-data-center/associate-pull-merge-requests-to-issues-based-on-commits-gij-self-managed).
 
@@ -235,16 +257,7 @@ For detailed information, see [**this article**](/git-integration-for-jira-data-
 
 This is an optimization feature where the new reindex request is skipped whenever there's a similar occurrence in the queue. This process does not involve repositories that are currently being indexed.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>DATA CENTER</b> This implementation requires cluster lock usage to enforce synchronization between threads (webhook, manual, and scheduled reindex) and between nodes.
-    </div>
-    </div>
-</div>
+> **Warning:** <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>DATA CENTER</b> This implementation requires cluster lock usage to enforce synchronization between threads (webhook, manual, and scheduled reindex) and between nodes.
 
 * * *
 

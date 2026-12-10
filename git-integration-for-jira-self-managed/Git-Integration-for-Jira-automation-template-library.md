@@ -1,13 +1,38 @@
 ---
 
-title: Git Integration + Jira Automation - Template library
-description: 
+title: Jira Automation Templates for Git Integration for Jira Data Center
+description: "Get Jira Automation templates and use cases for Git commits, branches, and pull requests that work with Git Integration for Jira Data Center."
+post_date: "2022-06-21 16:00:18"
+post_excerpt: "Get Jira Automation templates and use cases for Git commits, branches, and pull requests that work with Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Jira Automation
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-05
+llms_include: true
+tags: [jira automation, automation templates, smart values, triggers, pull requests, commits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Template library"
+    nav_order: 20
+    nav_parent: "git-integration-plus-jira-automation-gij-self-managed"
+    page_type: "content"
+    card_icon: "robot"
+    card_color: "purple"
+    card_description: "Find Jira Automation templates and use cases for Git events such as commits, branches and pull requests, plus supported triggers"
+    rank_math_description: "Get Jira Automation templates and use cases for Git commits, branches, and pull requests that work with Git Integration for Jira Data Center."
 ---
 
-Let automation do the work while your developers focus on what’s important.  Automation Templates for Git Integration for Jira can be implemented so you never need to start from scratch. We’ve provided some templates we think are useful so you don't need to create your own automation rules from scratch.
+Automation templates for Git Integration for Jira Data Center give you Jira Automation rules for commits, branches, and pull requests, so you never need to start from scratch.
 
 <div class="bbb-callout bbb--info">
     <div class="irow">

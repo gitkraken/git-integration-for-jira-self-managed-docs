@@ -1,10 +1,35 @@
 ---
 
-title: Creating branches and pull/merge requests (Integration basics)
-description:
+title: Creating branches and pull/merge requests from Jira Data Center issues
+description: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [create branch, pull requests, merge requests, developer panel, default branch]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Creating branches and pull/merge requests (Integration basics)"
+    nav_order: 70
+    nav_parent: "integration-basics-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "green"
+    card_description: "Create branches and pull or merge requests from the Jira issue developer panel, and learn how the default branch is picked up"
+    rank_math_description: "Create branches and pull or merge requests from the developer panel of a Jira Data Center issue, and see how the app picks up each repository's default branch."
 ---
 
 The Git Integration for Jira app adds two features on the Jira issue developer panel – **Create Branch**, and **Create Pull/Merge Request**. For more information about the developer panel, see the [Jira Git Integration Developer Panel](/git-integration-for-jira-data-center/jira-git-integration-development-panel-gij-self-managed) documentation.
@@ -15,16 +40,7 @@ The Git Integration for Jira app adds two features on the Jira issue developer p
 
 Most git integrations allow changing of the default branch of the repository/project other than `master`. This change is reflected in the  Repository Settings of the Git Integration for Jira app on the next reindex. Auto-connected integrations support this feature where Git Integration for Jira app gets the default branch from almost all integrations and apply this setting at repository level. For the case with Gerrit, the default main branch is always `master`.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
 
 &nbsp;
 

@@ -1,23 +1,40 @@
 ---
 
-title: Removing a nested repository
-description:
+title: Removing a nested repository in Jira Data Center
+description: "If a nested repository is a standalone integration, you can remove it from Git Integration for Jira Data Center and choose whether to keep its cloned files."
+post_date: "2025-04-09 11:24:22"
+post_excerpt: "If a nested repository is a standalone integration, you can remove it from Git Integration for Jira Data Center and choose whether to keep its cloned files."
+product: Git Integration for Jira Data Center
+feature: Nested Repositories
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-04
+llms_include: true
+tags: [nested repositories, remove repository, disconnect integration, cloned files, version 5]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Removing a nested repository"
+    nav_order: 110
+    nav_parent: "managing-repository-or-integration-configuration-gij-self-managed"
+    page_type: "content"
+    card_icon: "folders"
+    card_color: "blue"
+    card_description: "Remove a standalone nested repository integration in GIJ 5.x and earlier, and choose whether to keep its cloned files on the Jira server"
+    rank_math_description: "If a nested repository is a standalone integration, you can remove it from Git Integration for Jira Data Center and choose whether to keep its cloned files."
 ---
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        You can only remove a nested git repository settings if it’s a standalone integration.
-    </div>
-    </div>
-</div>
+Removing a standalone nested repository integration deletes its settings from the Git Integration for Jira Data Center integration list, and optionally its cloned files on the Jira server.
+
+> **Note:** You can only remove a nested git repository settings if it’s a standalone integration.
 
 ## Pre-GIJ version 5.x.x
 

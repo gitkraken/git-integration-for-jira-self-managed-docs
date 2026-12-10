@@ -1,31 +1,41 @@
 ---
 
-title: Working with Custom API Path
-description:
+title: Custom API Path for GitHub and GitLab in Jira Data Center
+description: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-03
+llms_include: true
+tags: [custom api path, rest api, github, gitlab, repository filters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Working with Custom API Path"
+    nav_order: 50
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "amber"
+    card_description: "Use a Custom API Path to limit which GitHub or GitLab repositories an integration retrieves, with example REST paths"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed"]
+    rank_math_description: "Use a Custom API Path to limit which GitHub or GitLab repositories a Git Integration for Jira Data Center integration retrieves, with example REST paths."
 ---
 
-The Custom API Path is a relative path that starts with "/".  The maximum allowed length is 2000 characters. The integration will use the relative REST API path to retrieve the list of tracked repositories.
+The Custom API Path in Git Integration for Jira Data Center is a relative path that starts with "/".  The maximum allowed length is 2000 characters. The integration will use the relative REST API path to retrieve the list of tracked repositories.
 
 The Custom API Path is called in the integration setup, settings changes, on a regular scheduled reindex and for a manual reindex.
-
-**What's on this page:**
-- [Accessible locations](#accessible-locations)
-- [GitHub.com and GitHub Enterprise examples](#githubcom-and-github-enterprise-examples)
-  - [1. Lists all repositories (default)](#GH1)
-  - [2. Display all repositories from \<username\>](#GH2)
-  - [3. Displays starred repositories](#GH3)
-  - [4. List all repositories for the specified organization](#GH4)
-- [GitLab.com and GitLab CE|EE examples](#gitlabcom-and-gitlab-ceee-examples)
-  - [1. Lists all projects (default)](#GL1)
-  - [2. Display all projects from \<user\_id\>](#GL2)
-  - [3. Displays starred projects](#GL3)
-  - [4. Limit to owned projects](#GL4)
-  - [5. List projects from within a group](#GL5)
-  - [6. List projects from the specified subgroup](#GL6)
-- [More how-to articles](#more-how-to-articles)
 
 &nbsp;
 * * *
@@ -138,30 +148,12 @@ In the above examples, the `?include_subgroups=true` API extension will return
 
 For more information on GitLab custom API paths, see <a href='https://docs.gitlab.com/ee/api/' target='_blank'><b>GitLab API</b></a>.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab version API support:</b><br>
-        Gitlab v9.5 and above -- only API v4<br>
-        Gitlab v9.0 to v9.4.x -- API v3 and API v4 (<i>support for API v3 is deprecated</i>)
-    </div>
-    </div>
-</div>
+> **Info:** <b>GitLab version API support:</b><br>
+> Gitlab v9.5 and above -- only API v4<br>
+> Gitlab v9.0 to v9.4.x -- API v3 and API v4 (<i>support for API v3 is deprecated</i>)
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Remember</b><br>
-        The GitLab.com API can see all the public projects. For GitLab.com, we recommend using JMESPath over the Custom API path when possible. For more information, see <a href='/git-integration-for-jira-data-center/working-with-jmespath-filters-gij-self-managed'>Working with JMESPath filters</a>.
-    </div>
-    </div>
-</div>
+> **Note:** <b>Remember</b><br>
+> The GitLab.com API can see all the public projects. For GitLab.com, we recommend using JMESPath over the Custom API path when possible. For more information, see <a href='/git-integration-for-jira-data-center/working-with-jmespath-filters-gij-self-managed'>Working with JMESPath filters</a>.
 
 While Custom API Path and JMESPath filter are mutually exclusive, you can use one, the other, both or neither.
 

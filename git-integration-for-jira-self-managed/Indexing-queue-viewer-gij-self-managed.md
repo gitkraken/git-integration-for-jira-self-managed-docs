@@ -1,10 +1,35 @@
 ---
 
-title: Indexing queue viewer
-description:
+title: Indexing queue viewer for Jira Data Center
+description: "The Indexing queue viewer in Git Integration for Jira Data Center lists queued, running, and finished indexing tasks, with filters, logs, and a Cancel action."
+post_date: "2023-02-16 16:58:27"
+post_excerpt: "The Indexing queue viewer in Git Integration for Jira Data Center lists queued, running, and finished indexing tasks, with filters, logs, and a Cancel action."
+product: Git Integration for Jira Data Center
+feature: Indexing Queue
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [indexing queue, reindex, filters, cancel indexing, view logs, data center nodes]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Indexing queue viewer"
+    nav_order: 50
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "list-check"
+    card_color: "purple"
+    card_description: "Monitor, filter, sort and manage indexing tasks in the Indexing queue viewer, including canceling tasks and viewing logs per node"
+    rank_math_description: "The Indexing queue viewer in Git Integration for Jira Data Center lists queued, running, and finished indexing tasks, with filters, logs, and a Cancel action."
 ---
 
 <!-- FEATURES -->
@@ -17,7 +42,7 @@ taxonomy:
 
 ### Introduction
 
-Indexing is a very large part of Git Integration for Jira app. This indexing feature displays various task entries, allowing you to easily view upcoming and ongoing tasks such as repository indexing and garbage collection.
+The Indexing queue viewer in Git Integration for Jira Data Center displays indexing task entries, so you can view upcoming and ongoing tasks such as repository indexing and garbage collection.
 
 ![](/wp-content/uploads/gij-gitserver-indexing-queue-viewer-show-indexer-data.png)
 
@@ -37,7 +62,7 @@ Offering ease of use and scope of features, the Indexing queue viewer:
 
 *   provides users greater visibility into what's happening with your repositories and system resources.
 
-*   shows detailed information about the tasks - which node it was processed on, start time, finish time, processing time, task id, and more (mentioned above).
+*   shows detailed information about the tasks - which node it was processed on, start time, finish time, processing time, task id, and more.
 
 *   allows users to see which tasks are in the queue, find specific tasks by history, and filter tasks by specific parameters.
 
@@ -45,7 +70,7 @@ Offering ease of use and scope of features, the Indexing queue viewer:
 
 ### Access location
 
-This feature can be accessed via the Jira dashboard menu Git ➜ **Indexing queue**.
+The Indexing queue viewer can be accessed via the Jira dashboard menu Git ➜ **Indexing queue**.
 
 ![](/wp-content/uploads/gij-gitserver-indexing-queue-mgr-loc-01.png)
 
@@ -191,16 +216,7 @@ Filters the view by clicking on the **Node** dropdown and selecting a category:
 
 To the right of the view filter options, users can use the search bar to query for specific tasks and the indexing list view will be updated accordingly. Note that filtering by name is case-sensitive.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Search text criteria can be combined by repository ID, task ID, parent task ID and name – in one field.
-    </div>
-    </div>
-</div>
+> **Tip:** Search text criteria can be combined by repository ID, task ID, parent task ID and name – in one field.
 
 &nbsp;
 
@@ -238,21 +254,12 @@ The default sort order applies the following rule:
 
 3.  FINISHED – **last**
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Summary of the sorting order</b><br>
-        <ol style='margin-bottom:0px !important'>
-            <li>The first few rows are tasks being currently processed and sorted by <b>Start time</b> in <u>ascending</u> order.</li>
-            <li>Then, the queued tasks which are sorted in the order – they will be processed from the queue.</li>
-            <li>And the last rows – are completed tasks sorted by <b>Finish time</b> in <u>descending</u> order.</li>
-        </ol>
-    </div>
-    </div>
-</div>
+> **Info:** <b>Summary of the sorting order</b><br>
+> <ol style='margin-bottom:0px !important'>
+> <li>The first few rows are tasks being currently processed and sorted by <b>Start time</b> in <u>ascending</u> order.</li>
+> <li>Then, the queued tasks which are sorted in the order – they will be processed from the queue.</li>
+> <li>And the last rows – are completed tasks sorted by <b>Finish time</b> in <u>descending</u> order.</li>
+> </ol>
 
 &nbsp;
 
@@ -260,7 +267,7 @@ The default sort order applies the following rule:
 
 <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.23+</b>
 
-This feature allows Jira administrators to interrupt the indexing process once it has been queued or has already started. It will suspend the indexing process and can be resumed with subsequent reindex later on.
+Cancel indexing allows Jira administrators to interrupt the indexing process once it has been queued or has already started. It will suspend the indexing process and can be resumed with subsequent reindex later on.
 
 As of GIJ v4.27.1+, the pull/merge request reindex can be manually cancelled via Indexing queue viewer.
 
@@ -268,29 +275,11 @@ For any selected queue task that is still processing or in progress, click on **
 
 ![](/wp-content/uploads/gij-gitserverdc-indexing-queue-cancel-reindex-action.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        At present, canceling tasks related to delete operations in the queue is not supported.
-    </div>
-    </div>
-</div>
+> **Info:** At present, canceling tasks related to delete operations in the queue is not supported.
 
 For a more detailed information about this feature, see [Cancel indexing](/git-integration-for-jira-data-center/Cancel-indexing-revision-indexing-gij-self-managed).
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app <b>Cancel indexing</b> feature does not work with Jira self-managed instances earlier than version 8.12.
-    </div>
-    </div>
-</div>
+> **Warning:** The Git Integration for Jira app <b>Cancel indexing</b> feature does not work with Jira self-managed instances earlier than version 8.12.
 
 &nbsp;
 
@@ -302,18 +291,9 @@ The 'indexing status' is displayed in the indexing log dialog that appears durin
 
 ![](/wp-content/uploads/gij-gitserver-reindex-log-error.png)
 
-For encountered errors when indexing, open the logs via Actions ➜ View log. Copy the message log and submit this to us thru [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com) or via [Support portal](/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) for analysis. For the above example error, there are several factors that caused this error – the Git service is down, no internet connection, the webhook has changed or the personal access token has expired.
+For encountered errors when indexing, open the logs via Actions ➜ View log. Copy the message log and submit this to us thru [gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com) or via [Support portal](/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) for analysis. For the example error, there are several factors that caused this error: the Git service is down, no internet connection, the webhook has changed, or the personal access token has expired.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app <b>View log</b> feature does not work with Jira self-managed instances earlier than version 8.12.
-    </div>
-    </div>
-</div>
+> **Warning:** The Git Integration for Jira app <b>View log</b> feature does not work with Jira self-managed instances earlier than version 8.12.
 
 &nbsp;
 
@@ -325,7 +305,7 @@ Move the selected queue item to the top of the list (most recent). To do this cl
 
 ### Indexing queue list
 
-On the next indexing run, the finished tasks for some repository are removed from the queue. This is regardless of the reindex trigger whether scheduled, webhook or manual. The max age for old finished tasks is 1 hour (see below).
+On the next indexing run, the finished tasks for some repository are removed from the queue. This is regardless of the reindex trigger whether scheduled, webhook or manual. The max age for old finished tasks is 1 hour.
 
 The indexing queue does not remove the task from the queue when any of the following conditions is true:
 
@@ -335,17 +315,8 @@ The indexing queue does not remove the task from the queue when any of the follo
 
 For removed integrations/repositories, the pending queued tasks related to removal are deleted from the indexing queue list. Note that the Cancel action is not supported on delete operations.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 5px 0; font-size: small;'>DATA CENTER</b><br>
-        The indexing queue can spread the indexing work across several nodes. Thus, the most volume of the indexing tasks will be performed on a multi-node Jira. We recommend using a 4-node configuration.
-    </div>
-    </div>
-</div>
+> **Info:** <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 5px 0; font-size: small;'>DATA CENTER</b><br>
+> The indexing queue can spread the indexing work across several nodes. Thus, the most volume of the indexing tasks will be performed on a multi-node Jira. We recommend using a 4-node configuration.
 
 &nbsp;
 

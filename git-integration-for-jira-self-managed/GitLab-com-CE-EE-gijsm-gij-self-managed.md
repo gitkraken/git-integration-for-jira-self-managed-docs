@@ -1,22 +1,39 @@
 ---
 
-title: GitLab CE/EE
-description:
+title: GitLab CE/EE with Git Integration for Jira Data Center
+description: "Connect self-managed GitLab CE/EE repositories to Jira Data Center with a personal access token, set permissions, and create branches and merge requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect self-managed GitLab CE/EE repositories to Jira Data Center with a personal access token, set permissions, and create branches and merge requests."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab-self-managed]
+role_required: [Jira Administrator]
+version_required: "2.9.4"
+status: GA
+last_verified: 2025-03
+llms_include: true
+tags: [gitlab ce/ee, personal access tokens, permissions, full feature integration, merge requests, api v4]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "GitLab CE/EE"
+    nav_order: 60
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-gitlab"
+    card_color: "green"
+    card_description: "Connect self-managed GitLab CE/EE repositories to Jira Data Center with a personal access token, set permissions, and create branches and merge requests"
+    git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "Connect self-managed GitLab CE/EE repositories to Jira Data Center with a personal access token, set permissions, and create branches and merge requests."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/gitlab-ce-ee-gij-cloud'>See the corresponding article</a>.
-    </div>
-    </div>
-</div>
+> **Info:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/gitlab-ce-ee-gij-cloud'>See the corresponding article</a>.
 
 &nbsp;
 
@@ -26,72 +43,26 @@ taxonomy:
 
 ## Integrate GitLab CE/EE with Jira Data Center/Server
 
-Introduced in **v2.9.4** of the Git Integration for Jira app, this feature tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira.
+Introduced in **v2.9.4** of the Git Integration for Jira app, the GitLab CE/EE integration tracks added or deleted repositories from a remote GitLab server (EE/CE) and automatically imports those Git repository references into Jira Data Center.
 
 GitLab v10+ stopped accepting username/password credentials for API access and will only recognize Personal Access Tokens (PAT) and OAuth authentications. Service users are strongly advised to switch from using username/password for newer versions of GitLab Server (CE/EE) to using PAT.
 
 For GitLab Server service users, they won't see the issue until they upgrade their GitLab Servers to version 10 and higher.
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Support for Gitlab API v3 is deprecated. We recommend to use <b>GitLab API v4</b> when adding new integrations for increased security.
-    </div>
-    </div>
-</div>
+> **Danger:** Support for Gitlab API v3 is deprecated. We recommend to use <b>GitLab API v4</b> when adding new integrations for increased security.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab deprecation notes</b><br>
-        Starting v4.19+, we will be dropping support for GitLab legacy integrations.<br>
-        Starting v4.25+, GitLab legacy integrations will be deprecated in the Manage integrations screen. To prevent any integration issues:<br>
-        <ul style='margin-bottom:0px;'>
-            <li>Please upgrade your GitLab server;</li>
-            <li>Remove legacy integrations; and</li>
-            <li>Connect a new GitLab integration to your GitLab CE/EE.</li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Warning:** <b>GitLab deprecation notes</b><br>
+> Starting v4.19+, we will be dropping support for GitLab legacy integrations.<br>
+> Starting v4.25+, GitLab legacy integrations will be deprecated in the Manage integrations screen. To prevent any integration issues:<br>
+> <ul style='margin-bottom:0px;'>
+> <li>Please upgrade your GitLab server;</li>
+> <li>Remove legacy integrations; and</li>
+> <li>Connect a new GitLab integration to your GitLab CE/EE.</li>
+> </ul>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        We recommend a dedicated user for this integration which has access permissions to the GitLab git repositories.
-    </div>
-    </div>
-</div>
+> **Tip:** We recommend a dedicated user for this integration which has access permissions to the GitLab git repositories.
 
 &nbsp;
-
-Quickly learn how to connect GitLab CE/EE git repositories via Git Integration for Jira Server app.
-
-**What's on this page:**
-
-- [Integrate GitLab CE/EE with Jira Data Center/Server](#integrate-gitlab-ceee-with-jira-data-centerserver)
-  - [Permissions](#permissions)
-  - [Creating a personal access token](#creating-a-personal-access-token)
-  - [Integration supported platform](#integration-supported-platform)
-  - [Using Full feature integration](#using-full-feature-integration)
-  - [Single repository (Manual integration)](#single-repository-manual-integration)
-  - [Post-install tips](#post-install-tips)
-  - [Setting up GitLab web links](#setting-up-gitlab-web-links)
-  - [Viewing git commits in Jira Server](#viewing-git-commits-in-jira-server)
-  - [Working with branches and merge requests](#working-with-branches-and-merge-requests)
-    - [Default branch](#default-branch)
-    - [Creating branches](#creating-branches)
-    - [Merge request](#merge-request)
-  - [More Integration Guides](#more-integration-guides)
 
 &nbsp;
 * * *
@@ -168,7 +139,7 @@ While Gitlab supports the following newer versions [here](https://endoflife.date
 
 ### Using Full feature integration
 
-This process requires an existing GitLab Server EE or GitLab Server CE. If your GitLab Server version is 10.2 and newer, a personal access token must be configured.
+Full feature integration requires an existing GitLab Server EE or GitLab Server CE. If your GitLab Server version is 10.2 and newer, a personal access token must be configured.
 
 We recommend using the Add new integration panel to connect multiple repositories from your GitLab CE/EE account. This setup uses full feature integration offering functions and features not found on single repository connections.
 
@@ -250,43 +221,16 @@ Manage repositories of a connected GitLab server via the Manage Git integration 
 
 Repositories added or removed from GitLab server will be likewise added or removed from Jira Server.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For newer GitLab authentication - in order to access a Git repository over HTTP, use the username as the username and the PAT for the password.
-    </div>
-    </div>
-</div>
+> **Tip:** For newer GitLab authentication - in order to access a Git repository over HTTP, use the username as the username and the PAT for the password.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Admin/Power Users</b><br>
-        To pass the private access token (for example: <code>XpigzF1JxMnAZ7mn9qgN</code>) to an API call with GitLab, use: <code>curl --header "Private-Token: XpigzF1JxMnAZ7mn9qgN" https://gitlab.com/api/v4/projects?membership=true</code>
-    </div>
-    </div>
-</div>
+> **Tip:** <b>Admin/Power Users</b><br>
+> To pass the private access token (for example: <code>XpigzF1JxMnAZ7mn9qgN</code>) to an API call with GitLab, use: <code>curl --header "Private-Token: XpigzF1JxMnAZ7mn9qgN" https://gitlab.com/api/v4/projects?membership=true</code>
 
 &nbsp;
 
 ### Single repository (Manual integration)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
-    </div>
-    </div>
-</div>
+> **Info:** Single repository integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing GitLab CE/EE git repository. Look for the GitLab repository URL on the repository project page.
 
@@ -351,16 +295,7 @@ For this feature to work with GitLab CE/EE, the user must have the **Write** p
 
 Most git integrations allow changing of the default branch of the repository/project other than "master". This change is reflected in the Repository Settings of the Git Integration for Jira app on the next reindex. Full feature integrations support this feature where Git Integration for Jira app gets the default branch from almost all integrations and apply this setting at repository level.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
 
 &nbsp;
 

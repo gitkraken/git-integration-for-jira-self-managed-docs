@@ -1,24 +1,40 @@
 ---
 
-title: Branch and pull request settings (formerly Git Integration Options)
-description:
+title: Branch and pull request settings in Jira Data Center
+description: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-08
+llms_include: true
+tags: [branch name template, branch creation, pull requests, merge requests, pr indexing, team insights]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Branch and pull request settings (formerly Git Integration Options)"
+    nav_order: 90
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Configure branch creation, branch name templates, and pull or merge request creation and indexing options, including Team Insights sharing"
+    rank_math_description: "Set branch name templates and turn branch creation, pull or merge request creation, and indexing on or off in Git Integration for Jira Data Center."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting affects git branches creation default names and toggles for git pull/merge request options for the Jira issue.
+The branch and pull request settings (formerly Git Integration Options) in Git Integration for Jira Data Center set the default names for new branches and turn branch and pull/merge request features on or off for Jira issues.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-branch-and-pr-settings-group.png' style='display:block;margin:25px auto;max-width:100%' />
 
@@ -66,20 +82,11 @@ ${issuetype:type0,subsitute0[,type1,substitute1,...,typeN,substituteN][,defaults
 
 `${summary}` – Issue Summary. The Summary is used and will be in lowercase; spaces are substituted by "-".
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>The Git Integration for Jira app default is:</b><br>
-        <code>${issuekey}-${summary}</code>
-        <p style='margin-bottom:-10px'>
-            This generates the string format like "<b>PRJ-123-add-more-logging</b>" as a default value for the Create Branch and Pull/Merge Request dialogs. Where <code>PRJ-123</code> is the issue key followed by a hyphen then the summary text of the active issue page (<i>in hyphenated lowercase form</i>).
-        </p>
-    </div>
-    </div>
-</div>
+> **Tip:** <b>The Git Integration for Jira app default is:</b><br>
+> <code>${issuekey}-${summary}</code>
+> <p style='margin-bottom:-10px'>
+> This generates the string format like "<b>PRJ-123-add-more-logging</b>" as a default value for the Create Branch and Pull/Merge Request dialogs. Where <code>PRJ-123</code> is the issue key followed by a hyphen then the summary text of the active issue page (<i>in hyphenated lowercase form</i>).
+> </p>
 
 `${projectkey}` – Project Key. The Project key is used and will be in uppercase.
 
@@ -121,23 +128,14 @@ This setting controls user accessibility to other Git PR/MR settings such as:
 *   Share PR/MR author information with TIJ
 *   Enable indexing PR/MR by commits
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Note that to be able to view the new GitHub share PR events, we recommend that users must update their personal access token to have the following scopes:<br>
-        <ul style='margin-bottom:-10px'>
-            <li><code>read:discussion</code></li>
-            <li><code>read:org</code></li>
-            <li><code>read:user</code></li>
-            <li><code>repo</code> (all)</li>
-            <li><code>user:email</code></li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Tip:** Note that to be able to view the new GitHub share PR events, we recommend that users must update their personal access token to have the following scopes:<br>
+> <ul style='margin-bottom:-10px'>
+> <li><code>read:discussion</code></li>
+> <li><code>read:org</code></li>
+> <li><code>read:user</code></li>
+> <li><code>repo</code> (all)</li>
+> <li><code>user:email</code></li>
+> </ul>
 
 <img src='/wp-content/uploads/gij-datacenter-enable-indexing-pmreq-via-api-group-gencfg.png' style='display:block;margin:25px auto;max-width:100%' />
 

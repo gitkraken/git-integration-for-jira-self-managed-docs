@@ -1,15 +1,29 @@
 ---
 
 title: Git Integration (Jira Data Center) - Video Guides
-description:
+description: "Watch video guides on installing Git Integration for Jira Data Center, connecting Git hosts, setting permissions, webhooks and web linking."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Watch video guides on installing Git Integration for Jira Data Center, connecting Git hosts, setting permissions, webhooks and web linking."
+product: Git Integration for Jira Data Center
+feature: Video Guides
+content_type: overview
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: false
+tags: [video guides, installation, integrations, webhooks, web linking, permissions]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Watch video guides on installing Git Integration for Jira Data Center, connecting Git hosts, setting permissions, webhooks and web linking."
 ---
 
-On this page, you will find videos showcasing important features of the app such as installation, connecting supported git hosts and viewing git commits from Jira Data Center.
-
-Get started with connecting your favorite git host to Jira Data Center now!
+You can watch how to install and update Git Integration for Jira Data Center, connect supported git hosts, set project permissions, create branches and pull requests, and configure webhooks and web linking.
 
 <br>
 

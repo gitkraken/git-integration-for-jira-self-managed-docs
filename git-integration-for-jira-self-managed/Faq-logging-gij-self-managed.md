@@ -1,14 +1,40 @@
 ---
 
-title: Logging FAQ
-description:
+title: Logging FAQ for Git Integration for Jira Data Center
+description: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: faq
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic, github]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-10
+llms_include: true
+tags: [support zip, debug logging, jira logs, atlassian-jira.log, webhook logging]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Logging – FAQ"
+    nav_order: 100
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "help-circle"
+    card_color: "purple"
+    card_description: "Learn how to create a Jira support zip, enable debug logging for the app and for GitHub, and find the Jira log files to send to support"
+    git_hosts: ["generic", "github"]
+    rank_math_description: "Before you contact support about Git Integration for Jira Data Center, create a Jira support zip, turn on debug logging, and find the Jira log files."
 ---
-This page contains related questions about troubleshooting using Jira logs.
+The standard Jira log holds the entries that Git Integration for Jira Data Center writes, and debug logging for the app adds more detail. Send support a Jira support zip or the Jira log files when you report a problem.
 
-Use the FAQ below to find answers to common questions.  Feel free to contact our support team via our [Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team via our [Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [How to create the support zip file?](#how-to-create-the-support-zip-file)
 - [How do I enable debug logging level for Git Integration for Jira app?](#how-do-i-enable-debug-logging-level-for-git-integration-for-jira-app)
@@ -21,17 +47,8 @@ Use the FAQ below to find answers to common questions.  Feel free to contact ou
 
 #### How to create the support zip file?
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        Jira Cloud does not have the Support Zip feature.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Note</b><br>
+> Jira Cloud does not have the Support Zip feature.
 
 Jira can produce a Support Zip file for diagnosing issues. This will give our support team a better view of the issue.
 
@@ -85,16 +102,7 @@ To report errors:
 
 2.  Also, please add your Jira version, Git plugin version and OS used to run Jira.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app — like most Atlassian Marketplace apps — writes to the standard Jira log. The setting you've enabled here causes it to write more log data.
-    </div>
-    </div>
-</div>
+> **Info:** The Git Integration for Jira app — like most Atlassian Marketplace apps — writes to the standard Jira log. The setting you've enabled here causes it to write more log data.
 
 &nbsp;
 

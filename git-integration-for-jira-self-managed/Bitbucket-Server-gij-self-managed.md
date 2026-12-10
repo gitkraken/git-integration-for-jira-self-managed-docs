@@ -1,22 +1,39 @@
 ---
 
-title: Bitbucket Server
-description:
+title: Connect Bitbucket Server to Jira Data Center
+description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [bitbucket-data-center]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [bitbucket server, single repository, web links, git commits tab]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Bitbucket Server"
+    nav_order: 100
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-bitbucket"
+    card_color: "green"
+    card_description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues"
+    git_hosts: ["bitbucket-data-center"]
+    rank_math_description: "Connect a Bitbucket Server repository to Jira Data Center over HTTPS or SSH, set up web links, and view linked commits in Jira issues."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Using <B>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/bitbucket-cloud-gij-cloud'>See the corresponding article</a>.
-    </div>
-    </div>
-</div>
+> **Info:** Using <B>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/bitbucket-cloud-gij-cloud'>See the corresponding article</a>.
 
 &nbsp;
 
@@ -26,7 +43,7 @@ taxonomy:
 
 ## Integrate Bitbucket with Jira Data Center/Server
 
-Quickly learn how to connect Bitbucket Server git repositories via Git Integration for Jira app.
+To connect a Bitbucket Server repository to Jira Data Center, paste its SSH or HTTPS URL into the Connect Wizard of Git Integration for Jira.
 
 - [Integrate Bitbucket with Jira Data Center/Server](#integrate-bitbucket-with-jira-data-centerserver)
   - [Single repository integration](#single-repository-integration)
@@ -58,7 +75,7 @@ The repository is now connected to Jira Data Center/Server.
 
 ### Setting up weblinks
 
-This feature is optional.
+Setting up web links is optional.
 
 Configure web links from either of the following locations:
 

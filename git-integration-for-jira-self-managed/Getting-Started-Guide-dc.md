@@ -1,17 +1,39 @@
 ---
 
-title: Admin Getting Started Guide
-description:
+title: Admin Getting Started Guide for Jira Data Center
+description: Start here as a Jira admin to learn what Git Integration for Jira Data Center shows in Jira issues and which security policies to consider before setup.
+post_date: "2024-08-06 17:50:31"
+post_excerpt: "Start here as a Jira admin to learn what Git Integration for Jira Data Center shows in Jira issues and which security policies to consider before setup."
+product: Git Integration for Jira Data Center
+feature: Getting Started
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-10
+llms_include: true
+tags: [admin guide, issue view, linking commits, project permissions, security restrictions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "getting-started-guide-dc"
+    nav_label: "Admin Getting Started Guide"
+    nav_order: 20
+    nav_parent: ""
+    page_type: "index"
+    nav_also: ["getting-started-guide-dc|10|Admin Getting Started Guide"]
+    card_icon: "rocket"
+    card_color: "purple"
+    card_description: "Start here as a Jira admin to learn what Git Integration for Jira Data Center shows in Jira issues and which security policies to consider before setup"
+    rank_math_description: "Start here as a Jira admin to learn what Git Integration for Jira Data Center shows in Jira issues and which security policies to consider before setup."
 ---
 
-## Application Overview
-
-Thank you for choosing Git Integration for Jira for Data Center (GIJ)! This guide provides Jira Admins with crucial information for deciding the most effective configuration of Git Integration for Jira.
-
-Consider GIJ a "set it and forget it" app and Jira Admins who read each page of this guide can expect to *save days of configuration rework*. With that, let's get crackin!
+Git Integration for Jira Data Center (GIJ) is meant to be a "set it and forget it" app, so Jira Admins plan its configuration before setup to avoid configuration rework later.
 
 ---
 ### What to expect
@@ -38,17 +60,8 @@ GIJ will display Commits, Branches, and Pull/Merge requests associated with a sp
 
 ## Security Restrictions and Policies
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Before configuring the application, we encourage new clients to discuss their team's needs and security concerns and restrictions. Consider whether your team needs to restrict code visibility between Jira projects. You can use <a href='/git-integration-for-jira-data-center/associating-project-permissions-gij-self-managed'>Project association permissions</a> to limit visibility between Jira projects.
-        <p style='margin-bottom:0px'>Please see <a href='/git-integration-for-jira-cloud/known-performance-limitations-gij-cloud'>Known performance limitations on Cloud</a> and <a href='/git-integration-for-jira-data-center/permissions-gij-self-managed'>Permissions</a> for details on how to limit visibility of GIJ panels/Data between Jira users.</p>
-    </div>
-    </div>
-</div>
+> **Warning:** Before configuring the application, we encourage new clients to discuss their team's needs and security concerns and restrictions. Consider whether your team needs to restrict code visibility between Jira projects. You can use <a href='/git-integration-for-jira-data-center/associating-project-permissions-gij-self-managed'>Project association permissions</a> to limit visibility between Jira projects.
+> <p style='margin-bottom:0px'>Please see <a href='/git-integration-for-jira-cloud/known-performance-limitations-gij-cloud'>Known performance limitations on Cloud</a> and <a href='/git-integration-for-jira-data-center/permissions-gij-self-managed'>Permissions</a> for details on how to limit visibility of GIJ panels/Data between Jira users.</p>
 
 &nbsp;
 ___

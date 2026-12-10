@@ -1,24 +1,40 @@
 ---
 
-title: Update Existing Repository API
-description:
+title: Update Existing Repository API in Git Integration for Jira Data Center
+description: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [rest api, repository api, update repository, parameters, put request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Update Existing Repository API"
+    nav_order: 40
+    nav_parent: "repository-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Update the settings of an existing repository with a PUT call to the Repository REST API, with every parameter explained"
+    rank_math_description: "Change an existing Git Integration for Jira Data Center repository by sending its id and new settings in a PUT call to the Repository REST API."
 ---
 
-Updates the existing repository from the given settings.
+Updates an existing Git Integration for Jira repository from the given settings.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Update Repository API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Update Repository API call.
 
 ### url
 `{JiraBaseURL}/rest/gitplugin/1.0/repository`

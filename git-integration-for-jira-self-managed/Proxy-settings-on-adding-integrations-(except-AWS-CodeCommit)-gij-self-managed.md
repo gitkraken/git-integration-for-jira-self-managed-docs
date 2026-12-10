@@ -1,11 +1,38 @@
 ---
 
-title: Proxy settings on adding integrations (except AWS CodeCommit)
-description:
+title: Proxy settings for Jira Data Center integrations except AWS CodeCommit
+description: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
+product: Git Integration for Jira Data Center
+feature: Proxy and SSL
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira System Administrator]
+version_required: all
+status: GA
+last_verified: 2023-10
+llms_include: true
+tags: [proxy, jvm parameters, 407 proxy authentication, hosts file]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Proxy settings on adding integrations (except AWS CodeCommit)"
+    nav_order: 110
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "amber"
+    card_description: "Configure Jira HTTP and HTTPS proxy parameters for Git host integrations and check whether connections go through a proxy"
+    rank_math_description: "If Git Integration for Jira Data Center reaches your Git hosts through a proxy, set Jira's HTTP and HTTPS proxy parameters and check that connections use it."
 ---
+
+To add Git Integration for Jira Data Center integrations (other than AWS CodeCommit) through a proxy, set both the HTTP and HTTPS proxy parameters for Jira.
 
 <!-- how to -->
 
@@ -19,16 +46,7 @@ taxonomy:
 
     `jdk.http.auth.proxying.disabledSchemes=""`
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For more information on setting up proxy settings for Jira, see <a href='https://confluence.atlassian.com/kb/how-to-configure-outbound-http-and-https-proxy-for-your-atlassian-application-834000120.html'>How to Configure Outbound HTTP and HTTPS Proxy for your Atlassian application.
-    </div>
-    </div>
-</div>
+> **Info:** For more information on setting up proxy settings for Jira, see <a href='https://confluence.atlassian.com/kb/how-to-configure-outbound-http-and-https-proxy-for-your-atlassian-application-834000120.html'>How to Configure Outbound HTTP and HTTPS Proxy for your Atlassian application.
 
 &nbsp;
 

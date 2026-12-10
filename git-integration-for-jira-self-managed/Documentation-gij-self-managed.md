@@ -1,42 +1,49 @@
 ---
 
-title: Documentation
-description:
+title: Git Integration for Jira Data Center Documentation
+description: "Start here to find documentation topics for installing, configuring and using Git Integration for Jira Data Center, from permissions to JQL and webhooks."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Start here to find documentation topics for installing, configuring and using Git Integration for Jira Data Center, from permissions to JQL and webhooks."
+product: Git Integration for Jira Data Center
+feature: Documentation Overview
+content_type: overview
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-04
+llms_include: true
+tags: [documentation index, getting started, git commits tab, git roll up tab, permissions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Documentation"
+    nav_order: 60
+    nav_parent: ""
+    page_type: "index"
+    home_group: "links"
+    home_order: 80
+    card_description: "Learn more about Git Integration for Jira Server/Data Center app and how to easily install it and learn how to use its features"
+    rank_math_description: "Start here to find documentation topics for installing, configuring and using Git Integration for Jira Data Center, from permissions to JQL and webhooks."
 ---
 
 <img src='/wp-content/uploads/gij-docs-introduction-bbb-overview_708.png' height=auto width=100% />
 
 <br>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This documentation guide covers <b>v4.28.x</b> and <b>v5.1.x</b>features. For more information on released features, see <a href='/git-integration-for-jira-data-center/git-integration-for-jira-data-center-release-notes-gij-self-managed'>Release notes</a>.
-    </div>
-    </div>
-</div>
+> **Tip:** This documentation guide covers <b>v4.28.x</b> and <b>v5.1.x</b>features. For more information on released features, see <a href='/git-integration-for-jira-data-center/git-integration-for-jira-data-center-release-notes-gij-self-managed'>Release notes</a>.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Starting Git Integration for Jira <b>v4.0</b>, support for Jira 7.x.x is dropped.
-    </div>
-    </div>
-</div>
+> **Info:** Starting Git Integration for Jira <b>v4.0</b>, support for Jira 7.x.x is dropped.
 
 &nbsp;
 * * *
 
-The [**Git Integration for Jira**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?hosting=datacenter&tab=overview) app is intended for displaying list of commits linked with a particular Jira issue. It is often useful to figure out real issue progress as well as contributors involved in the real work of an issue.
+The [**Git Integration for Jira**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?hosting=datacenter&tab=overview) app for Jira Data Center is intended for displaying list of commits linked with a particular Jira issue. It is often useful to figure out real issue progress as well as contributors involved in the real work of an issue.
 
 The Git Integration app pulls data from a Git source code control repository. Your Jira users will be able to see code in Git in context with Jira projects and issues. Even non-technical users without Git access will be able to work with Git in the familiar Jira interface.
 
@@ -47,8 +54,6 @@ Ask your Git administrator if you need access to the Git repository just like a 
 If you are the Git administrator, define a new Git user for this Jira Server/Data Center.
 
 The Git Integration for Jira app is available for Jira Server, Jira Data Center and Cloud. It supports seamless integration with most git hosts and can be configured with ease.
-
-Click on a topic on the sidebar or continue immediately to the next article by clicking the next topic link at the bottom of the page.
 
 For permissions requirement, see [App platform and system permissions requirement](/git-integration-for-jira-data-center/permissions-gij-self-managed).
 
@@ -70,7 +75,7 @@ Click the link below to proceed to installation:
 
 ## Welcome to the Git Integration for Jira app documentation.
 
-Jump to the topic you are interested in by clicking on the links below. Learn more about the Git Integration for Jira app's administrative requirements, installation and integration setup or you can search for a topic that you wish to view.
+Jump to the topic you are interested in by clicking on the links below. The topics cover the Git Integration for Jira app's administrative requirements, installation, and integration setup, and you can also search for a topic.
 
 ### [Permissions](/git-integration-for-jira-data-center/permissions-gij-self-managed)
 
@@ -118,11 +123,11 @@ Configuring this feature is optional. However, setting up web linking will give 
 
 ### [Disabling Source and Commits tabs](/git-integration-for-jira-data-center/disabling-Source-and-Commits-tabs-gij-self-managed)
 
-This page contains information about disabling Source and Commits tabs in Jira.
+Disable the Source and Commits tabs in Jira.
 
 ### [Linking Git commits to Jira issues](/git-integration-for-jira-data-center/linking-git-commits-to-Jira-issues-gij-self-managed)
 
-This page describes how to associate your commits to Jira issues.
+Associate your commits to Jira issues.
 
 ### [Smart commits](/git-integration-for-jira-data-center/smart-commits-gij-self-managed)
 
@@ -134,7 +139,7 @@ View repository file and folder structure, compare branches or watch connected r
 
 ### [Viewing commit code diffs](/git-integration-for-jira-data-center/viewing-commit-code-diffs-gij-self-managed)
 
-This page contains information on how to view commit code diffs inside Jira.
+View commit code diffs inside Jira.
 
 ### [Git user identity](/git-integration-for-jira-data-center/git-user-identity-gij-self-managed)
 
@@ -146,7 +151,7 @@ Learn how to see the Jira user information card.
 
 ### [Jira issue page](/git-integration-for-jira-data-center/Jira-issue-page-gij-self-managed)
 
-This page contains information about new tabs that are added to the Jira issue pages and what they do.
+Git Integration for Jira adds new tabs to the Jira issue pages; see what each one does.
 
 ### [Jira project page](/git-integration-for-jira-data-center/jira-project-page-gij-self-managed)
 
@@ -170,7 +175,7 @@ Learn how to use JQL and git context via the Jira search.
 
 ### [Integration webhooks](/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed)
 
-This page contains information on how to configure webhooks with Git Integration for Jira app and specific git hosts.
+Configure webhooks with the Git Integration for Jira app and specific git hosts.
 
 ### [Jira Data Center (High availability and clustering)](/git-integration-for-jira-data-center/jira-data-center-high-availability-and-clustering-gij-self-managed/)
 

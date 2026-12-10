@@ -1,13 +1,39 @@
 ---
 
-title: Setup GitLab Server to respond to incoming network API calls
-description:
+title: Set up GitLab Server to respond to API calls from Jira Data Center
+description: "Set external_url in gitlab.rb and reconfigure GitLab Server so it shows correct clone links before you connect it to Git Integration for Jira Data Center."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Set external_url in gitlab.rb and reconfigure GitLab Server so it shows correct clone links before you connect it to Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab-self-managed]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [gitlab server, external url, gitlab.rb, reconfigure, clone links]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Setup GitLab Server to respond to incoming network API calls"
+    nav_order: 10
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-gitlab"
+    card_color: "blue"
+    card_description: "Set the external_url in GitLab Server so it returns correct clone links, then connect GitLab repositories to Git Integration for Jira"
+    git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "Set external_url in gitlab.rb and reconfigure GitLab Server so it shows correct clone links before you connect it to Git Integration for Jira Data Center."
 ---
 
-In order for GitLab to display correct repository clone links to your users, it needs to know the URL under which it is reached by your users (e.g. `http://gitlab.example.com`)
+Before you add GitLab Server repositories to Git Integration for Jira Data Center, set `external_url` in the GitLab configuration file to the URL your users reach GitLab at (for example, `http://gitlab.example.com`). GitLab needs this URL to display correct repository clone links.
 
 To reconfigure:
 

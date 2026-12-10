@@ -1,21 +1,40 @@
 ---
 
-title: Webhooks - Features
-description:
+title: Webhooks in Git Integration for Jira Data Center
+description: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-10
+llms_include: true
+tags: [webhooks, webhook url, secret key, min reindex interval, push events, reindexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Webhooks – Features"
+    nav_order: 40
+    nav_parent: "hooks-and-webhooks-gij-self-managed"
+    page_type: "index"
+    card_icon: "webhook"
+    card_color: "green"
+    card_description: "Learn what webhooks do, enable them in Git Integration for Jira, copy the webhook URL and tune advanced settings to trigger instant reindexing"
+    rank_math_description: "Webhooks in Git Integration for Jira Data Center trigger an immediate reindex when your Git data changes, instead of waiting for the regular polling interval."
 ---
 
-<!-- hooks and webhooks -->
+Webhooks in Git Integration for Jira Data Center trigger an immediate reindex of your repositories when your Git data changes. Without them, Jira shows new commits and pull requests only after the next regular polling interval.
 
-**What's on this page:**
-- [What are webhooks and why use them?](#what-are-webhooks-and-why-use-them)
-- [Do I need to set up webhooks?](#do-i-need-to-set-up-webhooks)
-- [Getting started](#getting-started)
-- [Advanced settings](#advanced-settings)
-- [GitHub/GitLab push events](#github-or-gitlab-push-events)
-- [More articles about webhooks setup](#more-articles-about-webhooks-setup)
+<!-- hooks and webhooks -->
 
 &nbsp;
 * * *
@@ -38,7 +57,7 @@ You can create webhooks for individual repositories or most git providers will a
 
 ### Do I need to set up webhooks?
 
-Short answer is no, the [regular reindexing](/git-integration-for-jira-data-center/general-settings-gij-self-managed) configured in General settings by the Jira administrator is the base requirement for indexing. However, by configuring webhooks to trigger reindexing, Jira will more often have up-to-date information. The normal frequency of the app limits this by polling at set intervals.
+Webhooks are optional: the [regular reindexing](/git-integration-for-jira-data-center/general-settings-gij-self-managed) configured in General settings by the Jira administrator is the base requirement for indexing. However, by configuring webhooks to trigger reindexing, Jira will more often have up-to-date information. The normal frequency of the app limits this by polling at set intervals.
 
 Without webhooks, you will rely on the default polling of the app which is unchangeable by non-Jira administrators. Jira users will have to wait for the default interval for updates which means users will not see new commits or pull requests until the next indexing interval.
 
@@ -57,16 +76,7 @@ Configure webhooks to trigger immediate reindex of your repositories from remote
 
     ![](/wp-content/uploads/gij-gitserver-webhooks-settings-page-c.png)
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Copy the webhook URL to the system clipboard by clicking the copy icon adjacent to the right. Use this URL when required by the repository web hooks setting of your git host.
-    </div>
-    </div>
-</div>
+> **Tip:** Copy the webhook URL to the system clipboard by clicking the copy icon adjacent to the right. Use this URL when required by the repository web hooks setting of your git host.
 
 The **Secret Key** is a secure random-generated alphanumeric string at the time of the Git Integration for Jira app installation. The user can change this to a different value by generating another secret token according to your Git host.
 
@@ -83,17 +93,8 @@ Example:<br>
 https://jira.yourorg.com/rest/gitplugin/webhook/1.0/reindex/sdf34tGdfgGDG345g3y0045TYG23te37
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        All the repositories will be reindexed if the URL specified above is activated through <code>GET</code>, <code>POST</code>, or <code>PUT</code> and the webhooks are enabled.
-        <p style='margin-bottom:0 !important'>There is no support for other HTTP methods such as <code>DELETE</code> or <code>HEAD</code>.</p>
-    </div>
-    </div>
-</div>
+> **Info:** All the repositories will be reindexed if the URL specified above is activated through <code>GET</code>, <code>POST</code>, or <code>PUT</code> and the webhooks are enabled.
+> <p style='margin-bottom:0 !important'>There is no support for other HTTP methods such as <code>DELETE</code> or <code>HEAD</code>.</p>
 
 &nbsp;
 

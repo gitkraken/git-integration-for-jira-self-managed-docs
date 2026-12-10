@@ -1,11 +1,35 @@
 ---
 
-title: Deprecation notice
-description:
+title: Deprecation Notice for Git Integration for Jira Data Center
+description: "See which Git Integration for Jira Data Center features, settings, APIs and integrations are deprecated or removed, and when support ends."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "See which Git Integration for Jira Data Center features, settings, APIs and integrations are deprecated or removed, and when support ends."
+product: Git Integration for Jira Data Center
+feature: Policies (EOL / SLA)
+content_type: policy
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [deprecation, end of support, gitlab legacy, java 8, reindex api, webhooks]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "deprecation-notice-gij-self-managed"
+    nav_label: "Deprecation notice"
+    nav_order: 190
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "See which Git Integration for Jira Data Center features, settings, APIs and integrations are deprecated or removed, and when support ends."
 ---
+
+Deprecated or removed parts of Git Integration for Jira Data Center include the Limit commits setting, the `${username}` branch name template variable, GitLab legacy integrations, and Java 8 support. The table gives the date and details for each.
 
 | Feature | Date | Details of ending support, removal or obsolescence |
 | :--- | :--- | :--- |

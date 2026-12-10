@@ -1,15 +1,40 @@
 ---
 
-title: Repositories FAQ
-description:
+title: Repositories FAQ for Git Integration for Jira Data Center
+description: "Fix Git repository connections in Git Integration for Jira Data Center, from Repository root and origin values to firewall ports and GitBlit over HTTPS."
+post_date: "2022-06-11 13:57:28"
+post_excerpt: "Fix Git repository connections in Git Integration for Jira Data Center, from Repository root and origin values to firewall ports and GitBlit over HTTPS."
+product: Git Integration for Jira Data Center
+feature: Repository Setup
+content_type: faq
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [repository root, repository origin, ports, firewall, https, active directory]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Repositories FAQ"
+    nav_order: 70
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "database"
+    card_color: "purple"
+    card_description: "Answers to common questions on connecting and configuring Git repositories, including repository root and origin, ports, GitBlit over HTTPS and multiple keys"
+    rank_math_description: "Fix Git repository connections in Git Integration for Jira Data Center, from Repository root and origin values to firewall ports and GitBlit over HTTPS."
 ---
 
-This page contains solutions to common issues encountered while connecting and configuring git repositories.
+Git Integration for Jira Data Center works from a clone of each Git repository that runs locally with Jira, at the path set in the **Repository root** field. If a firewall sits between Jira and the Git server, it must allow the URL scheme and port that the repository URL uses.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Repository%20connection%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Repository%20connection%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [I have an existing git repository on a Jira server. How can I figure out what values should be used for Repository origin and Repository root fields?](#i-have-an-existing-git-repository-on-a-jira-server-how-can-i-figure-out-what-values-should-be-used-for-repository-origin-and-repository-root-fields)
 - [Can the app be configured to handle or scan multiple keys for one project? How is this supposed to work?](#can-the-app-be-configured-to-handle-or-scan-multiple-keys-for-one-project-how-is-this-supposed-to-work)

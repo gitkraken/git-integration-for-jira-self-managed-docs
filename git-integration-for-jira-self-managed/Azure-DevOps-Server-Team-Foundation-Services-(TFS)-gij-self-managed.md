@@ -1,22 +1,39 @@
 ---
 
-title: Azure DevOps Server | Team Foundation Services (TFS)
-description:
+title: Connect Azure DevOps Server or TFS to Jira Data Center
+description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops-server]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-03
+llms_include: true
+tags: [azure devops server, tfs, personal access tokens, full feature integration, webhooks, pull requests, visual studio]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Azure DevOps Server | Team Foundation Services (TFS)"
+    nav_order: 80
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-azure"
+    card_color: "green"
+    card_description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests"
+    git_hosts: ["azure-devops-server"]
+    rank_math_description: "Connect Azure DevOps Server or TFS repositories to Jira Data Center using personal access tokens, then link commits and create branches and pull requests."
 ---
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/azure-devops-server-team-foundation-services-tfs-gij-cloud'>See the corresponding article</a>.
-    </div>
-    </div>
-</div>
+> **Tip:** Using <b>Jira Cloud</b>? <a href='/git-integration-for-jira-cloud/azure-devops-server-team-foundation-services-tfs-gij-cloud'>See the corresponding article</a>.
 
 &nbsp;
 
@@ -28,7 +45,7 @@ taxonomy:
 
 ## Integrate Azure DevOps Server/TFS with Jira Data Center/Server
 
-Quickly learn how to connect Azure DevOps Server/TFS git repositories via Git Integration for Jira Data Center/Server.
+With the Host URL and credentials of an Azure DevOps Server or Team Foundation Server (TFS), Git Integration for Jira Data Center imports the git repositories from all of the server's collections, or from one collection you specify.
 
 The Git Integration for Jira app supports Azure Repos.
 
@@ -81,7 +98,7 @@ The Git Integration for Jira DC app supports the following Microsoft git service
 
 ### Using Full feature integration
 
-Formerly called Auto-connect integration. This process requires at least an existing _**Contributor**_ user access to Azure DevOps Server/TFS git projects.
+Full feature integration, formerly called Auto-connect integration, requires at least an existing _**Contributor**_ user access to Azure DevOps Server/TFS git projects.
 
 We recommend using the Add new integration panel to connect multiple repositories from your Azure DevOps Server/TFS. This setup uses full feature integration offering functions and features not found on single repository connections.
 
@@ -183,16 +200,7 @@ The Azure DevOps Server/TFS repositories are now connected to Jira Data Center/S
 
 ### Single repository integration (Manual integration)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This section is for users who are using SSH connections or those who wanted to only connect a single specific repository.
-    </div>
-    </div>
-</div>
+> **Info:** Single repository integration is for users who connect over SSH or want to connect only one specific repository.
 
 This process requires an existing Azure DevOps Server/TFS git repository. Look for the repository URL on the repository project page.
 
@@ -219,17 +227,8 @@ The repository is now connected to Jira Data Center/Server.
 
 The Git Integration for Jira app automatically configures web linking for Azure DevOps/VSTS git repositories.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Webhooks are supported on Azure DevOps Server / Team Foundation Services.</b><br>
-        First - configure webhooks in the Git Integration app in Jira via the Git menu ➜ <b>Manage repositories</b> then click <b>Webhooks</b> (sidebar). Enable the feature and save the settings. Then <a href='https://docs.microsoft.com/en-us/azure/devops/service-hooks/services/webhooks?view=vsts' target='_blank'>follow these instructions</a> to setup the webhook triggers. Azure DevOps Server/TFS webhooks will trigger an immediate index of all repositories within the integration.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Webhooks are supported on Azure DevOps Server / Team Foundation Services.</b><br>
+> First - configure webhooks in the Git Integration app in Jira via the Git menu ➜ <b>Manage repositories</b> then click <b>Webhooks</b> (sidebar). Enable the feature and save the settings. Then <a href='https://docs.microsoft.com/en-us/azure/devops/service-hooks/services/webhooks?view=vsts' target='_blank'>follow these instructions</a> to setup the webhook triggers. Azure DevOps Server/TFS webhooks will trigger an immediate index of all repositories within the integration.
 
 For detailed step-by-step guide showcasing the webhooks setup, [see this article](/git-integration-for-jira-data-center/webhooks-gij-self-managed).
 
@@ -301,22 +300,13 @@ For more information on this feature, see [Viewing commit code diffs](/git-integ
 
 ### Working with branches and pull requests
 
-This process requires a Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
+Creating branches and pull requests requires an Azure DevOps/VSTS git repository and a PAT with at least `Code (read and write)` scope.
 
 #### Default branch
 
 Most git integrations allow changing of the default branch of the repository/project other than "master". This change is reflected in the  Repository Settings of the Git Integration for Jira app on the next reindex.  Repositories added via Add new integration support this feature where Git Integration for Jira app gets the default branch from almost all integrations and apply this setting at repository level.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
 
 &nbsp;
 

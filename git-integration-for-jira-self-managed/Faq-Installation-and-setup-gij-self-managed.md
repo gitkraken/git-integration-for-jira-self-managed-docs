@@ -1,14 +1,39 @@
 ---
 
-title: Installation and setup FAQ
-description:
+title: Installation and setup FAQ for Git Integration for Jira Data Center
+description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
+post_date: "2022-06-11 13:57:28"
+post_excerpt: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
+product: Git Integration for Jira Data Center
+feature: Installation
+content_type: faq
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [installation, atlassian marketplace, developer license, setup]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Installation and setup FAQ"
+    nav_order: 50
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "download"
+    card_color: "purple"
+    card_description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses"
+    rank_math_description: "Answers to common questions about installing Git Integration for Jira Data Center, what you need to get started and using developer licenses."
 ---
-This page contains solutions related to Git Integration for JIRA app installation.
+With Atlassian Marketplace, you install Git Integration for Jira Data Center from inside Jira using your browser, with no files to copy on the server. For the most common setups, you also need the URL of your Git server and credentials to access it.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Installation%20issue%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [Does it take long to install?](#does-it-take-long-to-install)
 - [I don't know Git — what will I need to install the app/add-on?](#i-dont-know-git--what-will-i-need-to-install-the-appadd-on)
@@ -41,15 +66,6 @@ Which points to:
 
 Go to the section titled, **"Can customers use developer licenses for my add-on?"**, which has instructions on how to get a developer license for apps/add-ons.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>In summary:</b><br>
-        A developer license can be generated (free of charge) once the plugin has been purchased and can only be installed on a development licensed version of JIRA.
-    </div>
-    </div>
-</div>
+> **Info:** <b>In summary:</b><br>
+> A developer license can be generated (free of charge) once the plugin has been purchased and can only be installed on a development licensed version of JIRA.
 

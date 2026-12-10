@@ -1,17 +1,42 @@
 ---
 
-title: Indexing error - Too many open files
-description:
+title: "\"Too many open files\" indexing error in Jira Data Center"
+description: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [too many open files, file handles, indexing, jgit]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Indexing error – Too many open files"
+    nav_order: 130
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "red"
+    card_description: "Fix repositories that stop indexing with Too many open files errors by increasing the number of file handles available to Jira"
+    rank_math_description: "Repositories in Git Integration for Jira Data Center stop indexing with Too many open files errors until you raise the number of file handles available to Jira."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Repository is not indexing and errors in Jira logs point to "Too many open files".
+A repository is not indexing in Git Integration for Jira Data Center, and errors in Jira logs point to "Too many open files".
 
 &nbsp;
 
@@ -55,17 +80,8 @@ Caused by: java.io.IOException: Too many open files
 
 See Atlassian help article about [increasing the number of file handles available to Jira](https://confluence.atlassian.com/jirakb/loss-of-functionality-due-to-too-many-open-files-errors-156862102.html)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

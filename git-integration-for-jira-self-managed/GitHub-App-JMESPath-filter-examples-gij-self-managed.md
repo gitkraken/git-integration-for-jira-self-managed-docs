@@ -1,41 +1,49 @@
 ---
 
-title: GitHub App JMESPath filter examples
-description:
+title: JMESPath Filters for GitHub App Integrations in Jira Data Center
+description: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
+post_date: "2022-10-11 13:04:31"
+post_excerpt: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise]
+role_required: [Jira Administrator]
+version_required: "4.8"
+status: GA
+last_verified: 2023-12
+llms_include: true
+tags: [jmespath, github app, repository filters, all repositories scope]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "GitHub App JMESPath filter examples"
+    nav_order: 20
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-github"
+    card_color: "amber"
+    card_description: "Filter which repositories a GitHub App integration connects using JMESPath expressions that start with repositories[]"
+    git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "JMESPath filters for GitHub App integrations in Git Integration for Jira Data Center start with repositories[] and also filter repositories added later."
 ---
 
 ![](/wp-content/uploads/gij-github-mobile-logo-dark.png)
 
 &nbsp;
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.8+</b> We have implemented JMESPath filters supporting GitHub Application integrations.
-    </div>
-    </div>
-</div>
+> **Tip:** <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.8+</b> We have implemented JMESPath filters supporting GitHub Application integrations.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 
-This filter will allow users to connect only those repositories from a GitHub App integration that matches the JMESPath expression.
+In Git Integration for Jira Data Center 4.8 and later, a JMESPath filter lets you connect only the repositories from a GitHub App integration that match the expression.
 
 GitHub applications have two type of scopes:
 
@@ -51,16 +59,7 @@ GitHub applications have two type of scopes:
 
 So if the user selects the **All repositories** scope, it would be more convenient to select repositories using JMESPath. This is in order for the new repositories appearing in the organization to be filtered by JMESPath automatically.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        JMESPath expressions can have the same format as GitHub integrations connected using a PAT.
-    </div>
-    </div>
-</div>
+> **Note:** JMESPath expressions can have the same format as GitHub integrations connected using a PAT.
 
 &nbsp;
 
@@ -96,16 +95,7 @@ Lists repositories with the names that do not contain the specified word.
 
 &nbsp;
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 &nbsp;
 

@@ -1,19 +1,43 @@
 ---
 
-title: Self-signed HTTPS integration
-description:
+title: Self-signed HTTPS integration for Jira Data Center
+description: "If a private HTTPS git server uses a self-signed certificate, disable SSL verification for that repository in Git Integration for Jira Data Center."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "If a private HTTPS git server uses a self-signed certificate, disable SSL verification for that repository in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Proxy and SSL
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic, github, gitlab]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [self-signed certificate, https, ssl verify, connect wizard, add new integration]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Self-signed HTTPS integration"
+    nav_order: 90
+    nav_parent: "setting-up-repositories-gij-self-managed"
+    page_type: "index"
+    card_icon: "shield-lock"
+    card_color: "blue"
+    card_description: "Connect to privately hosted HTTPS git repositories that use self-signed certificates by disabling SSL verification per repository"
+    git_hosts: ["generic", "github", "gitlab"]
+    rank_math_description: "If a private HTTPS git server uses a self-signed certificate, disable SSL verification for that repository in Git Integration for Jira Data Center."
 ---
 
-Self-signed certificates are common in HTTPS Git repositories that are hosted privately. Even for an administrator, it's not easy to set the HTTP `sslVerify` to connect to this repository.
-
-The Jira administrator now has the option to disable `sslVerify` for specific repositories while inside Jira.
+Jira administrators can disable `sslVerify` for specific repositories inside Git Integration for Jira Data Center. Self-signed certificates are common in privately hosted HTTPS Git repositories, and setting the HTTP `sslVerify` for them is not easy, even for an administrator.
 
 This feature is available in [Connect to Git Repository](/git-integration-for-jira-data-center/using-the-connect-repository-wizard-gij-self-managed) wizard and [Add new integration wizard](/git-integration-for-jira-data-center/using-the-add-new-integration-wizard-gij-self-managed) for GitHub and GitLab.
 
-The self-signed HTTPS integration can be configured automatically or manually. See next topic for automatic setup.
+The self-signed HTTPS integration can be configured automatically or manually.
 
 &nbsp;
 * * *

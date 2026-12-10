@@ -1,34 +1,41 @@
 ---
 
-title: Diff settings
-description:
+title: Diff settings in Git Integration for Jira Data Center
+description: Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [diff settings, max diff line count, file encoding, advanced settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Diff settings"
+    nav_order: 160
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs"
+    rank_math_description: "Set the maximum diff line count and file encoding used when Git Integration for Jira displays commit diffs."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>VERSION 4.0.1+</b><br>
-        This setting is now moved to the **Advanced settings** in General settings.
-    </div>
-    </div>
-</div>
+> **Tip:** <b>VERSION 4.0.1+</b><br>
+> This setting is now moved to the **Advanced settings** in General settings.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-adv-diff-count-encoding.png' style='margin:25px auto;max-width:100%;display:block;' />
 
@@ -36,22 +43,13 @@ taxonomy:
 
 ### Max diff line count
 
-Set the maximum size of diffs that is allowed to be displayed in the diff dialog. Setting this option to a higher value will affect diff display performance.
+Set the maximum size of diffs that Git Integration for Jira Data Center displays in the diff dialog. Setting this option to a higher value will affect diff display performance.
 
 ### File encoding
 
 While the Git for Jira app uses default Jira System Encoding (utf-8) to deliver source files and diffs of repository, this setting is for those who have several repositories with source files encoded under different encodings.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For now, the diff encoding option accepts only one encoding type (utf-8). Several encodings aren't supported yet.
-    </div>
-    </div>
-</div>
+> **Info:** For now, the diff encoding option accepts only one encoding type (utf-8). Several encodings aren't supported yet.
 
 &nbsp;
 

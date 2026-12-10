@@ -1,21 +1,41 @@
 ---
 
-title: Working with JMESPath Filters
-description:
+title: Working with JMESPath Filters in Git Integration for Jira Data Center
+description: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [jmespath, repository filters, integration settings, examples]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Working with JMESPath Filters"
+    nav_order: 60
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "index"
+    card_icon: "filter"
+    card_color: "amber"
+    card_description: "Learn what JMESPath filters are, where to set them on an integration, and find filter examples for each supported Git host"
+    rank_math_description: "Use a JMESPath filter, set in the wizard or the connection settings, to limit which repositories a Git Integration for Jira Data Center integration connects."
 ---
-JMESPath is a query language for JSON used to filter API results and to limit which repositories are integrated.
+JMESPath is a query language for JSON used to filter API results and to limit which repositories Git Integration for Jira Data Center integrates.
 
 For help with writing expressions, please contact [**support**](mailto:gijsupport@gitkraken.com).
 
 Read about JMESPath expressions on their <a href='http://jmespath.org/' target='_blank'><b>website</b></a>.
-
-**What's on this page:**
-- [Accessible Locations](#accessible-locations)
-- [More on JMESPath filters for supported git services](#more-on-jmespath-filters-for-supported-git-services)
-- [More How-to articles](#more-how-to-articles)
 
 &nbsp;
 <hr>

@@ -1,19 +1,41 @@
 ---
 
 title: Team Insights for Jira Data Center
-description:
+description: "Install Team Insights for Jira Data Center, which tracks team, sprint, and Git activity across projects alongside Git Integration for Jira."
+post_date: "2024-12-31 07:27:18"
+post_excerpt: "Install Team Insights for Jira Data Center, which tracks team, sprint, and Git activity across projects alongside Git Integration for Jira."
+product: Git Integration for Jira Data Center
+feature: Team Insights
+content_type: overview
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [team insights, installation, compatibility, feature matrix, sprint tracking, permissions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "team-insights-for-jira-datacenter-gij-self-managed"
+    nav_label: "Team Insights for Jira Data Center"
+    nav_order: 180
+    nav_parent: ""
+    page_type: "index"
+    rank_math_description: "Install Team Insights for Jira Data Center, which tracks team, sprint, and Git activity across projects alongside Git Integration for Jira."
 ---
 
 ![](/wp-content/uploads/tij-datacenter-issues-view-start.png)
 
-The Team Insights for Jira DC extension equips team managers with the tools to effectively track comprehensive git history and monitor Jira team activities across various projects, epics, and sprints. This functionality allows team leaders to efficiently prioritize tasks, identify potential risks, reveal patterns, and enhance decision-making when overseeing Jira team workflows and activities.
-
-Team Insights for Jira (TIJ) provides team managers with a comprehensive overview of their team's activities and progress. This allows managers to pinpoint any items that may be at risk based on the team's operation.
+Team Insights for Jira (TIJ) on Jira Data Center gives team managers a view of their team's activity and progress across projects, epics, and sprints, so they can prioritize tasks and pinpoint items at risk. With Git Integration for Jira Data Center also installed, the views include Git data such as branches, commits, pull requests, and tags.
 
 &nbsp;
+
+---
 
 ### Compatibility
 
@@ -23,16 +45,7 @@ The Team Insights for Jira DC extension version 1.3.4 officially supports Jira D
 
 Team Insights for Jira DC is scheduled to be released for Jira 10 instances soon.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have <a href='https://marketplace.atlassian.com/apps/4984/git-integration-for-jira-azure-devops-github-gitlab?tab=overview&hosting=datacenter'>Git Integration for Jira Data Center app</a> installed, it can enhance your planning workflow and provide more information by integrating Git data into your views.
-    </div>
-    </div>
-</div>
+> **Tip:** If you have <a href='https://marketplace.atlassian.com/apps/4984/git-integration-for-jira-azure-devops-github-gitlab?tab=overview&hosting=datacenter'>Git Integration for Jira Data Center app</a> installed, it can enhance your planning workflow and provide more information by integrating Git data into your views.
 
 &nbsp;
 
@@ -103,31 +116,13 @@ Once you have successfully installed the application, you will be able to access
 
 Team Insights for Jira DC provides you with the ability to view Git activity across all of your projects and issues. These features offer useful insights into your team's collaboration and development processes. And best of all, it's completely free!
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        By analyzing the Git activity, you can identify trends, track progress, and make data-driven decisions to improve productivity and efficiency.
-    </div>
-    </div>
-</div>
+> **Info:** By analyzing the Git activity, you can identify trends, track progress, and make data-driven decisions to improve productivity and efficiency.
 
 #### Customize Your View Across Projects, Epics, and Issues
 
 Team Insights for Jira DC aims to improve your workflows and provide you with the data you need to put you on the right direction. View the timeline by Epics, Issues and Sub-tasks and filter by project, sprint, team members, issue status, and more. Manage tasks by sorting them based on criteria. For example, you can sort tasks by the number of days since the last status update or by the number of commits made.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        By utilizing these sorting options, you can monitor and prioritize your team’s workflow and stay organized.
-    </div>
-    </div>
-</div>
+> **Info:** By utilizing these sorting options, you can monitor and prioritize your team’s workflow and stay organized.
 
 #### Manage Jira Workflows Efficiently
 
@@ -148,16 +143,7 @@ Team Insights for Jira provides a comprehensive view of your team's Jira and Git
 
 TIJ displays Jira activity for all Jira users. Git data such as branches, commits, pull requests, and tags are automatically included in the views if you have the [Git Integration for Jira DC app](https://www.gitkraken.com/git-integration-for-jira) installed.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This combination is ideal for team workflows and git integration without requiring any additional setup or configuration.
-    </div>
-    </div>
-</div>
+> **Info:** This combination is ideal for team workflows and git integration without requiring any additional setup or configuration.
 
 &nbsp;
 

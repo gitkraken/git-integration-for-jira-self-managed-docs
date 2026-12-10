@@ -1,15 +1,40 @@
 ---
 
-title: Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues
-description:
+title: Manually connect self-signed HTTPS repositories to Jira Data Center
+description: "Clone a repository that has a self-signed certificate, turn off http.sslVerify, and connect it to Git Integration for Jira Data Center via Advanced setup."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Clone a repository that has a self-signed certificate, turn off http.sslVerify, and connect it to Git Integration for Jira Data Center via Advanced setup."
+product: Git Integration for Jira Data Center
+feature: Proxy and SSL
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [self-signed certificate, sslverify, manual clone, advanced setup, java]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Manually connect to HTTPS git repositories with self-signed SSL certificates or other SSL issues"
+    nav_order: 20
+    nav_parent: "self-signed-https-integration-gij-self-managed"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "blue"
+    card_description: "Work around self-signed SSL certificate errors by cloning the repository manually, disabling http.sslVerify and connecting it via Advanced setup"
+    rank_math_description: "Clone a repository that has a self-signed certificate, turn off http.sslVerify, and connect it to Git Integration for Jira Data Center via Advanced setup."
 ---
 
-When connecting to a private HTTPS git repository, a problem may be caused by a custom (self-signed) certificate. Make sure to install the latest JRE and then change the `JAVA_HOME` of Jira server.
+A custom (self-signed) certificate may cause a problem when Git Integration for Jira Data Center connects to a private HTTPS git repository. Make sure to install the latest JRE and then change the `JAVA_HOME` of Jira server.
 
-If the above solution doesn't work, see below for the steps to workaround this issue:
+If the solution does not work, see below for the steps to workaround this issue:
 
 1.  From your Jira Server, clone the repository manually using the git client.
 
@@ -54,16 +79,7 @@ There are alternative solutions to make Java trust this certificate. Refer to t
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For related topics on connecting repositories from other git hosts, see <a href='/git-integration-for-jira-data-center/integration-guides-gij-self-managed'>Integration Guides</a>.
-    </div>
-    </div>
-</div>
+> **Info:** For related topics on connecting repositories from other git hosts, see <a href='/git-integration-for-jira-data-center/integration-guides-gij-self-managed'>Integration Guides</a>.
 
 &nbsp;
 * * *

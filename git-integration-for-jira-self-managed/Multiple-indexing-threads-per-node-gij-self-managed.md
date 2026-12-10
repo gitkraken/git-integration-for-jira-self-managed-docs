@@ -1,28 +1,44 @@
 ---
 
-title: Multiple Indexing Threads - General setting
-description:
+title: Multiple Indexing Threads per Node in Jira Data Center
+description: "Speed up repository indexing in Git Integration for Jira Data Center with more indexing threads per node, and throttle requests to stay under Git rate limits."
+post_date: "2024-08-04 10:07:29"
+post_excerpt: "Speed up repository indexing in Git Integration for Jira Data Center with more indexing threads per node, and throttle requests to stay under Git rate limits."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: "4.27"
+status: GA
+last_verified: 2024-08
+llms_include: true
+tags: [indexing threads, rate limit throttling, data center, performance, github rate limits, gitlab rate limits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Multiple Indexing Threads – General setting"
+    nav_order: 130
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "amber"
+    card_description: "Configure multiple repository indexing threads per Data Center node and rate limit throttling for Git services to speed up indexing"
+    rank_math_description: "Speed up repository indexing in Git Integration for Jira Data Center with more indexing threads per node, and throttle requests to stay under Git rate limits."
 ---
 
 <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>NEW FEATURE</b> <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>ADMINS</b> <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>DATA CENTER ONLY</b>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Available in version Git Integration for Jira Data Center <b>v4.27+</b>.
-    </div>
-    </div>
-</div>
+> **Tip:** Available in version Git Integration for Jira Data Center <b>v4.27+</b>.
 
-Many git administrators express concerns regarding the performance issues associated with indexing repositories. Our current single-thread indexer has been found inadequate for effectively addressing this situation.
+Git Integration for Jira Data Center can run from 1 to 100 repository indexing threads on each node that performs indexing, and can throttle requests to external Git services to stay within their rate limits.
 
-Starting GIJ version 4.72+, an extended feature has been introduced to support the use of multiple indexing threads for each node defined by the user for indexing. This improvement aims to greatly enhance the efficiency of the indexing process.
+Starting GIJ version 4.72+, an extended feature has been introduced to support the use of multiple indexing threads for each node defined by the user for indexing.
 
 This feature allows the configuration of multiple indexing threads per node in the General Settings page. This new setting is introduced to consolidate all indexing threads from across all nodes.
 
@@ -30,28 +46,10 @@ This feature allows the configuration of multiple indexing threads per node in t
 
 Enter the required number of indexing threads per node. The default value is 1; maximum value is 100. This is the number of indexing threads available for updating repositories from remote git servers. Please note that this feature is experimental. Make sure to adjust this setting accordingly while taking into account the consequences if the hardware requirements do not align with the number of indexing threads.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Multi-threaded indexing may cause a slight delay for API responses.
-    </div>
-    </div>
-</div>
+> **Note:** Multi-threaded indexing may cause a slight delay for API responses.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Important</b><br>
-        Additional indexing threads will require additional CPU and memory resources.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Important</b><br>
+> Additional indexing threads will require additional CPU and memory resources.
 
 &nbsp;
 
@@ -67,7 +65,7 @@ To avoid problems with excessive load on external git services, we introduced ra
 
 **For integrations from .com (cloud hosted)** -- this group setting is enabled by default. Make adjustments according to the cloud-hosted rules and limits.
 
-Fix rate limit errors by reducing the number of requests to your git service. The above throttling settings allow administrators to configure the rate limit. This ensures that the Git server is not overloaded, especially with very large git integrations with the Jira instance.
+Fix rate limit errors by reducing the number of requests to your git service. The throttling settings allow administrators to configure the rate limit. This ensures that the Git server is not overloaded, especially with very large git integrations with the Jira instance.
 
 The GIJ app is designed to efficiently receive and process all necessary data, regardless of any potential rate limits in place. It prioritizes maintaining the integrity and security of the data at every stage to avoid any risks of loss or corruption. Note that commits indexing will still work regardless of rate limit errors.
 

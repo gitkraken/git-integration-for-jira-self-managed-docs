@@ -1,24 +1,37 @@
 ---
 
-title: User Guide - GIJ DC
-description:
+title: User Guide for Git Integration for Jira Data Center
+description: "When commits, branches, and pull requests include a Jira issue key, Git Integration for Jira Data Center shows them on that issue in Jira."
+post_date: "2024-10-21 18:22:15"
+post_excerpt: "When commits, branches, and pull requests include a Jira issue key, Git Integration for Jira Data Center shows them on that issue in Jira."
+product: Git Integration for Jira Data Center
+feature: Getting Started
+content_type: overview
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-10
+llms_include: true
+tags: [user guide, issue view, git commits tab, linking, create branch, pull requests, personal access tokens]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "end-user-guide-dc"
+    nav_label: "User Guide"
+    nav_order: 30
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "When commits, branches, and pull requests include a Jira issue key, Git Integration for Jira Data Center shows them on that issue in Jira."
 ---
 ## Introduction to GIJ
-Thank you for using Git Integration for Jira! First, let’s go over how information will be displayed in jira through our application.
+On each Jira issue, Git Integration for Jira Data Center (GIJ) shows the commits, branches, and pull/merge requests that include the issue key. You can also create branches and pull/merge requests from the Jira issue, with personal access tokens you manage in your Jira profile.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have an idea for an improvement or would like to request a specific feature, please submit a feature request on our <a href='https://gitkraken.canny.io/git-integration-for-jira-feedback'>Feature Request Board</a>.
-    </div>
-    </div>
-</div>
+> **Info:** If you have an idea for an improvement or would like to request a specific feature, please submit a feature request on our <a href='https://gitkraken.canny.io/git-integration-for-jira-feedback'>Feature Request Board</a>.
 
 ## Jira Issue View
 
@@ -52,8 +65,6 @@ GIJ uses the Jira issue key to determine whether or not a repository activity(co
 
 ## Creating Branches
 You can [create branches](https://help.gitkraken.com/git-integration-for-jira-cloud/create-branch-gij-cloud/) directly from a Jira issue using GIJ. To do this, first open the ‘Git Integration’ panel from the right hand side of the Jira issue, then click the ‘Create branch’ option.
-
-![Create Branch 1](/wp-content/uploads/Enduserguide-Cloud-Create-Branch-1dc.png)
 
 Select the desired Repository to create the branch in, the source branch, and the branch name. Make sure that the Jira Issue key is included in the branch name.
 

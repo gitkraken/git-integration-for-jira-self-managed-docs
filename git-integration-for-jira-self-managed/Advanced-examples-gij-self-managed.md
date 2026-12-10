@@ -1,11 +1,38 @@
 ---
 
-title: Smart commits - Advanced examples
-description:
+title: Advanced smart commit examples for Jira Data Center
+description: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [smart commits, examples, time tracking, comments, resolve, multi-line commits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Smart commits – Advanced examples"
+    nav_order: 20
+    nav_parent: "smart-commits-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "See smart commit examples that combine actions and issues, including time logging, comments, resolving and multi-line commit messages"
+    rank_math_description: "Combine several smart commit actions and Jira issues in one commit message for Git Integration for Jira Data Center, including multi-line messages."
 ---
+
+A single smart commit in Git Integration for Jira Data Center can run several actions on several Jira issues, and a smart commit message can span multiple lines.
 
 <!-- smart commits advanced examples -->
 
@@ -39,16 +66,7 @@ Resolves specified issues.
 
 Resolves specified issues; logs specified `#time` of **2 days and 4 hours** and adds `#comment` "Fixed code" against the issues.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Support is already implemented for multi-line commit messages with smart commits.
-    </div>
-    </div>
-</div>
+> **Info:** Support is already implemented for multi-line commit messages with smart commits.
 
 * * *
 
@@ -77,7 +95,7 @@ in Jira on several lines
 \#time 1h 30m
 ```
 
-_This is the equivalent smart commit message based from the above example._
+_This is the equivalent smart commit message based from the example._
 
 * * *
 

@@ -1,22 +1,40 @@
 ---
 
-title: Enable/Disable Existing Integration API
-description:
+title: Enable/Disable Existing Integration API in Jira Data Center
+description: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
+post_date: "2025-01-17 10:38:06"
+post_excerpt: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [rest api, integration api, enable integration, disable integration, put request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Enable/Disable Existing Integration API"
+    nav_order: 30
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Enable or disable a connected integration by its ID with a PUT call to the Integration REST API"
+    rank_math_description: "Disable a Git Integration for Jira Data Center integration by its ID, or enable it again, with a PUT call to the Integration REST API."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Enable/Disable Existing Integration API call.
-    </div>
-    </div>
-</div>
+The Enable/Disable Existing Integration API turns a Git Integration for Jira Data Center integration off or back on by its ID with a PUT request.
+
+> **Warning:** Only Jira admins can perform the Enable/Disable Existing Integration API call.
 
 ### URL format
 `\{JIRA\_BASE\_URL\}/rest/gitplugin/1.0/repository/\{integrationId\}/disable?disable=true|false`

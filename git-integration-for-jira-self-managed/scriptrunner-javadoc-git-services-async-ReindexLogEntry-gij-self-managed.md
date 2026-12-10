@@ -1,16 +1,41 @@
 ---
 
 title: ScriptRunner - Javadocs - Class ReindexLogEntry
-description:
+description: "Read a reindex log message, its Unix time, error flag, and stack trace from ReindexLogEntry in Git Integration for Jira Data Center ScriptRunner scripts."
+post_date: "2022-07-14 19:16:27"
+post_excerpt: "Read a reindex log message, its Unix time, error flag, and stack trace from ReindexLogEntry in Git Integration for Jira Data Center ScriptRunner scripts."
+product: Git Integration for Jira Data Center
+feature: ScriptRunner
+content_type: api-reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2022-08
+llms_include: true
+tags: [scriptrunner, javadoc, api, reindexlogentry, reindex, indexing logs]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Class ReindexLogEntry"
+    nav_order: 90
+    nav_parent: "scriptrunner-javadoc-git-services-gijfacade-gij-self-managed"
+    page_type: "content"
+    card_icon: "code"
+    card_color: "purple"
+    card_description: "ReindexLogEntry, the ScriptRunner API model for a reindex log message"
+    rank_math_description: "Read a reindex log message, its Unix time, error flag, and stack trace from ReindexLogEntry in Git Integration for Jira Data Center ScriptRunner scripts."
 ---
 
 * Package [com.bigbrassband.jira.git.services.async](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [ReindexLogEntry](#) (this page)
 
-Contains a reindex message.
+ReindexLogEntry contains a reindex log message from Git Integration for Jira Data Center, with its time, error flag, and details.
 
 
 ## Summary

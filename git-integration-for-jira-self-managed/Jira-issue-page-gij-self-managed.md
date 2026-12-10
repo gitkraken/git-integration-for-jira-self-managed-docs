@@ -1,33 +1,51 @@
 ---
 
-title: Jira issue page
-description:
+title: Git features on the Jira Data Center issue page
+description: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
+product: Git Integration for Jira Data Center
+feature: Development Panel
+content_type: overview
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [jira issue page, git roll up, git commits tab, development panel, branches, tags]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Jira issue page"
+    nav_order: 180
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "index"
+    card_icon: "layout-sidebar-right"
+    card_color: "blue"
+    card_description: "See the Git tabs and panel features added to each Jira issue page, including Git Roll Up, Git Commits, branches, pull requests and tags"
+    rank_math_description: "See the Git Roll Up and Git Commits tabs, development panel, branches, pull requests, and tags that Git Integration for Jira Data Center adds to Jira issues."
 ---
 
 If the Git Integration for Jira app is configured and licensed successfully, new tabs are added to each Jira issue.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Some features can be switched on and off via <a href='/git-integration-for-jira-data-center/general-settings-docs-gij-self-managed'>General settings</a>:
-        <ul style='margin-bottom:0px;'>
-            <li>Jira dashboard menu Git ➜ Manage repositories ➜ <i>Git Integration for Jira (sidebar)</i> ➜ <b>General settings</b>.</li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Tip:** Some features can be switched on and off via <a href='/git-integration-for-jira-data-center/general-settings-docs-gij-self-managed'>General settings</a>:
+> <ul style='margin-bottom:0px;'>
+> <li>Jira dashboard menu Git ➜ Manage repositories ➜ <i>Git Integration for Jira (sidebar)</i> ➜ <b>General settings</b>.</li>
+> </ul>
 
 Also, users should be able to see available features in the Jira issue page.
 
 ![](/wp-content/uploads/gij-gitserver-jira-issue-page-sample-419.png)
 
 <br>
+
+---
 
 | Label | Description |
 | :--- | :--- |

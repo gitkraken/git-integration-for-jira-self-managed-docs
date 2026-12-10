@@ -1,24 +1,40 @@
 ---
 
-title: How to disable "Discard cloned files" feature (Windows/Linux)
-description:
+title: Disable "Discard cloned files" in Jira Data Center (Windows/Linux)
+description: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
+post_date: "2023-05-05 15:09:20"
+post_excerpt: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: legacy
+last_verified: 2024-09
+llms_include: true
+tags: [discard cloned files, general settings, cleanup script, powershell, shell script, reset indexes]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "How to disable “Discard cloned files” feature (Windows/Linux)"
+    nav_order: 130
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Fully disable the deprecated Discard cloned files setting on Windows or Linux while keeping integration settings, for app versions 4.11 and below"
+    rank_math_description: "On Git Integration for Jira Data Center 4.11 and below, disable the deprecated Discard cloned files setting on Windows or Linux and keep integration settings."
 ---
 
-The Remove Discard files feature is deprecated and the purpose of this article is to guide you on how to completely disable this setting while preserving all integration settings such as project mapping, users' PATS and other integration settings.
+The **Discard cloned files** feature in Git Integration for Jira Data Center is deprecated, and you can disable it completely while preserving integration settings such as project mapping and users' PATs.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This guide applies to Jira instance with GIJ v4.11 and below.
-    </div>
-    </div>
-</div>
+> **Info:** This guide applies to Jira instance with GIJ v4.11 and below.
 
 &nbsp;
 
@@ -223,16 +239,7 @@ if ( $IsFullRunSet ) {
 })
 ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Save this script to <b>clearDataInRepositories.ps1</b>.
-    </div>
-    </div>
-</div>
+> **Tip:** Save this script to <b>clearDataInRepositories.ps1</b>.
 
 &nbsp;
 
@@ -300,16 +307,7 @@ echo ""
 ls --directory */ | grep --invert-match --word-regexp --extended-regexp 'scripts/|weblinking/' | dryOrNot "${1}"
 ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Save this script to <b>clearDataInRepositories.sh</b>.
-    </div>
-    </div>
-</div>
+> **Tip:** Save this script to <b>clearDataInRepositories.sh</b>.
 
 &nbsp;
 
@@ -323,29 +321,10 @@ On Windows (in PowerShell console):
 On Linux (Terminal):
 `./clearDataInRepositories.sh`
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Important!</b><br>
-        For mounted shared folders on the same server as Jira, you will need to unmount them first before proceeding to <b>step 10</b>.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Important!</b><br>
+> For mounted shared folders on the same server as Jira, you will need to unmount them first before proceeding to <b>step 10</b>.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        If your Jira self-managed instance and Git repositories are on the same server – the git repositories are not affected since the script execution in step 10 will only process the folder where the cloned repositories reside (<code>jira/home/data/git-plugin</code>). It is dangerous if any of the folders is not a clone created by the GIJ plugin (i.e. <i>if it’s the origin Git repository and it does not have other full clones</i>).
-    </div>
-    </div>
-</div>
+> **Note:** If your Jira self-managed instance and Git repositories are on the same server – the git repositories are not affected since the script execution in step 10 will only process the folder where the cloned repositories reside (<code>jira/home/data/git-plugin</code>). It is dangerous if any of the folders is not a clone created by the GIJ plugin (i.e. <i>if it’s the origin Git repository and it does not have other full clones</i>).
 
 &nbsp;
 
@@ -383,16 +362,7 @@ On the Manage repositories page, click the **Enable all** to reconnect all integ
 
 ![Shows the Manage repositories page highlighting the Enable all button](/wp-content/uploads/gij-gitserverdc-gitmgr-enable-all-sel.png)
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you only plan to enable specific repositories, use the checkboxes at the Enabled column of the repositories list.
-    </div>
-    </div>
-</div>
+> **Warning:** If you only plan to enable specific repositories, use the checkboxes at the Enabled column of the repositories list.
 
 &nbsp;
 

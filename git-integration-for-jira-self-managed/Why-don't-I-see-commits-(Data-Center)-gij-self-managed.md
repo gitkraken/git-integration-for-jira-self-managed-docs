@@ -1,11 +1,38 @@
 ---
 
 title: Why don't I see commits? (Data Center)
-description:
+description: "Check why commits are not showing on Jira Data Center issues, from the app license and repository status to issue keys and permissions."
+post_date: "2022-05-06 16:06:07"
+post_excerpt: "Check why commits are not showing on Jira Data Center issues, from the app license and repository status to issue keys and permissions."
+product: Git Integration for Jira Data Center
+feature: Linking Commits to Issues
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [missing commits, reindex, project association, issue keys, development tools permission, webhooks]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Why don’t I see commits? (Data Center)"
+    nav_order: 10
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "purple"
+    card_description: "Follow a step-by-step checklist to find out why commits are not showing in Jira, from app license and repository status to issue keys and permissions"
+    rank_math_description: "Check why commits are not showing on Jira Data Center issues, from the app license and repository status to issue keys and permissions."
 ---
+
+When commits do not show in Jira, work through these checks in order, from whether Git Integration for Jira Data Center is installed, licensed, and active to whether the user has the Development Tools permission.
 
 <img src='/wp-content/uploads/gij-troubleshoot-how-do-i-see-commits-top.png' style='margin:25px auto;max-width:100%;display:block;' />
 
@@ -115,7 +142,7 @@ A couple ways to do this:
 
 <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>JIRA ADMIN</b>
 
-It allows an admin to associate an integration (and all the repositories) or just a single repository to a set of Jira projects (one, many, or all).
+The **Project Permissions** setting allows an admin to associate an integration (and all the repositories) or just a single repository to a set of Jira projects (one, many, or all).
 
 1.  Go to Manage Git Repositories.
 2.  On proposed integration/repository, go to &nbsp;![](/wp-content/uploads/actions-icon.png) Actions ➜ **Edit integration feature settings**.

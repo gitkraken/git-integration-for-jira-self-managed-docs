@@ -1,15 +1,40 @@
 ---
 
-title: Edit repository settings
-description:
+title: Edit repository settings in Git Integration for Jira Data Center
+description: "Change the settings of a HOSTED, EXTERNAL, or FOLDER repository in Git Integration for Jira Data Center, from its main branch and SSL Verify to smart commits."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Change the settings of a HOSTED, EXTERNAL, or FOLDER repository in Git Integration for Jira Data Center, from its main branch and SSL Verify to smart commits."
+product: Git Integration for Jira Data Center
+feature: Repository Setup
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-11
+llms_include: true
+tags: [repository settings, tracked folder, main branch, ssl verify, trustfolderstat, commit message validation, web linking]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Edit repository settings"
+    nav_order: 50
+    nav_parent: "managing-repository-or-integration-configuration-gij-self-managed"
+    page_type: "content"
+    card_icon: "database"
+    card_color: "blue"
+    card_description: "Change settings of a HOSTED, EXTERNAL or FOLDER repository connection, from repository root and main branch to smart commits and web linking"
+    rank_math_description: "Change the settings of a HOSTED, EXTERNAL, or FOLDER repository in Git Integration for Jira Data Center, from its main branch and SSL Verify to smart commits."
 ---
 
 ![](/wp-content/uploads/gij-gitcfg-actions-edit-repository-settings.png)
 
-Click <img src='/wp-content/uploads/actions-icon.png' /> Action ➜ **Edit repository settings** to open the **Git Repository - Advanced** page where you can change the settings of the selected connected repository: `HOSTED`, `EXTERNAL` or `FOLDER`.
+In Git Integration for Jira Data Center, click <img src='/wp-content/uploads/actions-icon.png' /> Action ➜ **Edit repository settings** to open the **Git Repository - Advanced** page where you can change the settings of the selected connected repository: `HOSTED`, `EXTERNAL`, or `FOLDER`.
 
 Utilize the options below for configuring repository settings:
 

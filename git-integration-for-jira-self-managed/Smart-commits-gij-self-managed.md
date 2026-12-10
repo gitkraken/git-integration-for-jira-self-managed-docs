@@ -1,13 +1,38 @@
 ---
 
-title: Smart commits - Documentation
-description:
+title: Smart commits in Git Integration for Jira Data Center
+description: "Use smart commits in Git Integration for Jira Data Center to log time or close Jira issues from a commit message, and check the setup they need."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Use smart commits in Git Integration for Jira Data Center to log time or close Jira issues from a commit message, and check the setup they need."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [smart commits, commit messages, email matching, syntax, workflow]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Smart commits – Documentation"
+    nav_order: 130
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "index"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "Use smart commits to log time, comment on and transition Jira issues from a commit message, and check the setup requirements to make them work"
+    rank_math_description: "Use smart commits in Git Integration for Jira Data Center to log time or close Jira issues from a commit message, and check the setup they need."
 ---
 
-Smart commits allows your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
+Git Integration for Jira Data Center supports smart commits, which let your team perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
 
 ### Getting started
 
@@ -21,18 +46,9 @@ The smart commit processing is **active by default** and can be enabled/disabl
     In Jira Cloud, this setting is always enabled.</i>
 </div>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Smart commits support for project keys that has an underscore "_" character.<br>
-        Smart commits support for all alphabet characters.<br>
-        Smart commits support for case insensitive smart commits.
-    </div>
-    </div>
-</div>
+> **Info:** Smart commits support for project keys that has an underscore "_" character.<br>
+> Smart commits support for all alphabet characters.<br>
+> Smart commits support for case insensitive smart commits.
 
 Smart commits configuration checklist:
 

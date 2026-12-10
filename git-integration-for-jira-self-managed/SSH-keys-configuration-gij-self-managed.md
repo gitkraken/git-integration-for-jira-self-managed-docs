@@ -1,13 +1,38 @@
 ---
 
-title: SSH keys configuration
-description:
+title: SSH keys configuration in Git Integration for Jira Data Center
+description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [ssh keys, private key, associations, passphrase, filesystem keys]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "SSH keys configuration"
+    nav_order: 40
+    nav_parent: "working-with-ssh-keys-gij-self-managed"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "blue"
+    card_description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations"
+    rank_math_description: "Manage the private SSH keys used by Git Integration for Jira and read the SSH Keys list columns, associations and operations."
 ---
 
-Manage and associate SSH keys to connected git repositories via the **SSH Keys** in Git Integration for Jira Server app repository configuration page.
+Manage and associate SSH keys to connected git repositories via the **SSH Keys** page in the Git Integration for Jira Data Center repository configuration.
 
 ![](/wp-content/uploads/gij-add-ssh-and-associate-keys.png)
 
@@ -24,27 +49,9 @@ Refer to the following table for list column information:
 | _**Last Used By**_ | Lists the repositories that are using this SSH key. |
 | _**Operations**_ | Click the icon to perform **Delete** or **Associations** functions. |
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        You cannot delete filesystem-based keys by using the Git Integration app configuration.
-    </div>
-    </div>
-</div>
+> **Note:** You cannot delete filesystem-based keys by using the Git Integration app configuration.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The SSH keys are also automatically added to this list when adding new repositories that require SSH keys.
-    </div>
-    </div>
-</div>
+> **Info:** The SSH keys are also automatically added to this list when adding new repositories that require SSH keys.
 
 &nbsp;
 * * *

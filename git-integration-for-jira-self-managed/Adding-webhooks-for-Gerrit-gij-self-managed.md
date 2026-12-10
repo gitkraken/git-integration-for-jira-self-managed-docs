@@ -1,10 +1,36 @@
 ---
 
-title: Adding webhooks for Gerrit
-description:
+title: Gerrit Webhooks Plugin and Manual Triggers for Jira Data Center
+description: "Gerrit needs its webhooks plugin before it can trigger a reindex in Git Integration for Jira Data Center, and a CI service can also send a manual push webhook."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Gerrit needs its webhooks plugin before it can trigger a reindex in Git Integration for Jira Data Center, and a CI service can also send a manual push webhook."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gerrit]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [webhooks, gerrit webhooks plugin, manual webhook trigger, curl, reindexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Adding webhooks for Gerrit"
+    nav_order: 80
+    nav_parent: "webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "webhook"
+    card_color: "green"
+    card_description: "Install the Gerrit webhooks plugin and add or manually trigger webhooks so Git Integration for Jira reindexes Gerrit repositories"
+    git_hosts: ["gerrit"]
+    rank_math_description: "Gerrit needs its webhooks plugin before it can trigger a reindex in Git Integration for Jira Data Center, and a CI service can also send a manual push webhook."
 ---
 <img src='/wp-content/uploads/gij-gerrit-webhook-banner.png' width=510 height=117 style='display:block;margin:25px auto;max-width:!00%' />
 
@@ -12,7 +38,7 @@ taxonomy:
 
 ### Introduction
 
-Webhooks are not configured by default in Gerrit. They are not built into Gerrit just like they are in GitHub, GitLab and etc. Thus, when calling Gerrit webhooks, these won't trigger the reindex of the integration / repositories.
+Webhooks are not built into Gerrit the way they are in GitHub and GitLab, so Gerrit webhooks do not trigger a reindex in Git Integration for Jira Data Center until you install and configure the Gerrit webhooks plugin. You can also trigger a webhook manually for any individual repository, for example from a continuous integration service.
 
 &nbsp;
 

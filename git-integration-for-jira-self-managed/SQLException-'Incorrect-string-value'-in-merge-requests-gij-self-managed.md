@@ -1,17 +1,42 @@
 ---
 
-title: SQLException Incorrect string value in merge requests
-description:
+title: SQLException Incorrect string value in Jira Data Center merge requests
+description: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [mysql, utf8mb4, incorrect string value, merge requests, emoji]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "SQLException Incorrect string value in merge requests"
+    nav_order: 230
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "red"
+    card_description: "Fix missing pull and merge requests after upgrading by switching the MySQL Jira database to utf8mb4 so titles with emojis can be stored"
+    rank_math_description: "Pull and merge requests that use emojis go missing from Git Integration for Jira Data Center until you switch the MySQL Jira database to utf8mb4."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Pull/merge requests no longer show in the app after updating beyond Git Integration version **3.7.0+**.
+Pull/merge requests no longer show in Git Integration for Jira Data Center after updating beyond version **3.7.0+**.
 
 The following errors are encountered:
 
@@ -98,17 +123,8 @@ Some useful references for this issue:
 
 Switch the character encoding in the MySQL Jira database to `utf8mb4` and collation to `utf8mb4_bin` as described in the first article listed above.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

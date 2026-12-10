@@ -1,36 +1,35 @@
 ---
 
-title: Enable Automation for Jira general setting
-description:
+title: Enable Automation for Jira general setting in Jira Data Center
+description: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2022-11
+llms_include: false
+tags: [general settings, jira automation, workflow integrations, automation triggers]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "The Automation for Jira general setting in Git Integration for Jira Data Center shows or hides the app's Git triggers in Jira Automation."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-        <div class="ilogobox">
-            <span class="logoimg"></span>
-        </div>
-        <div class="imsgbox">
-            <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b> <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>AVAILABLE</b>
-        </div>
-    </div>
-</div>
+> **Tip:** <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b> <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>AVAILABLE</b>
+
 <br>
 
-Enable/disable Automation for Jira setting to show or hide this feature in your Jira instance.
+Enable or disable the Automation for Jira setting in Git Integration for Jira Data Center to show or hide the app's Git triggers in Jira Automation.
 
 To access this setting:
 

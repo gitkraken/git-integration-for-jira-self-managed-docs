@@ -1,17 +1,43 @@
 ---
 
-title: Gitolite integration - Why the Git integration app not see the master branch?
-description:
+title: Gitolite master branch missing in Git Integration for Jira Data Center
+description: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
+product: Git Integration for Jira Data Center
+feature: Tracked Folders
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitolite]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [gitolite, umask, file permissions, tracked folders, missing branch]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Gitolite integration – Why the Git integration app not see the master branch?"
+    nav_order: 110
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "folder-search"
+    card_color: "red"
+    card_description: "Fix Gitolite repositories on the Jira server that show No commits or missing branch errors by correcting file permissions and the UMASK setting"
+    git_hosts: ["gitolite"]
+    rank_math_description: "When Gitolite repositories on the Jira server show No commits in Git Integration for Jira Data Center, fix the file permissions and the Gitolite UMASK value."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-After creating a new bare repository and integrating it to Jira Server via Git Integration for Jira app, I'm not able to see the last changes I made which contains smart commit tags thru the Repository Browser.
+After you create a new bare Gitolite repository and add it to Git Integration for Jira Data Center, the Repository Browser may not show your latest changes, including commits with smart commit tags.
 
 &nbsp;
 
@@ -36,17 +62,8 @@ From UMASK => 0077
 To UMASK => 0027
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

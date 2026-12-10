@@ -1,36 +1,52 @@
 ---
 
-title: Get Commit Issue Changes API
-description:
+title: Get Commit Issue Changes API for Jira Data Center
+description: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, commits api, commit issue association, issue keys, get request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Get Commit Issue Changes API"
+    nav_order: 20
+    nav_parent: "commits-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "List the Jira issues associated with a specific commit in a repository using the Get Commit Issue Changes REST API"
+    rank_math_description: "List the Jira issues associated with a commit in a repository using the Get Commit Issue Changes REST API in Git Integration for Jira Data Center."
 ---
 
 <!-- commits REST API -->
 
-Returns the list of issues associated with the commit from the specified repository.
+The Get Commit Issue Changes API in Git Integration for Jira Data Center returns the list of issues associated with the commit from the specified repository.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        There are two types of users who can perform the Get Commit Issue Changes API call:
-        <ol style='margin-bottom:-20px'>
-            <li>Jira <b>administrators</b></li>
-            <li>Jira user who has <b>all</b> of the following:
-                <ul>
-                <li><b>View/browse permissions</b> to the project;</li>
-                <li><b>View Development Tools permissions</b> to the same project; and</li>
-                <li>The repository is <b>associated</b> to the project.</li>
-                </ul>
-            </li>
-        </ol>
-    </div>
-    </div>
-</div>
+> **Info:** There are two types of users who can perform the Get Commit Issue Changes API call:
+> <ol style='margin-bottom:-20px'>
+> <li>Jira <b>administrators</b></li>
+> <li>Jira user who has <b>all</b> of the following:
+> <ul>
+> <li><b>View/browse permissions</b> to the project;</li>
+> <li><b>View Development Tools permissions</b> to the same project; and</li>
+> <li>The repository is <b>associated</b> to the project.</li>
+> </ul>
+> </li>
+> </ol>
 
 &nbsp;
 

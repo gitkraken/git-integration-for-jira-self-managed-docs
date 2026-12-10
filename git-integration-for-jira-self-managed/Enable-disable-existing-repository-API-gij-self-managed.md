@@ -1,22 +1,40 @@
 ---
 
-title: Enable/Disable Existing Repository API
-description:
+title: Enable/Disable Existing Repository API in Jira Data Center
+description: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
+post_date: "2025-01-17 10:38:06"
+post_excerpt: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [rest api, repository api, enable repository, disable repository, put request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Enable/Disable Existing Repository API"
+    nav_order: 30
+    nav_parent: "repository-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Enable or disable a connected repository by its ID with a PUT call to the Repository REST API"
+    rank_math_description: "Enable or disable a repository connected to Git Integration for Jira Data Center by its ID with a PUT call to the Repository REST API."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Enable/Disable Existing Repository API call.
-    </div>
-    </div>
-</div>
+With `disable=true`, the Enable/Disable Existing Repository API marks a Git Integration for Jira Data Center repository as DISABLED in the repository configuration list, and `disable=false` enables it again.
+
+> **Warning:** Only Jira admins can perform the Enable/Disable Existing Repository API call.
 
 ### URL format
 `\{JIRA\_BASE\_URL\}/rest/gitplugin/1.0/repository/\{repoId\}/disable?disable=true|false`

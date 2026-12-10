@@ -1,10 +1,35 @@
 ---
 
-title: Setting up webhooks
-description:
+title: Setting up Git Integration for Jira Data Center webhooks
+description: Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host.
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [webhooks, secret key, webhook url, reindex triggers]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Setting up webhooks"
+    nav_order: 90
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "webhook"
+    card_color: "blue"
+    card_description: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host"
+    rank_math_description: "Enable webhooks in Git Integration for Jira and find or regenerate the webhook URL and secret key for your Git host."
 ---
 
 Before you can use webhooks, it needs to be enabled in the Git Integration for Jira webhook settings.
@@ -42,16 +67,7 @@ The secret key also has the same restrictions on the valid set of characters as 
 
 For detailed information on setting up webhooks for supported git hosts, see [Git Integration for Jira: Integration webhooks](/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app supports GitHub and GitLab push events to define individual repository to index. For more information, see <a href='/git-integration-for-jira-data-center/creating-reindex-triggers-for-a-single-repository-gij-self-managed'>Creating reindex triggers manually</a>.
-    </div>
-    </div>
-</div>
+> **Info:** The Git Integration for Jira app supports GitHub and GitLab push events to define individual repository to index. For more information, see <a href='/git-integration-for-jira-data-center/creating-reindex-triggers-for-a-single-repository-gij-self-managed'>Creating reindex triggers manually</a>.
 
 &nbsp;
 * * *

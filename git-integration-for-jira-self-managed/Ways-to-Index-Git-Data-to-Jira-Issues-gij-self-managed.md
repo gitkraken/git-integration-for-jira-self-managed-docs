@@ -1,13 +1,38 @@
 ---
 
-title: Ways to Index Git Data to Jira Issues
-description:
+title: Ways to Index Git Data to Jira Data Center Issues
+description: "Git Integration for Jira Data Center links commits, branches, pull requests, and tags to Jira issues by issue keys in messages, names, and notes, or by hand."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Git Integration for Jira Data Center links commits, branches, pull requests, and tags to Jira issues by issue keys in messages, names, and notes, or by hand."
+product: Git Integration for Jira Data Center
+feature: Linking Commits to Issues
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [issue keys, commit messages, branches, pull requests, tags, git notes]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Ways to Index Git Data to Jira Issues"
+    nav_order: 100
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "amber"
+    card_description: "Compare the ways commits, branches, pull requests and tags get associated with Jira issues, from commit messages to manual linking"
+    rank_math_description: "Git Integration for Jira Data Center links commits, branches, pull requests, and tags to Jira issues by issue keys in messages, names, and notes, or by hand."
 ---
 
-There are several ways to associate git data to Jira issues:
+There are several ways to associate git data to Jira issues in Git Integration for Jira Data Center:
 
 | Objective | Method/Trigger | Description | Example | Video |
 | :--- | :--- | :--- | :--- | :--- |

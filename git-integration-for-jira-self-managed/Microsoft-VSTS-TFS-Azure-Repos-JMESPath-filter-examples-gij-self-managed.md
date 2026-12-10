@@ -1,17 +1,43 @@
 ---
 
-title: Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples
-description:
+title: Azure Repos, VSTS, and TFS JMESPath Filters in Jira Data Center
+description: "A JMESPath filter on an Azure Repos integration in Git Integration for Jira Data Center selects repositories by name, project, project state, or visibility."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "A JMESPath filter on an Azure Repos integration in Git Integration for Jira Data Center selects repositories by name, project, project state, or visibility."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops, azure-devops-server]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-10
+llms_include: true
+tags: [jmespath, azure repos, vsts, tfs, repository filters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Microsoft | VSTS | TFS | Azure Repos JMESPath filter examples"
+    nav_order: 40
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-azure"
+    card_color: "amber"
+    card_description: "Use example JMESPath expressions to filter Azure Repos, VSTS and TFS repositories by name, project state or visibility"
+    git_hosts: ["azure-devops", "azure-devops-server"]
+    rank_math_description: "A JMESPath filter on an Azure Repos integration in Git Integration for Jira Data Center selects repositories by name, project, project state, or visibility."
 ---
 
 ![](/wp-content/uploads/azure2-logo.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding Azure Repos integrations.
+An optional JMESPath filter can be configured when adding Azure Repos integrations to Git Integration for Jira Data Center.
 
 &nbsp;
 
@@ -29,16 +55,7 @@ This is a filter based on the text in the repository name. It lists repositories
 
 Lists repositories with the names that do not contain the word `'test'`.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 &nbsp;
 
@@ -72,16 +89,7 @@ Lists repositories with the names that start with `'git'` or end with `'test'`.
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 <hr>

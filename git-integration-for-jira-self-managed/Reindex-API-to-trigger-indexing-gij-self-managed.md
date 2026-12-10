@@ -1,15 +1,40 @@
 ---
 
-title: Reindex API to trigger indexing
-description:
+title: Reindex API to trigger indexing in Jira Data Center
+description: "Call the Git Integration for Jira Data Center Reindex REST API to start reindexing with POST or check the status of one or all repositories with GET."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Call the Git Integration for Jira Data Center Reindex REST API to start reindexing with POST or check the status of one or all repositories with GET."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [reindex api, rest api, post, get, indexing status]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Reindex API to trigger indexing"
+    nav_order: 60
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Call the Reindex REST API to start reindexing with a POST request or check reindex status for one or all repositories with GET"
+    rank_math_description: "Call the Git Integration for Jira Data Center Reindex REST API to start reindexing with POST or check the status of one or all repositories with GET."
 ---
 
 <!-- getting started for git admins -->
 
-Call the [Reindex REST API](/git-integration-for-jira-data-center/reindex-api-gij-self-managed) to have more control on indexing.
+Call the Git Integration for Jira Data Center [Reindex REST API](/git-integration-for-jira-data-center/reindex-api-gij-self-managed) to have more control on indexing.
 
 &nbsp;
 

@@ -1,24 +1,40 @@
 ---
 
-title: Update Existing Integration API
-description:
+title: Update Existing Integration API for Jira Data Center
+description: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [rest api, integration api, update integration, project mapping, put request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Update Existing Integration API"
+    nav_order: 40
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Update the settings of an existing integration, including project mapping, with a PUT call to the Integration REST API"
+    rank_math_description: "Change the settings of an existing Git Integration for Jira Data Center integration, including project mapping, with a PUT call to the Integration REST API."
 ---
 
-Updates the existing parameters of the specified integration.
+Updates the existing parameters of the specified Git Integration for Jira Data Center integration.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Update Integration API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Update Integration API call.
 
 ### URL format
 `{JiraBaseURL}/rest/gitplugin/1.0/integration/\{integrationId\}`

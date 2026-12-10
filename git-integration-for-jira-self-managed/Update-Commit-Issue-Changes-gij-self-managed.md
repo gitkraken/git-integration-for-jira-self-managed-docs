@@ -1,45 +1,52 @@
 ---
 
-title: Update Commit Issue Changes API
-description:
+title: Update Commit Issue Changes API in Jira Data Center
+description: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, commits api, commit issue association, changestrs, post request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Update Commit Issue Changes API"
+    nav_order: 30
+    nav_parent: "commits-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Add or remove Jira issue associations for a commit with the Update Commit Issue Changes REST API and its changeStrs extension"
+    rank_math_description: "To add or remove the Jira issues associated with a commit, send changeStrs to the Update Commit Issue Changes REST API in Git Integration for Jira Data Center."
 ---
 
-Updates the list of issues associated with the commit to the specified repository.
+The Update Commit Issue Changes API in Git Integration for Jira Data Center updates the list of issues associated with the commit in the specified repository.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        There are two types of users who can perform the Get Commit Issue Changes API call:
-        <ol style='margin-bottom:-20px'>
-            <li>Jira <b>administrators</b></li>
-            <li>Jira user who has <b>all</b> of the following:
-                <ul>
-                    <li><b>View/browse permissions</b> to the project;</li>
-                    <li><b>View Development Tools permissions</b> to the same project; and</li>
-                    <li>The repository is <b>associated</b> to the project.</li>
-                </ul>
-            </li>
-        </ol>
-    </div>
-    </div>
-</div>
+> **Info:** There are two types of users who can perform the Get Commit Issue Changes API call:
+> <ol style='margin-bottom:-20px'>
+> <li>Jira <b>administrators</b></li>
+> <li>Jira user who has <b>all</b> of the following:
+> <ul>
+> <li><b>View/browse permissions</b> to the project;</li>
+> <li><b>View Development Tools permissions</b> to the same project; and</li>
+> <li>The repository is <b>associated</b> to the project.</li>
+> </ul>
+> </li>
+> </ol>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This REST API has a <a href='#changestrs-extension'>changeStrs</a> extension.
-    </div>
-    </div>
-</div>
+> **Info:** This REST API has a <a href='#changestrs-extension'>changeStrs</a> extension.
 
 &nbsp;
 

@@ -1,10 +1,35 @@
 ---
 
 title: Discard cloned files in Jira Home directory (General setting)
-description:
+description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [discard cloned files, disk space, file mask, general settings, jira home]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Discard cloned files in Jira Home directory (General setting)"
+    nav_order: 130
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "blue"
+    card_description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options"
+    rank_math_description: "Save disk space by discarding files from cloned repositories in the Jira Home directory after indexing, using the General settings file mask options."
 ---
 
 <!-- getting started -->
@@ -29,27 +54,9 @@ There are three options to choose from:
 
 Select any option with the _discard_ label to enable editing of the file mask field.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For full list of features, version history and supported Jira version of the Git for Jira app, see <a href='https://marketplace.atlassian.com/plugins/com.xiplink.jira.git.jira_git_plugin/versions' target='_blank'><b>Git Integration for Jira app Version History</b></a>.
-    </div>
-    </div>
-</div>
+> **Info:** For full list of features, version history and supported Jira version of the Git for Jira app, see <a href='https://marketplace.atlassian.com/plugins/com.xiplink.jira.git.jira_git_plugin/versions' target='_blank'><b>Git Integration for Jira app Version History</b></a>.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Whenever the setting is changed, we recommend to perform a manual re-clone of the repositories to ensure an error-free operation.
-    </div>
-    </div>
-</div>
+> **Warning:** Whenever the setting is changed, we recommend to perform a manual re-clone of the repositories to ensure an error-free operation.
 
 &nbsp;
 * * *

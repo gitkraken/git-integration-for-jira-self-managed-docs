@@ -1,11 +1,38 @@
 ---
 
-title: Smart commits General setting
-description:
+title: Smart commits General setting in Git Integration for Jira Data Center
+description: "Set the Max commit age in Git Integration for Jira Data Center General settings to stop smart commit processing for older commits."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Set the Max commit age in Git Integration for Jira Data Center General settings to stop smart commit processing for older commits."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [smart commits, max commit age, general settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Smart commits General setting"
+    nav_order: 60
+    nav_parent: "smart-commits-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "Set the Max commit age in General settings to limit which commits have their smart commit commands processed"
+    rank_math_description: "Set the Max commit age in Git Integration for Jira Data Center General settings to stop smart commit processing for older commits."
 ---
+
+The **Max commit age** setting in Git Integration for Jira Data Center General settings sets how old a commit can be, in days, and still have its smart commit commands processed.
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px; font-size: small;'>ADMINS</b>
 

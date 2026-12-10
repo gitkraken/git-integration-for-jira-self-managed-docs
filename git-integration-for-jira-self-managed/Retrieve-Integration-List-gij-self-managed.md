@@ -1,24 +1,40 @@
 ---
 
-title: Retrieve Integration List API
-description:
+title: Retrieve Integration List API for Jira Data Center
+description: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, integration api, list integrations, get request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Retrieve Integration List API"
+    nav_order: 70
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Get the list of connected integrations and their parameters with the Retrieve Integration List REST API"
+    rank_math_description: "List the integrations connected to Git Integration for Jira Data Center and their parameters with a GET call to the Integration REST API."
 ---
 
-Retrieves the list of integrations and their respective parameter details from the git repository configuration.
+The Retrieve Integration List API returns the list of integrations and their parameter details from the Git Integration for Jira Data Center repository configuration.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Retrieve Integration List API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Retrieve Integration List API call.
 
 &nbsp;
 

@@ -1,17 +1,42 @@
 ---
 
-title: Tag filters
-description:
+title: Git tag filters in Jira Data Center
+description: "With regex tag filters at integration or repository level, Git Integration for Jira Data Center shows only the Git tags you choose on Jira issues."
+post_date: "2023-06-07 14:27:08"
+post_excerpt: "With regex tag filters at integration or repository level, Git Integration for Jira Data Center shows only the Git tags you choose on Jira issues."
+product: Git Integration for Jira Data Center
+feature: Development Panel
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: "4.19"
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [tag filters, tags, regex, integration settings, development panel]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Tag filters"
+    nav_order: 40
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "layout-sidebar-right"
+    card_color: "purple"
+    card_description: "Control which Git tags appear in the Jira issue Git integration panel with regex tag filters at integration or repository level"
+    rank_math_description: "With regex tag filters at integration or repository level, Git Integration for Jira Data Center shows only the Git tags you choose on Jira issues."
 ---
 
 <!-- FEATURES -->
 
 <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b> <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.19+</b>
 
-This feature allows administrators to use tag filters to define which tags are only displayed in the Git integration developer panel.
+Tag filters let administrators define which tags Git Integration for Jira Data Center displays in the Git integration developer panel.
 
 The tag filter is available on the following locations:
 

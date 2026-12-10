@@ -1,13 +1,38 @@
 ---
 
-title: Jira project page
-description:
+title: Git Commits tab on the Jira Data Center project page
+description: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
+product: Git Integration for Jira Data Center
+feature: Git Commits Tab
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [jira project page, git commits tab, versions, code diff, repository browser]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Jira project page"
+    nav_order: 210
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "View the Git Commits tab on a Jira project page to browse commit history across the project or for a selected version, and open code diffs"
+    rank_math_description: "View the Git Commits tab on a Jira Data Center project page to browse commit history across the project or for a selected version, and open code diffs."
 ---
 
-The Project page allows you to manage project related options.
+On the Jira project page, the Git Commits tab of Git Integration for Jira Data Center shows the commit history for the whole project or for a selected version.
 
 &nbsp;
 
@@ -25,27 +50,9 @@ Click on the issue name of the commit to open it with the Repository Browser. Re
 
 Click on a commit ID to open it with the Repository Browser. Related issues and commits for that GUID are displayed.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Commits tab displays a notification when no commits are present.
-    </div>
-    </div>
-</div>
+> **Info:** The Git Commits tab displays a notification when no commits are present.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If Repository Browser setting is disabled for that project, the user will not be able to view files for commit from any repositories associated with that project.
-    </div>
-    </div>
-</div>
+> **Warning:** If Repository Browser setting is disabled for that project, the user will not be able to view files for commit from any repositories associated with that project.
 
 &nbsp;
 

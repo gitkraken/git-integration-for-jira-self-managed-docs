@@ -1,13 +1,39 @@
 ---
 
-title: Pull or merge requests (Development panel)
-description:
+title: Pull or merge requests in the Jira Data Center development panel
+description: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, gitlab, azure-devops, azure-devops-server]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-10
+llms_include: true
+tags: [pull requests, merge requests, create pull request, development panel, personal access token, indexing queue]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Pull or merge requests (Development panel)"
+    nav_order: 30
+    nav_parent: "jira-git-integration-development-panel-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "blue"
+    card_description: "Create pull or merge requests from the Jira development panel, link them to issues through the title, and cancel pull request reindexing"
+    git_hosts: ["github", "gitlab", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Create pull or merge requests from a Jira issue's developer panel in Git Integration for Jira Data Center, or link one to an issue by its title."
 ---
 
-The **Pull Requests** (GitHub or other connected git hosts) or **Merge Requests** (if GitLab is connected) section lists the merge/pull requests and their status. All merge/pull requests from all types of sources are shown here (for now, GitLab/GitHub/Azure/TFS/VSTS).
+In Git Integration for Jira Data Center, the **Pull Requests** (GitHub or other connected git hosts) or **Merge Requests** (if GitLab is connected) section of the developer panel lists the merge/pull requests and their status. All merge/pull requests from all types of sources are shown here (for now, GitLab/GitHub/Azure/TFS/VSTS).
 
 The displayed information depends on which supported git hosts are connected to Jira. For example:
 
@@ -17,27 +43,9 @@ The displayed information depends on which supported git hosts are connected to 
 
 *   Both GitLab and GitHub integrations  –  separate sections for merge requests and pull requests
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For necessary permissions that GitLab users must have for creating pull/merge requests, see <a href='https://docs.gitlab.com/ee/user/permissions.html' target='_blank'><b>GitLab Documentation: Permissions</b></a>.
-    </div>
-    </div>
-</div>
+> **Info:** For necessary permissions that GitLab users must have for creating pull/merge requests, see <a href='https://docs.gitlab.com/ee/user/permissions.html' target='_blank'><b>GitLab Documentation: Permissions</b></a>.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This function does not work for connected single git repositories. Use the auto-connect integration instead.
-    </div>
-    </div>
-</div>
+> **Tip:** This function does not work for connected single git repositories. Use the auto-connect integration instead.
 
 &nbsp;
 
@@ -69,25 +77,16 @@ If the [Require User PAT option](/git-integration-for-jira-data-center/require
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If an invalid PAT was configured for the selected repository, the pull/merge request creation process will fail.
-        <div style='margin-top:5px;margin-bottom:-10px'>
-            This feature is available on connected GitLab1 and GitHub2 git hosts for Jira Server; GitLab, GitHub, Microsoft TFS/VSTS and AWS CodeCommit git hosts for Jira Cloud.
-        </div>
-    </div>
-    </div>
-</div>
+> **Info:** If an invalid PAT was configured for the selected repository, the pull/merge request creation process will fail.
+> <div style='margin-top:5px;margin-bottom:-10px'>
+> This feature is available on connected GitLab1 and GitHub2 git hosts for Jira Server; GitLab, GitHub, Microsoft TFS/VSTS and AWS CodeCommit git hosts for Jira Cloud.
+> </div>
 
 &nbsp;
 
 ### GitLab merge request
 
-If you want to create a merge request for GitLab, click **Create merge request**. It has the same process described in the pull request creation steps above.
+If you want to create a merge request for GitLab, click **Create merge request**. It has the same process described in the pull request creation steps.
 
 The merge request is displayed on the developer panel and will also be associated to the mentioned Jira issue by fulfilling the following condition:
 
@@ -95,16 +94,7 @@ The merge request is displayed on the developer panel and will also be associate
 
 This will also allow a service user to associate a Merge/Pull Request with multiple Jira issues regardless of commit associations.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        We recommend service users to enable pull/merge requests webhook trigger events. This way, any changes to pull/merge requests gets reindexed quickly.
-    </div>
-    </div>
-</div>
+> **Tip:** We recommend service users to enable pull/merge requests webhook trigger events. This way, any changes to pull/merge requests gets reindexed quickly.
 
 The Pull/merge request list provides status information about the pull/merge request if it is opened or merged. Hover the mouse pointer on the pull/merge request label to see information of the repository and branch where it belongs.
 

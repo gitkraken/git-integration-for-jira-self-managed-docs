@@ -1,17 +1,42 @@
 ---
 
-title: Malformed input or input contains unmappable characters
-description:
+title: Malformed input or unmappable characters error in Jira Data Center
+description: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [malformed input, character encoding, utf-8, collation, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Malformed input or input contains unmappable characters"
+    nav_order: 160
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "alert-triangle"
+    card_color: "red"
+    card_description: "Fix indexing failures caused by Malformed input or unmappable characters by checking UTF-8 encoding and collation across Jira components"
+    rank_math_description: "Check UTF-8 encoding and collation across Jira components when Git Integration for Jira Data Center indexing fails with Malformed input errors."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Errors/failures in the Git Integration for Jira application indexing.
+Indexing in Git Integration for Jira Data Center fails with `Malformed input or input contains unmappable characters` errors.
 
 &nbsp;
 
@@ -65,17 +90,8 @@ Atlassian recommends UTF-8 or Unicode encoding, and case-insensitive collation. 
 
 See Atlassian help article: [Troubleshoot character display issues in Jira server](https://confluence.atlassian.com/jirakb/troubleshoot-character-display-issues-in-jira-server-203394762.html).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

@@ -1,13 +1,40 @@
 ---
 
-title: GitHub App integration
-description:
+title: GitHub App integration with Jira Data Center
+description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
+post_date: "2022-08-16 11:05:27"
+post_excerpt: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise]
+role_required: [Jira Administrator]
+version_required: "4.6"
+status: GA
+last_verified: 2024-11
+llms_include: true
+tags: [github app, organization installation, permissions, alternative url, webhooks, troubleshooting]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "GitHub App integration"
+    nav_order: 40
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    nav_also: ["features-gij-self-managed|70|GitHub App integration"]
+    card_icon: "brand-github"
+    card_color: "green"
+    card_description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting"
+    git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "Connect a GitHub organization to Jira Data Center through a GitHub App, with permissions, limitations, alternative URL setup and troubleshooting."
 ---
 
-GitHub offers a variety of integration options, including: API, OAuth, and more recently GitHub Apps. There are a number of benefits to using GitHub app over OAuth:
+In Git Integration for Jira Data Center, a GitHub App connects the repositories of a GitHub organization on GitHub.com, GitHub Enterprise Cloud, or GitHub Enterprise Server, after an admin installs it in that organization. GitHub offers a variety of integration options, including: API, OAuth, and more recently GitHub Apps. There are a number of benefits to using GitHub app over OAuth:
 
 *   GitHub apps are by nature an organization installation. A separate GitHub account or service user is not required.
 
@@ -39,16 +66,7 @@ There are two terms:
 
 ### Permissions
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        You must be an organization owner or have admin permissions in a repository to install/uninstall a GitHub App on an organization. If a GitHub App is installed in a repository and requires organization permissions, the organization owner must approve the application.
-    </div>
-    </div>
-</div>
+> **Warning:** You must be an organization owner or have admin permissions in a repository to install/uninstall a GitHub App on an organization. If a GitHub App is installed in a repository and requires organization permissions, the organization owner must approve the application.
 
 Check GitHub Apps permission for your organization:
 
@@ -231,16 +249,7 @@ This issue refers on after adding or updating pull requests for a GitHub App Ent
 
 This behavior affects GitHub Enterprise Edition (EE) versions ranging from (v2.22) to (v3.12). The GitHub.com version does not exhibit this issue. To address this, just assign read and write permissions for pull requests. For PAT scopes, include `Pull requests:read` as minimum requirement and add Pull requests:write to be able to create PRs from Jira Git integration panel.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To those who have upgraded to GHE v3.13+, this issue is not present anymore; so skip the steps below.
-    </div>
-    </div>
-</div>
+> **Warning:** To those who have upgraded to GHE v3.13+, this issue is not present anymore; so skip the steps below.
 
 For those who are experiencing problems with already existing applications and are still using older versions of GHE, follow these steps:
 

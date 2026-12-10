@@ -1,11 +1,38 @@
 ---
 
-title: Error creating git branches and also using NFS
-description:
+title: Error creating git branches with NFS in Jira Data Center
+description: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
+post_date: "2023-05-23 13:54:35"
+post_excerpt: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [create branch, nfs, file locking, repo.auto.json, debug logging]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Error creating git branches and also using NFS"
+    nav_order: 20
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "red"
+    card_description: "Fix GitLabPropertiesNotInitializedException and similar errors when creating branches by checking repo.auto.json and NFS file locking support"
+    rank_math_description: "Fix GitLabPropertiesNotInitializedException errors when creating branches in Git Integration for Jira Data Center by checking repo.auto.json and NFS locking."
 ---
+
+Creating git branches with Git Integration for Jira Data Center can fail with `GitLabPropertiesNotInitializedException` when `repo.auto.json` holds invalid JSON or the NFS server cannot lock that file.
 
 <!-- I'm removing the long word from the title because it just clips through the right pane of the HC page -->
 
@@ -67,17 +94,8 @@ The lock daemon (lockd) may not be running on the **NFS** server. Check whether 
 
 NFSv4 supporting locking by default was [released in 2000](https://en.wikipedia.org/wiki/Network_File_System). So, it's a rare case to encounter an NFS server which is not able to lock the `/jira/data/git-plugin/###-somerepo/repo.auto.json` file these days.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

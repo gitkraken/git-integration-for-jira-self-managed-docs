@@ -1,24 +1,41 @@
 ---
 
-title: Pull request timeline - TIJ DC
-description:
+title: Pull request timeline in Team Insights for Jira Data Center
+description: Set the GitHub and GitLab token permissions needed to show pull request timeline data from Git Integration for Jira in Team Insights for Jira.
+post_date: "2024-12-31 07:27:18"
+post_excerpt: "Set the GitHub and GitLab token permissions needed to show pull request timeline data from Git Integration for Jira in Team Insights for Jira."
+product: Git Integration for Jira Data Center
+feature: Team Insights
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, gitlab, gitlab-self-managed]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [pull request timeline, token scopes, permissions, github app, reindex errors]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "team-insights-for-jira-datacenter-gij-self-managed"
+    nav_label: "Pull request timeline – TIJ DC"
+    nav_order: 20
+    nav_parent: "team-insights-for-jira-datacenter-gij-self-managed"
+    page_type: "content"
+    card_icon: "chart-bar"
+    card_color: "blue"
+    card_description: "Set the GitHub and GitLab token permissions needed to show pull request timeline data from Git Integration for Jira in Team Insights for Jira"
+    git_hosts: ["github", "gitlab", "gitlab-self-managed"]
+    rank_math_description: "Set the GitHub and GitLab token permissions needed to show pull request timeline data from Git Integration for Jira in Team Insights for Jira."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This feature requires Git Integration for Jira DC app installed to be able to see pull request data in Team Insights for Jira.
-    </div>
-    </div>
-</div>
+> **Warning:** This feature requires Git Integration for Jira DC app installed to be able to see pull request data in Team Insights for Jira.
 
-This feature supports pull/merge request (PR/MR) event history and it projects PR/MR reindex data to Team Insights for Jira (TIJ). The Git Integration for Jira app should be installed to be able to see more details in TIJ tasks and backlog view.
+The pull request timeline in Team Insights for Jira (TIJ) shows pull/merge request (PR/MR) event history, projected from Git Integration for Jira Data Center reindex data. The Git Integration for Jira app should be installed to be able to see more details in TIJ tasks and backlog view.
 
 For now, only GitHub and GitLab git services are currently supported.
 
@@ -26,7 +43,7 @@ For now, only GitHub and GitLab git services are currently supported.
 
 ### What happens if these extended permissions are not set?
 
-Errors on the reindex will occur. The git host will generate the logs detailing the cause of the error.
+Without the extended token permissions, errors on the reindex will occur. The git host will generate the logs detailing the cause of the error.
 
 Example GitHub generated error log:
 

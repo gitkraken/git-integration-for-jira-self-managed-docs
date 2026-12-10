@@ -1,21 +1,48 @@
 ---
 
-title: Integration Basics
-description:
+title: Git Integration for Jira Data Center Basics
+description: "Connect Git repositories to Jira Data Center, link commits to issues, use smart commits, and create branches and pull requests with Git Integration for Jira."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Connect Git repositories to Jira Data Center, link commits to issues, use smart commits, and create branches and pull requests with Git Integration for Jira."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [integration basics, repository groups, smart commits, developer panel]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Integration Basics"
+    nav_order: 10
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "index"
+    card_icon: "plug-connected"
+    card_color: "green"
+    card_description: "Learn the basics of connecting Git repositories to Jira, linking commits, smart commits, and creating branches and pull requests"
+    rank_math_description: "Connect Git repositories to Jira Data Center, link commits to issues, use smart commits, and create branches and pull requests with Git Integration for Jira."
 ---
 
-Learn basic integration for most git hosts by connecting git repositories to Jira Server via Git Integration for Jira app.
+Git Integration for Jira Data Center connects git repositories from most git hosts to Jira, one repository at a time or many through a git host account.
+
+---
 
 *   Connect single or multiple git repositories to Jira;
 
-*   Find out how to associate git commits to a Jira issue(s);
+*   Associate git commits to a Jira issue(s);
 
-*   Know more about smart commits; and
+*   Use smart commits; and
 
-*   Learn how to create branch/pull/merge request inside Jira via the developer panel.
+*   Create branch/pull/merge request inside Jira via the developer panel.
 
 &nbsp;
 

@@ -1,17 +1,42 @@
 ---
 
-title: Pull request index error -- org.json.JSONException
-description:
+title: Jira Data Center pull request index error org.json.JSONException
+description: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: legacy
+last_verified: 2024-09
+llms_include: true
+tags: [pull requests, jsonexception, pull request index, reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Pull request index error — org.json.JSONException"
+    nav_order: 190
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "red"
+    card_description: "Fix pull requests that stop indexing because of a broken pull request index and org.json.JSONException by removing and rebuilding the index folder"
+    rank_math_description: "A broken pull request index stops Git Integration for Jira Data Center from indexing pull requests until you remove the index folder and reindex."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Pull requests (or merge requests in GitLab) do not index and the pull request index (pullreqsIndexInfo.json inside `jira/home/caches/indexes/plugins/jira-git-pull-requests`) is broken.
+Pull requests (or merge requests in GitLab) do not index in Git Integration for Jira Data Center, and the pull request index (pullreqsIndexInfo.json inside `jira/home/caches/indexes/plugins/jira-git-pull-requests`) is broken.
 
 **Example locations:**
 
@@ -51,16 +76,7 @@ Caused by: org.json.JSONException: A JSONObject text must begin with '{' at 1 [c
 
 ### Solutions
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This issue should be resolved in <b>v3.5.0.2+</b>. If similar issue is found in later versions, please contact us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** This issue should be resolved in <b>v3.5.0.2+</b>. If similar issue is found in later versions, please contact us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 1.  Verify that the Git Integration for Jira app does not have a reindex process in progress.
 
@@ -78,17 +94,8 @@ Caused by: org.json.JSONException: A JSONObject text must begin with '{' at 1 [c
 
 `jira/home/caches/indexes/plugins/jira-git-pull-requests/` will be recreated.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

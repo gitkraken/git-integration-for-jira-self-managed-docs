@@ -1,13 +1,38 @@
 ---
 
-title: Tips for Jira Admins (Self-Managed)
-description:
+title: Tips for Jira Admins Using Git Integration for Jira Data Center
+description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
+post_date: "2022-10-20 11:22:28"
+post_excerpt: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
+product: Git Integration for Jira Data Center
+feature: Performance and Memory
+content_type: concept
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [indexing strategies, timeout, bulk change, webhooks, rest api, tracked folders]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Tips for Jira Admins (Self-Managed)"
+    nav_order: 20
+    nav_parent: "administration-gij-self-managed"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "amber"
+    card_description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira"
+    rank_math_description: "Get Jira admin tips for indexing strategies, timeouts, bulk change, webhooks, REST APIs and tracked folders in Git Integration for Jira."
 ---
 
-Welcome, Jira administrators! In this page, you will be seeing some useful tips on how to get more productive using the Git Integration for Jira app.
+Jira administrators can reduce the load Git Integration for Jira Data Center puts on Jira with indexing and timeout strategies. Bulk Change, webhooks, the REST APIs, and tracked folders help automate repository configuration and reindexing.
 
 ## Indexing Strategies
 
@@ -49,7 +74,7 @@ We also suggest [the following article](http://blogs.atlassian.com/2014/05/handl
 
 ### Timeout Strategies
 
-This strategy will aid in the initial cloning of large repositories and repositories that have large files via Git Integration for Jira app.
+Temporarily increasing the Git operations timeout aids in the initial cloning of large repositories and repositories that have large files via the Git Integration for Jira app.
 
 1.  Go to dashboard manu Git ➜ Manage repositories ➜ **General settings**.
 2.  Set the Git operations timeout setting by temporarily increasing the value. This will give ability completely perform the initial clone of a big repository.
@@ -98,16 +123,7 @@ The secret key is provided at the time of the Git Integration for Jira app insta
 
 **\<JIRA_BASE_URL\>**/git/webhook/reindex/**\<SECRET_KEY\>**
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        All the repositories will be reindexed if the URL specified above is activated through `GET`, `POST`, or `PUT` and the webhooks are enabled. There is no support for other HTTP methods such as `DELETE` or `HEAD`.
-    </div>
-    </div>
-</div>
+> **Info:** All the repositories will be reindexed if the URL specified above is activated through `GET`, `POST`, or `PUT` and the webhooks are enabled. There is no support for other HTTP methods such as `DELETE` or `HEAD`.
 
 For detailed information, usage and examples, see [Hook and API Reference - Webhooks](/git-integration-for-jira-data-center/webhooks-gij-self-managed).
 
@@ -191,16 +207,7 @@ On the git repositories configuration page, click the Connect to Git Repository 
 
 This feature scans a locally accessible path for cloned Git repositories and automatically imports those Git repository references into Jira. A repository group called FOLDER is added in the Git for Jira app repository settings.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The add tracked folder feature requires that Jira and the git servers must be on the same filesystem. Make sure that the user that Jira is running with has access permissions to the path with the git repositories.
-    </div>
-    </div>
-</div>
+> **Info:** The add tracked folder feature requires that Jira and the git servers must be on the same filesystem. Make sure that the user that Jira is running with has access permissions to the path with the git repositories.
 
 The Add tracked folder wizard automatically adds the detected repositories to Jira. You can add multiple tracked folders in case your repositories are spread among multiple locations.
 
@@ -214,14 +221,5 @@ If a new repository is manually added into the local path, the Git Integration f
 
 If a repository folder is manually deleted from the local path, the Git Integration for Jira app will remove the repository setting from the tracked folder in Jira on the next reindex.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        A similar feature is also present in supported Add new (Auto-connect) integration of git host in Jira Server/Cloud. However, you can only enable/disable a repository in the Show Tracked Repositories dialog in Jira Server.
-    </div>
-    </div>
-</div>
+> **Info:** A similar feature is also present in supported Add new (Auto-connect) integration of git host in Jira Server/Cloud. However, you can only enable/disable a repository in the Show Tracked Repositories dialog in Jira Server.
 

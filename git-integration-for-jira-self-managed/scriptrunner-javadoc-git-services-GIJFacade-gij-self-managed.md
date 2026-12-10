@@ -1,16 +1,41 @@
 ---
 
 title: ScriptRunner - Javadoc - Interface GIJFacade
-description:
+description: "GIJFacade is the main Git Integration for Jira Data Center interface for ScriptRunner scripts, covering repositories, integrations, branches, and reindexing."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "GIJFacade is the main Git Integration for Jira Data Center interface for ScriptRunner scripts, covering repositories, integrations, branches, and reindexing."
+product: Git Integration for Jira Data Center
+feature: ScriptRunner
+content_type: api-reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [scriptrunner, javadoc, api, gijfacade, facade, groovy]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Interface GIJFacade"
+    nav_order: 10
+    nav_parent: "gij-plus-scriptrunner-gij-self-managed"
+    page_type: "index"
+    card_icon: "code"
+    card_color: "purple"
+    card_description: "GIJFacade, the main interface for Git Integration for Jira ScriptRunner scripts, with every method for repositories, integrations, branches and reindexing"
+    rank_math_description: "GIJFacade is the main Git Integration for Jira Data Center interface for ScriptRunner scripts, covering repositories, integrations, branches, and reindexing."
 ---
 
 * Package [com.bigbrassband.jira.git.services](#)
 * [GIJFacade](#) (this page)
 
-This is the main facade to be used in ScriptRunner scripts.
+GIJFacade is the main facade for using Git Integration for Jira Data Center in ScriptRunner scripts.
 
 
 ## Summary

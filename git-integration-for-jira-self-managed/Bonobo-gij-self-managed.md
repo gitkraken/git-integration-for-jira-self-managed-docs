@@ -1,10 +1,36 @@
 ---
 
-title: Bonobo
-description:
+title: Bonobo with Git Integration for Jira Data Center
+description: "Connect a Bonobo Git Server repository to Jira Data Center, configure Bonobo web links, and view linked commits in Jira issues."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect a Bonobo Git Server repository to Jira Data Center, configure Bonobo web links, and view linked commits in Jira issues."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [bonobo]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [bonobo, single repository, web links, git commits tab]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Bonobo"
+    nav_order: 120
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "green"
+    card_description: "Connect a Bonobo Git Server repository to Jira Data Center, configure Bonobo web links, and view linked commits in Jira issues"
+    git_hosts: ["bonobo"]
+    rank_math_description: "Connect a Bonobo Git Server repository to Jira Data Center, configure Bonobo web links, and view linked commits in Jira issues."
 ---
 <img src=''/wp-content/uploads/gij-bonobo-banner-logo.png' width=545 height=84 />
 
@@ -12,14 +38,7 @@ taxonomy:
 
 ## Integrate Bonobo with Jira Data Center/Server
 
-Quickly learn how to connect Bonobo git repositories via Git Integration for Jira app.
-
-**What's on this page:**
-- [Integrate Bonobo with Jira Data Center/Server](#integrate-bonobo-with-jiradata-centerserver)
-  - [Single repository integration](#single-repository-integration)
-  - [Setting up weblinks](#setting-up-weblinks)
-  - [Viewing Git Commits in Jira Data Center](#viewing-git-commits-in-jiradata-center)
-  - [More Integration Guides](#more-integration-guides)
+A Bonobo repository connects to Git Integration for Jira Data Center through the Connect Wizard, using the repository URL from its Bonobo project page.
 
 &nbsp;
 
@@ -43,7 +62,7 @@ The repository is now connected to Jira Data Center.
 
 ### Setting up weblinks
 
-This feature is optional.
+Setting up Bonobo web links is optional.
 
 Configure web links from either of the following locations:
 

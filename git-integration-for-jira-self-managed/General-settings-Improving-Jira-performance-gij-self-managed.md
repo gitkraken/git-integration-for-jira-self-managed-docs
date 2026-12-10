@@ -1,35 +1,44 @@
 ---
 
-title: General settings - Improving Jira performance
-description:
+title: General settings for improving Jira Data Center performance
+description: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Performance and Memory
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [performance, git tags, diff limit, jql, smart commits, activity stream]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "General settings – Improving Jira performance"
+    nav_order: 30
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "blue"
+    card_description: "Improve Jira performance with General settings for Git tags, diff size limits, JQL search, smart commits, commit emails and the Git activity stream"
+    rank_math_description: "To improve Jira performance, turn off Git tags, JQL search, commit emails, or the activity stream, and cap diff size in Git Integration for Jira Data Center."
 ---
 
-**What's on this page:**
-- [Improving Git tags performance](#improving-git-tags-performance)
-- [Improving diff load performance](#improving-diff-load-performance)
-- [Enable/disable JQL search feature](#enable-or-disable-jql-search-feature)
-- [Smart commits setting](#smart-commits-setting)
-- [Commit Notification Emails](#commit-notification-emails)
-- [Git Activity Stream](#git-activity-stream)
-- [More related articles on Git for Jira administrators](#more-related-articles-on-git-for-jira-administrators)
+Some General settings in Git Integration for Jira Data Center can affect Jira performance. Turning off Git tags, JQL search, commit notification emails, and the Git activity stream improves performance, and so does keeping the diff size limit low.
 
 &nbsp;
 * * *
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Access these settings via Jira dashboard menu <b>Git</b> ➜ Manage repositories ➜ (sidebar) <b>General settings</b>.
-    </div>
-    </div>
-</div>
+> **Info:** Access these settings via Jira dashboard menu <b>Git</b> ➜ Manage repositories ➜ (sidebar) <b>General settings</b>.
 
 &nbsp;
 
@@ -65,28 +74,10 @@ Jira administrators can control over the size of diffs allowed to be displayed i
 
 &nbsp;
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>NOTE!</b><br>
-        Setting this value higher than the default value will impact the performance when loading the code diff of the selected file in the Git Commits tab. The code diff dialog will truncate the view for each 1500 lines code. To see the rest of the code, manually expand the view.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>NOTE!</b><br>
+> Setting this value higher than the default value will impact the performance when loading the code diff of the selected file in the Git Commits tab. The code diff dialog will truncate the view for each 1500 lines code. To see the rest of the code, manually expand the view.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting prevents the display of huge diffs. Thus, improving Jira performance.
-    </div>
-    </div>
-</div>
+> **Info:** This setting prevents the display of huge diffs. Thus, improving Jira performance.
 
 &nbsp;
 
@@ -100,16 +91,7 @@ Enable/disable the JQL searching setting.
 
 This general setting allows administrators to enable/disable the JQL functions within the Git Integration for Jira app.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Turn off this setting to improve Jira performance.
-    </div>
-    </div>
-</div>
+> **Tip:** Turn off this setting to improve Jira performance.
 
 &nbsp;
 
@@ -125,16 +107,7 @@ To improve performance, turn off smart commits on initial indexing then turn it 
 
 Enable/disable the setting to allow sending of email notifications when a commit is made. This setting defaults to OFF for upgrades and ON for new installation of the Git Integration for Jira app.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Turn off this setting to improve Jira performance.
-    </div>
-    </div>
-</div>
+> **Tip:** Turn off this setting to improve Jira performance.
 
 &nbsp;
 
@@ -144,16 +117,7 @@ Enable/disable the setting to allow sending of email notifications when a commit
 
 Enable/disable the setting whether to show git commits in the Jira activity stream (Issue page or dashboard widget) or not. For in-place upgrade of the Git Integration for Jira app, this setting is turned off by default. For new installation, the default setting is enabled.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Disabling this setting will improve Jira performance.
-    </div>
-    </div>
-</div>
+> **Tip:** Disabling this setting will improve Jira performance.
 
 &nbsp;
 * * *

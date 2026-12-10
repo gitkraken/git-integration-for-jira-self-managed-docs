@@ -1,13 +1,38 @@
 ---
 
-title: Bulk Export API
-description:
+title: Bulk Export API for Git Integration for Jira Data Center
+description: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, bulk export, bulk change, tsv file, repository configuration]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Bulk Export API"
+    nav_order: 10
+    nav_parent: "bulk-change-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Export the app repository configuration to a TSV file with the Bulk Export REST API and edit the file using the column reference"
+    rank_math_description: "Export the Git Integration for Jira Data Center repository configuration to a TSV file with the Bulk Export REST API, then edit it with the column reference."
 ---
 
-The API returns a file with the plugin configuration.
+The Bulk Export API returns a TSV file with the Git Integration for Jira Data Center repository configuration.
 
 Only Jira admins can perform the Bulk Export API call.
 
@@ -19,18 +44,10 @@ Only Jira admins can perform the Bulk Export API call.
 ### method
 GET
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b><i>Download sample file</i></b><br>
-        Right click the link and save it somewhere accessible:<br>
-        <a href='/wp-content/uploads/configuration_get.zip'><b>configuration_get.py</b></a>
-    </div>
-    </div>
-</div>
+> **Tip:** <b><i>Download sample file</i></b><br>
+> Right click the link and save it somewhere accessible:<br>
+> <a href='/wp-content/uploads/configuration_get.zip'><b>configuration_get.py</b></a>
+
 <br>
 
 ### Example:
@@ -89,7 +106,7 @@ Edit the TSV file by referring to the parameters below:
 &nbsp;
 
 ### Response
-Generates a tab-separated values (.tsv) file. See the parameters table below for more information on each parameter in a TSV file.
+Generates a tab-separated values (.tsv) file. See the parameters table for more information on each parameter in a TSV file.
 
 * * *
 

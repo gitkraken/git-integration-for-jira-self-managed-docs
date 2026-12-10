@@ -1,10 +1,35 @@
 ---
 
-title: Health Check - Database Collation
-description:
+title: Database Collation health check fails in Jira Data Center
+description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [database collation, health check, mysql, postgresql, sql server, oracle]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Health Check – Database Collation"
+    nav_order: 120
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "alert-triangle"
+    card_color: "red"
+    card_description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle"
+    rank_math_description: "Fix Git Integration for Jira errors caused by an unsupported database collation flagged by the Jira health check, for MySQL, SQL Server, PostgreSQL and Oracle."
 ---
 
 ### Problem
@@ -44,17 +69,8 @@ Follow instructions from Atlassian:
 
 4.  Oracle: Health Check: [Database Collation in Oracle](https://confluence.atlassian.com/jirakb/health-check-database-collation-in-oracle-943951532.html)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

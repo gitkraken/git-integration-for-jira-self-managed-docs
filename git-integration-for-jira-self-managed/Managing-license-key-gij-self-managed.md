@@ -1,24 +1,40 @@
 ---
 
-title: Managing license key
-description:
+title: Managing the Git Integration for Jira Data Center license key
+description: Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps.
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps."
+product: Git Integration for Jira Data Center
+feature: Licensing
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [license key, trial, evaluation, my atlassian, manage apps]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Managing license key"
+    nav_order: 20
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "license"
+    card_color: "blue"
+    card_description: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps"
+    rank_math_description: "Find your purchased or trial license key in My Atlassian and enter or update it for Git Integration for Jira in Jira Manage apps."
 ---
 
-In most cases, when a new license for an app is purchased, the new license key can be retrieved from Atlassian. Replace the trial license key with the purchased one in the **Manage apps** configuration page.
+In most cases, when you purchase a license for Git Integration for Jira Data Center, you can get the new license key from Atlassian. Replace the trial license key with the purchased one in the **Manage apps** configuration page.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The evaluation license key is automatically configured upon the first installation of the Git Integration for Jira app.
-    </div>
-    </div>
-</div>
+> **Info:** The evaluation license key is automatically configured upon the first installation of the Git Integration for Jira app.
 
 &nbsp;
 
@@ -40,16 +56,7 @@ Click on the box to enter/change the **License key**.
 
 *   Upon purchasing the Git Integration app, the license key can be pasted on the provided field. Click **Update** to save the new license key.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If the <i><b>License key</b></i> field is blank, you need to obtain a license for the Git Integration app. Click <b>Buy now</b> or <b>Free trial</b>. Login to your Atlassian account, when prompted, to acquire the license based on your selected license mode.
-    </div>
-    </div>
-</div>
+> **Tip:** If the <i><b>License key</b></i> field is blank, you need to obtain a license for the Git Integration app. Click <b>Buy now</b> or <b>Free trial</b>. Login to your Atlassian account, when prompted, to acquire the license based on your selected license mode.
 
 &nbsp;
 * * *

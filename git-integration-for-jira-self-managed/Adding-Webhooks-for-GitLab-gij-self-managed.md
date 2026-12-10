@@ -1,11 +1,39 @@
 ---
 
-title: Adding Webhooks for GitLab
-description:
+title: Adding GitLab Webhooks and System Hooks for Jira Data Center
+description: "Add a GitLab webhook for push and merge request events, or a system hook on self-hosted GitLab, so Git Integration for Jira Data Center reindexes right away."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Add a GitLab webhook for push and merge request events, or a system hook on self-hosted GitLab, so Git Integration for Jira Data Center reindexes right away."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab, gitlab-self-managed]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2022-10
+llms_include: true
+tags: [webhooks, gitlab webhooks, merge request events, push events, system hooks]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Adding Webhooks for GitLab"
+    nav_order: 40
+    nav_parent: "webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-gitlab"
+    card_color: "green"
+    card_description: "Add a GitLab project webhook for push and merge request events, or use GitLab system hooks on self-managed GitLab, to trigger reindexing"
+    git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Add a GitLab webhook for push and merge request events, or a system hook on self-hosted GitLab, so Git Integration for Jira Data Center reindexes right away."
 ---
+
+On GitLab, a webhook for push and merge request events lets Git Integration for Jira Data Center reindex the repository right away. Add the webhook in each repository's settings, or on self-hosted GitLab, use GitLab system hooks for merge request events, which take less configuration.
 
 <div class="bbb-callout bbb--info">
     <div class="irow">
@@ -23,16 +51,8 @@ taxonomy:
     </div>
 </div>
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Git Integration for Jira Data Center app now supports <b>GitLab System Hooks</b> (menu Admin Area ➜ System Hooks ➜ <i>Merge Request events</i>). However, it is only available for self-hosted GitLab instances. We highly recommend that Jira administrators should use this feature as it greatly reduces the amount of configuration time to setup webhooks.
-    </div>
-    </div>
-</div>
+> **Note:** Git Integration for Jira Data Center app now supports <b>GitLab System Hooks</b> (menu Admin Area ➜ System Hooks ➜ <i>Merge Request events</i>). However, it is only available for self-hosted GitLab instances. We highly recommend that Jira administrators should use this feature as it greatly reduces the amount of configuration time to setup webhooks.
+
 <br>
 <br>
 
@@ -45,16 +65,8 @@ taxonomy:
 </div>
 <br>
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Before you can add a webhook to your favorite git repository, you need to enable it in the git repositories configuration page of your Jira Data Center/Server instance.
-    </div>
-    </div>
-</div>
+> **Danger:** Before you can add a webhook to your favorite git repository, you need to enable it in the git repositories configuration page of your Jira Data Center/Server instance.
+
 <br>
 
 Configure webhook by logging in to your GitLab account:
@@ -89,7 +101,7 @@ Configure webhook by logging in to your GitLab account:
 
 The Git Integration for Jira app supports GitLab merge request webhooks now.
 
-You will need to enable two (2) event triggers in your GitLab webhooks configuration _(Repo ➜ Settings ➜ Integrations)_ for it to work properly. Select both "**Push events**" and "**Merge request events**" triggers as outlined above in step **5**.
+You will need to enable two (2) event triggers in your GitLab webhooks configuration _(Repo ➜ Settings ➜ Integrations)_ for it to work properly. Select both "**Push events**" and "**Merge request events**" triggers as outlined in step **5**.
 
 ![](/wp-content/uploads/gij-gitlab-merge-request-event-trigger-webhook.png)
 

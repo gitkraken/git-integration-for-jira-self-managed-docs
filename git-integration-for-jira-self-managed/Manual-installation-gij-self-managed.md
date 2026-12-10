@@ -1,22 +1,40 @@
 ---
 
-title: Manual installation
-description:
+title: Manually install Git Integration for Jira Data Center
+description: Manually install or update Git Integration for Jira Data Center by uploading a downloaded app JAR file from the Jira Manage apps page.
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Manually install or update Git Integration for Jira Data Center by uploading a downloaded app JAR file from the Jira Manage apps page."
+product: Git Integration for Jira Data Center
+feature: Installation
+content_type: install
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira System Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [manual installation, upload app, jar file, uninstall, manage apps, license key]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Manual installation"
+    nav_order: 30
+    nav_parent: "installation-gij-self-managed"
+    page_type: "content"
+    card_icon: "download"
+    card_color: "blue"
+    card_description: "Manually install or update Git Integration for Jira Data Center by uploading a downloaded app JAR file from the Jira Manage apps page"
+    rank_math_description: "Manually install or update Git Integration for Jira Data Center by uploading a downloaded app JAR file from the Jira Manage apps page."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To manually update the <b>Git Integration for Jira app</b>, the user must have the <b>Jira System Administrators</b> <I>global permission</i>. If the user does not have this permission, the upload app and other system administration functions will not be available.
-    </div>
-    </div>
-</div>
+To install a specific version of Git Integration for Jira Data Center, upload its JAR file, downloaded from the Atlassian Marketplace or shared another way, on Jira's **Manage apps** page.
+
+> **Warning:** To manually update the <b>Git Integration for Jira app</b>, the user must have the <b>Jira System Administrators</b> <I>global permission</i>. If the user does not have this permission, the upload app and other system administration functions will not be available.
 
 Download the [**Git app installer package from Atlassian Marketplace**](https://marketplace.atlassian.com/plugins/com.xiplink.jira.git.jira_git_plugin/versions):
 

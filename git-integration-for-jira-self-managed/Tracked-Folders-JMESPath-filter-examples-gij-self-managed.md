@@ -1,17 +1,42 @@
 ---
 
-title: Tracked Folders JMESPath filter examples
-description:
+title: Tracked Folders JMESPath filter examples for Jira Data Center
+description: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [jmespath, tracked folders, fullpath, repository filters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Tracked Folders JMESPath filter examples"
+    nav_order: 50
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "filter"
+    card_color: "amber"
+    card_description: "Use example JMESPath expressions to include or exclude tracked folder repositories by name or full path"
+    rank_math_description: "JMESPath filters on tracked folders in Git Integration for Jira Data Center include or exclude repositories by name, or exclude a sub-folder by full path."
 ---
 
 ![](/wp-content/uploads/tracked-folder-mobile-custom3.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding tracked folders.
+An optional JMESPath filter can be configured when adding tracked folders in Git Integration for Jira Data Center.
 
 &nbsp;
 
@@ -39,16 +64,7 @@ Lists repositories with the names that contain any of the specified word.
 
 &nbsp;
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 &nbsp;
 
@@ -62,16 +78,7 @@ Excludes repositories from the sub-folder.
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 * * *

@@ -1,13 +1,38 @@
 ---
 
-title: Edit integration feature settings
-description:
+title: Edit integration feature settings for Jira Data Center
+description: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
+post_date: "2022-05-06 19:21:11"
+post_excerpt: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
+product: Git Integration for Jira Data Center
+feature: Repository Setup
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-11
+llms_include: true
+tags: [integration feature settings, repository browser, require user pat, project permissions, smart commits, commit notification emails]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Edit integration feature settings"
+    nav_order: 40
+    nav_parent: "managing-repository-or-integration-configuration-gij-self-managed"
+    page_type: "content"
+    card_icon: "database"
+    card_color: "blue"
+    card_description: "Change an integration's feature settings: Repository Browser, tags, Require User PAT, project permissions, diffs, smart commits and notification emails"
+    rank_math_description: "Set the Repository Browser, tag filter, Require User PAT, project permissions, diffs, and smart commits for a Git Integration for Jira Data Center integration."
 ---
 
-Clicking <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ **Edit integration feature settings** opens the configuration page for integration features settings such as repository browser, requiring user PAT, project permissions and more.
+Clicking <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ **Edit integration feature settings** opens the Git Integration for Jira Data Center configuration page for integration feature settings such as repository browser, requiring user PAT, project permissions, and more.
 
 ![](/wp-content/uploads/gij-gitcfg-actions-edit-feature-conn-cfg.png)
 
@@ -49,27 +74,9 @@ Set whether to show all tags or show on tags with matching regex pattern. For mo
 
 Enable this option to require users to provide PAT which will be used for branch and merge/pull request creation/deletion (via the developer panel on the Jira issue page). This is a security feature of Git Integration for Jira app for git hosts that support two-factor authentication.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This option requires the <a href='/git-integration-for-jira-data-center/repository-browser-gij-self-managed'>Repository Browser</a> feature enabled.
-    </div>
-    </div>
-</div>
+> **Warning:** This option requires the <a href='/git-integration-for-jira-data-center/repository-browser-gij-self-managed'>Repository Browser</a> feature enabled.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is only available for auto-connected git hosts in Jira Server and Jira Data Center.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is only available for auto-connected git hosts in Jira Server and Jira Data Center.
 
 &nbsp;
 

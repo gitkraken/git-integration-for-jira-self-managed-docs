@@ -1,17 +1,42 @@
 ---
 
-title: Problems with shared home on Azure Storage
-description:
+title: Auto-deploy fails with Jira Data Center shared home on Azure Storage
+description: "If the Jira Data Center shared home is on an Azure Storage CIFS mount, set supportsatomicfilecreation in .gitconfig so repositories can auto-deploy again."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "If the Jira Data Center shared home is on an Azure Storage CIFS mount, set supportsatomicfilecreation in .gitconfig so repositories can auto-deploy again."
+product: Git Integration for Jira Data Center
+feature: Data Center Clustering
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [shared home, azure storage, cifs, jgit, gitconfig]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Problems with shared home on Azure Storage"
+    nav_order: 180
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "server-2"
+    card_color: "red"
+    card_description: "Fix repositories that fail to auto-deploy when the Jira shared home is on Azure Storage CIFS mounts by setting supportsatomicfilecreation in .gitconfig"
+    rank_math_description: "If the Jira Data Center shared home is on an Azure Storage CIFS mount, set supportsatomicfilecreation in .gitconfig so repositories can auto-deploy again."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Сan't auto-deploy a new repository. UnknownErrorException: Internal plugin error.
+Git Integration for Jira Data Center cannot auto-deploy a new repository when the Jira shared home is on an Azure Storage **cifs** mount, and fails with `UnknownErrorException: Internal plugin error`.
 
 ```java
 Сan't auto-deploy a new repository https://example.org/example-path/example-git-repository.git
@@ -64,17 +89,8 @@ jira@MLS:/mnt/cifs$ cat $HOME/.gitconfig
 supportsatomicfilecreation = true
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

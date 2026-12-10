@@ -1,13 +1,38 @@
 ---
 
-title: Integration webhooks
-description:
+title: Integration webhooks for reindexing in Jira Data Center
+description: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [webhooks, reindex, webhook url, secret key, ignore unmatching webhooks]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Integration webhooks"
+    nav_order: 240
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "webhook"
+    card_color: "blue"
+    card_description: "Enable webhooks and use the webhook URL and secret key so remote Git hosts can trigger an immediate reindex of your repositories in Jira"
+    rank_math_description: "When Reindex via webhooks is enabled in Git Integration for Jira Data Center, remote Git hosts can trigger an immediate reindex through a webhook URL."
 ---
 
-Trigger immediate reindex of your repositories from remote systems via webhooks. For more information about this topic, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
+Trigger an immediate reindex of your repositories in Git Integration for Jira Data Center from remote systems via webhooks. For more information about this topic, see [About GitLab Webhooks](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/web_hooks/web_hooks.md).
 
 &nbsp;
 
@@ -44,19 +69,10 @@ Use this key in the form of:
 https://your.jira.com/rest/gitplugin/webhook/1.0/reindex/sdf34tGdfgGDG345g3y0045TYG23te37
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        All the repositories will be reindexed if the URL specified above is activated through <code>GET</code>, <code>POST</code>, or <code>PUT</code> and the webhooks are enabled.
-        <div class='nextpara' style='margin-bottom:-10px;'>
-            There is no support for other HTTP methods such as <code>DELETE</code> or <code>HEAD</code>.
-        </div>
-    </div>
-    </div>
-</div>
+> **Info:** All the repositories will be reindexed if the URL specified above is activated through <code>GET</code>, <code>POST</code>, or <code>PUT</code> and the webhooks are enabled.
+> <div class='nextpara' style='margin-bottom:-10px;'>
+> There is no support for other HTTP methods such as <code>DELETE</code> or <code>HEAD</code>.
+> </div>
 
 For more information about triggers and event types, see [Creating reindex triggers for a single repository](/git-integration-for-jira-data-center/creating-reindex-triggers-for-a-single-repository-gij-self-managed).
 

@@ -1,17 +1,43 @@
 ---
 
-title: Repositories missing from Azure DevOps integration
-description:
+title: Azure DevOps repositories missing from Jira Data Center
+description: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [azure devops, missing repositories, access level, permissions, tfvc]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Repositories missing from Azure DevOps integration"
+    nav_order: 200
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-azure"
+    card_color: "red"
+    card_description: "Find out why Azure DevOps repositories are missing from an integration and fix user permissions, access level, or TFVC repository format"
+    git_hosts: ["azure-devops"]
+    rank_math_description: "Azure DevOps repositories can be missing from Git Integration for Jira Data Center because of user permissions, access level, or TFVC repository format."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Some or all repositories in Azure DevOps integrations are not seen or showing by the integration user.
+Some or all repositories in an Azure DevOps integration do not show up in Git Integration for Jira Data Center.
 
 &nbsp;
 
@@ -53,17 +79,8 @@ Convert the Team Foundation Version Control (TFVC) formatted repositories to git
 
 *   Microsoft article: [Import repositories from TFVC to Git](https://docs.microsoft.com/en-us/azure/devops/repos/git/import-from-tfvc?view=azure-devops)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

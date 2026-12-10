@@ -1,11 +1,39 @@
 ---
 
-title: TFS - Not authorized exception when Jira works thru proxy
-description:
+title: TFS Not authorized exception when Jira Data Center is behind a proxy
+description: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
+product: Git Integration for Jira Data Center
+feature: Proxy and SSL
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops-server]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [proxy, tfs, not authorized, nonproxyhosts, jvm parameters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "TFS – Not authorized exception when Jira works thru proxy"
+    nav_order: 240
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "shield-lock"
+    card_color: "red"
+    card_description: "Fix TFS Not authorized errors when Jira runs behind a proxy by configuring JVM proxy settings and adding the Git server to nonProxyHosts"
+    git_hosts: ["azure-devops-server"]
+    rank_math_description: "Fix TFS Not authorized errors in Git Integration for Jira Data Center when Jira runs behind a proxy by adding your Git server to JVM nonProxyHosts."
 ---
+
+When Jira runs behind a proxy, Git Integration for Jira Data Center can fail to reach Azure DevOps Server (TFS) repositories over the Git protocol and report a `not authorized` exception. Adding your Git server host to the JVM `nonProxyHosts` parameters lets Jira reach it without the proxy.
 
 ### Problem
 
@@ -21,7 +49,7 @@ Attempt to connect to the Git server failed. This may be because of invalid user
 
 ### Diagnosis
 
-The above error is similar to _**"service=git-upload pack not found"**_ type errors and happens when the credentials being used by the Git Integration app don't have access to clone the specified Git repositories. There's the possibility to see the repositories from the TFS API (they are actually listed) but unable to access them via the Git protocol.
+The error is similar to _**"service=git-upload pack not found"**_ type errors and happens when the credentials being used by the Git Integration app do not have access to clone the specified Git repositories. There's the possibility to see the repositories from the TFS API (they are actually listed) but unable to access them via the Git protocol.
 
 
 
@@ -60,17 +88,8 @@ Or instead, use pipe and quotes for multiple hosts:
 -Dhttps.nonProxyHosts="your.git.server.host1|your.git.server.host2"
 ```
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

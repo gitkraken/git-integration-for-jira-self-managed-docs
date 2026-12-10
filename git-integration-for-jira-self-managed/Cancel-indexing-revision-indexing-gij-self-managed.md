@@ -1,29 +1,45 @@
 ---
 
-title: Cancel indexing
-description:
+title: Cancel indexing in Git Integration for Jira Data Center
+description: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
+post_date: "2023-10-19 10:06:53"
+post_excerpt: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: concept
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: "4.23"
+status: GA
+last_verified: 2025-01
+llms_include: true
+tags: [cancel indexing, reindex, indexing queue, canceled status, initial reindex, data center]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Cancel indexing"
+    nav_order: 20
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "purple"
+    card_description: "Cancel a running or queued reindex from the Indexing queue viewer and learn how canceling affects initial indexing and Data Center nodes"
+    rank_math_description: "Cancel a queued or running reindex in Git Integration for Jira Data Center from the Indexing queue viewer, and resume it later with a manual reindex."
 ---
 
 <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.23+</b> <b style='background-color:#FFF1B6; padding:1px 5px; color:#172A4C; border-radius:3px; margin: 0 5px; font-size: small;'>NEW FEATURE</b>
 
 ### Introduction
 
-Reindexing may take a very long time to complete due to some reasons such as handling very large repositories, indexing issues, or very low system resources. This feature is introduced to allow Jira administrators to interrupt an indexing process once it has been queued or has already started.
+Jira administrators can cancel an indexing task in Git Integration for Jira Data Center once it has been queued or has already started. Reindexing may take a very long time to complete, for example with very large repositories, indexing issues, or very low system resources.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note:</b>
-        The index data remains as is at the moment of cancellation of the reindex task.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Note:</b>
+> The index data remains as is at the moment of cancellation of the reindex task.
 
 The Cancel action interrupts:
 
@@ -77,16 +93,7 @@ A new CANCELED status is available to the indexing queue task state. Additionall
 
 ![](/wp-content/uploads/gij-gitserverdc-indexing-queue-cancel-status.png)
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        On the Indexing queue viewer page, tasks with CANCELED status are displayed when Filter: INDEXING or Filter: CANCELED is selected. You can resume this indexing task at a later time from the Manage repositories page ➜ Actions ➜ Reindex repository/integration.
-    </div>
-    </div>
-</div>
+> **Tip:** On the Indexing queue viewer page, tasks with CANCELED status are displayed when Filter: INDEXING or Filter: CANCELED is selected. You can resume this indexing task at a later time from the Manage repositories page ➜ Actions ➜ Reindex repository/integration.
 
 The CANCELED status is also implemented in the Manage repositories configuration list.
 

@@ -1,10 +1,36 @@
 ---
 
-title: Windows Network | Server Share
-description:
+title: Connect a Windows Network or Server Share to Jira Data Center
+description: Connect a Git repository hosted on a Windows server or network share to Jira Data Center and set its fetch options.
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect a Git repository hosted on a Windows server or network share to Jira Data Center and set its fetch options."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [windows-network-share]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [windows network share, network path, enable fetches, access permissions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Windows Network | Server Share"
+    nav_order: 130
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-windows"
+    card_color: "green"
+    card_description: "Connect a Git repository hosted on a Windows server or network share to Jira Data Center and set its fetch options"
+    git_hosts: ["windows-network-share"]
+    rank_math_description: "Connect a Git repository hosted on a Windows server or network share to Jira Data Center and set its fetch options."
 ---
 
 <!-- integration guide -->
@@ -15,15 +41,7 @@ taxonomy:
 
 ## Integrate Windows Network/Server Share with Jira Data Center
 
-Quickly learn how to connect Windows Network or Server Share via Git Integration for Jira app.
-
-**What's on this page:**
-- [Integrate Windows Network/Server Share with Jira Data Center](#integrate-windows-networkserver-share-with-jiradata-center)
-  - [Adding a Repository Hosted on Window Servers or Network Share](#adding-a-repository-hosted-on-window-servers-or-network-share)
-  - [Editing Integration/Repository Settings](#editing-integrationrepository-settings)
-  - [Verifying Integration Settings](#verifying-integration-settings)
-  - [Viewing Git Commits in Jira Data Center](#viewing-git-commits-in-jiradata-center)
-  - [More Integration Guides](#more-integration-guides)
+Git Integration for Jira Data Center can connect a git repository on a Windows server or network share by its network path, provided the user running Jira has at least **read** access to that path.
 
 &nbsp;
 * * *

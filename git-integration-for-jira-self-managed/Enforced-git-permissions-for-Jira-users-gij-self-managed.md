@@ -1,51 +1,49 @@
 ---
 
-title: Enforced git permissions for Jira users - Features
-description:
+title: Enforced Git permissions for Jira Data Center users
+description: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
+product: Git Integration for Jira Data Center
+feature: Permissions
+content_type: concept
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: "4.1.4"
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [enforced permissions, secure mode, personal access tokens, user profile, view development tools]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Enforced git permissions for Jira users – Features"
+    nav_order: 100
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock"
+    card_color: "purple"
+    card_description: "See what Jira users experience when Git service permissions are enforced and how to enter a personal access token to view Git data"
+    rank_math_description: "When Git service permissions are enforced in Git Integration for Jira Data Center, Jira users enter a personal access token to view Git data."
 ---
 
 <!-- features -->
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Available in Git Integration for Jira Data Center/Server <b>v4.1.4+</b>.
-    </div>
-    </div>
-</div>
+> **Tip:** Available in Git Integration for Jira Data Center/Server <b>v4.1.4+</b>.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This page is intended for Jira users with limited access. If you are a Jira administrator, please <a href='/git-integration-for-jira-data-center/enforce-git-service-permissions-gij-self-managed'>go to this page</a> instead.
-    </div>
-    </div>
-</div>
+> **Info:** This page is intended for Jira users with limited access. If you are a Jira administrator, please <a href='/git-integration-for-jira-data-center/enforce-git-service-permissions-gij-self-managed'>go to this page</a> instead.
 
-Source code is sensitive data and development teams take a great deal of effort to get the permissions right. When the **Enforce Git service permissions** setting is enabled by your administrator, the Git service permissions will be honored when presenting any Git data to Jira users.
+When the **Enforce Git service permissions** setting is enabled by your administrator, Git Integration for Jira Data Center honors the Git service permissions when presenting any Git data to Jira users.
 
 This state is called secure mode – where a Jira user is limited from viewing git data, unless they have been authenticated to the Git server to view this specific data.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Requirements</b><br>
-        When "Enforce Git service permissions" is enabled, Jira users with the <i><b>View development tools</b></i> Jira permission will be prompted to provide a <b>Personal Access Token</b> in the Jira user profile page.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Requirements</b><br>
+> When "Enforce Git service permissions" is enabled, Jira users with the <i><b>View development tools</b></i> Jira permission will be prompted to provide a <b>Personal Access Token</b> in the Jira user profile page.
 
 &nbsp;
 

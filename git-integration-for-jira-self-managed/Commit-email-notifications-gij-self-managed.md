@@ -1,15 +1,42 @@
 ---
 
-title: Commit email notifications
-description:
+title: Git commit email notifications in Jira Data Center
+description: "Turn commit email notifications in Git Integration for Jira Data Center on or off in General settings, repository settings, or a user's profile."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Turn commit email notifications in Git Integration for Jira Data Center on or off in General settings, repository settings, or a user's profile."
+product: Git Integration for Jira Data Center
+feature: Commit Email Notifications
+content_type: overview
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [commit email notifications, permissions, general settings, user profile, repository settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Commit email notifications"
+    nav_order: 80
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "index"
+    card_icon: "mail"
+    card_color: "blue"
+    card_description: "See the permissions needed to receive commit email notifications and where to configure them in General settings, repository settings and your user profile"
+    rank_math_description: "Turn commit email notifications in Git Integration for Jira Data Center on or off in General settings, repository settings, or a user's profile."
 ---
 
-This setting allows an individual user to receive or to stop receiving any of the notification emails.
+The commit email notifications setting in Git Integration for Jira Data Center lets an individual user receive or stop receiving any of the notification emails.
 
 &nbsp;
+
+---
 
 ## Permissions
 

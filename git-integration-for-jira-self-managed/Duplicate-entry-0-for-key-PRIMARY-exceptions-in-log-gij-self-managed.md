@@ -1,17 +1,42 @@
 ---
 
-title: Duplicate entry 0 for key PRIMARY exceptions in log
-description:
+title: Duplicate entry 0 for key PRIMARY on MySQL with Jira Data Center
+description: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [mysql, sql_mode, duplicate entry, active objects, reinstall]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Duplicate entry 0 for key PRIMARY exceptions in log"
+    nav_order: 90
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "alert-triangle"
+    card_color: "red"
+    card_description: "Fix Duplicate entry 0 for key PRIMARY exceptions by removing NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstalling the app"
+    rank_math_description: "Remove NO_AUTO_VALUE_ON_ZERO from the MySQL sql_mode and reinstall Git Integration for Jira Data Center to clear Duplicate entry 0 for key PRIMARY errors."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-After Jira installation or configuration changes - the following errors appear. Errors/failures in the Git Integration for Jira application are seen sporadically.
+After Jira installation or configuration changes, the Jira log shows `Duplicate entry '0' for key 'PRIMARY'` exceptions and Git Integration for Jira Data Center fails sporadically.
 
 &nbsp;
 
@@ -65,17 +90,8 @@ In MySQL configuration (my.ini (Windows) or my.cnf (Unix)), parameter of sql_mod
 
 For more information - see Atlassian help article about [Duplicate entry 0 for key PRIMARY exceptions in log](https://confluence.atlassian.com/jirakb/duplicate-entry-0-for-key-primary-exceptions-in-log-646251198.html).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

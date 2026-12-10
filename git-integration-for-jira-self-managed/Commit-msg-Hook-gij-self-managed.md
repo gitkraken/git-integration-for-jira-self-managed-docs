@@ -1,13 +1,38 @@
 ---
 
-title: Commit-msg Hook
-description:
+title: Commit-msg Client-side Hook for Jira Data Center
+description: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
+product: Git Integration for Jira Data Center
+feature: Client-side Hooks
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-12
+llms_include: true
+tags: [commit-msg hook, client-side hook, python, commit messages, jira issue keys]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Commit-msg Hook"
+    nav_order: 10
+    nav_parent: "hooks-and-webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "terminal-2"
+    card_color: "green"
+    card_description: "Install the commit-msg client-side hook, a Python script that rejects local commits whose messages lack a valid Jira issue key"
+    rank_math_description: "The commit-msg hook is a Python script each developer places in .git/hooks to reject commits that lack a valid Jira Data Center issue key."
 ---
 
-Every developer must have this hook on his local machine in order to:
+The commit-msg hook is a client-side Python script that rejects local commits whose messages lack a valid Jira Data Center issue key. Every developer must have this hook on their local machine in order to:
 
 *   Commit codes locally several times then pushes it to the server.
 *   Merge auto-commits with auto-messages without referencing to a Jira ticket.
@@ -31,16 +56,8 @@ In Linux and OSX, this file must have executable permissions in the file system;
 
 See the commit-msg hook script below or right click and download the sample **[commit-msg file ↓](/wp-content/uploads/commit-msg.zip)**. Extract this file and make the necessary changes. Afterwards, place the edited file to the required folder (usually in .git/hooks directory).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>commit-msg</b> hook is a python script file that must be located in the developer's local repository.
-    </div>
-    </div>
-</div>
+> **Info:** The <b>commit-msg</b> hook is a python script file that must be located in the developer's local repository.
+
 <br>
 
 <br>

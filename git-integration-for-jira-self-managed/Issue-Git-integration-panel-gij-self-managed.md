@@ -1,40 +1,46 @@
 ---
 
-title: Issue Git integration panel - Features
-description:
+title: Issue Git integration panel in Jira Data Center
+description: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
+product: Git Integration for Jira Data Center
+feature: Development Panel
+content_type: concept
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [git integration panel, development panel, commits, branches, pull requests, tags]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Issue Git integration panel – Features"
+    nav_order: 160
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "layout-sidebar-right"
+    card_color: "purple"
+    card_description: "Learn what the Git integration panel on a Jira issue shows and how a Jira administrator enables or disables it"
+    rank_math_description: "On each Jira Data Center issue, the Git integration panel lists commits, branches, pull/merge requests, and tags, and a Jira administrator can turn it off."
 ---
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        By default, <a href='https://marketplace.atlassian.com/4984'>Git Integration for Jira</a> has the Git integration panel enabled. (<a href='#how-can-a-jira-administrator-enable-or-disable-the-issue-git-integration-development-panel'>How to disable?</a>)
-    </div>
-    </div>
-</div>
+> **Note:** By default, <a href='https://marketplace.atlassian.com/4984'>Git Integration for Jira</a> has the Git integration panel enabled. (<a href='#how-can-a-jira-administrator-enable-or-disable-the-issue-git-integration-development-panel'>How to disable?</a>)
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>View developer tools</b> <i>permission</i> is required to view the Issue Git integration panel. Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
-    </div>
-    </div>
-</div>
+> **Warning:** The <b>View developer tools</b> <i>permission</i> is required to view the Issue Git integration panel. Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
 
 &nbsp;
 
 ### Overview
 
-The Issue Git integration panel displays:
+The Issue Git integration panel in Git Integration for Jira Data Center displays:
 
 <ul>
     <li>
@@ -69,17 +75,8 @@ The Issue Git integration panel displays:
 
 ![](/wp-content/uploads/gij-gitserver-gencfg-dev-panel-sel-417.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

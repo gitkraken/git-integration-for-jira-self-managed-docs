@@ -1,15 +1,40 @@
 ---
 
-title: Workspace FAQ
-description:
+title: Workspace FAQ for the Git Commits tab in Jira Data Center
+description: "The Git Commits tab in Git Integration for Jira Data Center shows whether work started on an issue, who worked on it, what changed, and when."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "The Git Commits tab in Git Integration for Jira Data Center shows whether work started on an issue, who worked on it, what changed, and when."
+product: Git Integration for Jira Data Center
+feature: Git Commits Tab
+content_type: faq
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [git commits tab, issue activity, authors, versions, activity stream]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Workspace FAQ"
+    nav_order: 80
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "purple"
+    card_description: "Learn how to use the Git Commits tab to see whether work started on an issue, who worked on it, what changed and why commits miss the activity stream"
+    rank_math_description: "The Git Commits tab in Git Integration for Jira Data Center shows whether work started on an issue, who worked on it, what changed, and when."
 ---
 
-This page contains related questions on Git Integration for Jira add-on user experience in Jira.
+The **Git Commits** tab that Git Integration for Jira Data Center shows on issues and projects lists their commits, with authors, dates, commit messages, and changed files. Open it on an issue to see whether work has started and who worked on it, or on the project summary to see all changes and filter them by version.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Commits%20display%20issues%20-)) or visit our [GIJ Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Commits%20display%20issues%20-)) or visit our [GIJ Support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support) if you do not see what you're looking for.
 
 - [How do I see if work has really started on an issue?](#how-do-i-see-if-work-has-really-started-on-an-issue)
 - [How do I see who has worked on an issue?](#how-do-i-see-who-has-worked-on-an-issue)

@@ -1,10 +1,35 @@
 ---
 
-title:  Link git commits to Jira issues (Integration basics)
-description:
+title: Basics of linking git commits to Jira Data Center issues
+description: "Link Git commits to a Jira Data Center issue by including the issue key in the commit message, then view them in the Git Commits tab."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Link Git commits to a Jira Data Center issue by including the issue key in the commit message, then view them in the Git Commits tab."
+product: Git Integration for Jira Data Center
+feature: Linking Commits to Issues
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [commit messages, issue keys, git commits tab, activity stream, commit-msg hook]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "– Link git commits to Jira issues (Integration basics)"
+    nav_order: 30
+    nav_parent: "integration-basics-gij-self-managed"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "green"
+    card_description: "Link Git commits to a Jira issue by including the issue key in the commit message, then view them in the Git Commits tab"
+    rank_math_description: "Link Git commits to a Jira Data Center issue by including the issue key in the commit message, then view them in the Git Commits tab."
 ---
 
 <div class='embed-container embed-container--16-10'>
@@ -15,24 +40,15 @@ taxonomy:
     <i>Right click <a href='https://gitkraken.wistia.com/medias/7kj43knu4m'><b>here</b></a> to open this video in a new browser tab for more viewing options.</i>
 </div>
 
-Open a Jira issue then go to the Git Commits tab. In this tab, you will see commits, files changed, links to external repository, commit author and more.
+Including a Jira issue key in a git commit message links the commit to that issue in Git Integration for Jira Data Center. Open a Jira issue then go to the Git Commits tab. In this tab, you will see commits, files changed, links to external repository, commit author and more.
 
 <img src='/wp-content/uploads/gij-gitserver-git-commits-tab-view-c1.png' style='display:block;margin:25px auto;max-width:100%' />
 
-In the above example, the issue key **GIT-4322** text is inserted into a git commit message to link the commit to this issue.
+In the example, the issue key **GIT-4322** text is inserted into a git commit message to link the commit to this issue.
 
 The git commit will get associated with the Jira issue if the commit message includes the exact issue ID. The Git Integration for Jira add-on will automatically index new commits and associate the referenced issue. For better readability, place the issue key text at the start of the commit message.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only the commits that are <b>linked to Jira issues</b> will show on the Jira Activity Stream (not all commits in repositories).
-    </div>
-    </div>
-</div>
+> **Note:** Only the commits that are <b>linked to Jira issues</b> will show on the Jira Activity Stream (not all commits in repositories).
 
 &nbsp;
 

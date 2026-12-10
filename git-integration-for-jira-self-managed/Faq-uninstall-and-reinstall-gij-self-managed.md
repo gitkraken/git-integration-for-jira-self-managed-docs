@@ -1,15 +1,40 @@
 ---
 
-title: Uninstall and reinstall FAQ
-description:
+title: Uninstall and reinstall FAQ for Git Integration for Jira Data Center
+description: "Fully uninstall Git Integration for Jira Data Center and delete its data before a reinstall, and clean up old plugin jar files and indexing services."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "Fully uninstall Git Integration for Jira Data Center and delete its data before a reinstall, and clean up old plugin jar files and indexing services."
+product: Git Integration for Jira Data Center
+feature: Installation
+content_type: faq
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [uninstall, reinstall, database tables, plugin cleanup, upm]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Uninstall and reinstall FAQ"
+    nav_order: 120
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "download"
+    card_color: "purple"
+    card_description: "Learn how to reinstall, fully uninstall and delete data for Git Integration for Jira, clean up old plugin jar files and remove old indexing services"
+    rank_math_description: "Fully uninstall Git Integration for Jira Data Center and delete its data before a reinstall, and clean up old plugin jar files and indexing services."
 ---
 
-This page contains related questions about installation management of Git Integration for Jira add-on.
+To uninstall Git Integration for Jira Data Center and delete its data, uninstall the app from the Jira Universal Plugin Manager (UPM), then delete its repositories, its index, and its `AO_8BA09E_` database tables. Reinstalling the app starts with this full uninstall.
 
-Use the FAQ below to find answers to common questions.  Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Uninstall/Reinstall%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Uninstall/Reinstall%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [How do I reinstall the plugin?](#how-do-i-reinstall-the-plugin)
 - [How do I uninstall the Git Integration for Jira app and delete its data?](#how-do-i-uninstall-the-git-integration-for-jira-app-and-delete-its-data)

@@ -1,10 +1,35 @@
 ---
 
-title: Adding and associating SSH keys
-description:
+title: Adding and associating SSH keys in Jira Data Center
+description: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [ssh keys, associations, multiple repositories, existing key, authorized_keys]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Adding and associating SSH keys"
+    nav_order: 50
+    nav_parent: "working-with-ssh-keys-gij-self-managed"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "blue"
+    card_description: "Associate an SSH key with specific repositories, reuse one key across several repositories, and set keys up for custom git servers"
+    rank_math_description: "An associated SSH key in Git Integration for Jira Data Center is used only by the repositories you select, and one key can serve several repositories."
 ---
 
 <div class='embed-container embed-container--16-10'>
@@ -17,7 +42,7 @@ taxonomy:
 
 &nbsp;
 
-Limit the usage of the SSH key by associating them to selected repositories. Strictly map SSH keys to repositories via SSH Actions menu.
+Limit the usage of an SSH key in Git Integration for Jira Data Center by associating it with selected repositories. Strictly map SSH keys to repositories via SSH Actions menu.
 
 1.  On the SSH Keys page, click ![](/wp-content/uploads/actions-icon.png) Actions ➜ **Associations** for the selected SSH key.
 
@@ -33,16 +58,7 @@ Limit the usage of the SSH key by associating them to selected repositories. St
 
 6.  Click **Save** to save the settings.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If an SSH key is strictly associated with some repository, that SSH key is an associated key.
-    </div>
-    </div>
-</div>
+> **Info:** If an SSH key is strictly associated with some repository, that SSH key is an associated key.
 
 &nbsp;
 

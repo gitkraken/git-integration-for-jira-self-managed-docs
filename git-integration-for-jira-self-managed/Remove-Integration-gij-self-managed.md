@@ -1,24 +1,40 @@
 ---
 
-title: Remove Integration API
-description:
+title: Remove Integration API for Git Integration for Jira Data Center
+description: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, integration api, remove integration, delete request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Remove Integration – API"
+    nav_order: 50
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Delete an integration from the app configuration, and optionally its files, with a DELETE call to the Integration REST API"
+    rank_math_description: "Delete an integration from Git Integration for Jira Data Center, and optionally its cloned repository folders, with a DELETE call to the Integration REST API."
 ---
 
 Deletes the existing integration from the Git Integration for Jira app repository configuration.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Remove Integration API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Remove Integration API call.
 
 &nbsp;
 

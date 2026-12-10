@@ -1,10 +1,26 @@
 ---
 
-title: edDSA provider not supported WARN in logs
-description:
+title: edDSA provider not supported WARN in Jira Data Center logs
+description: Fix the EdDSA provider WARN in Jira logs that stops edDSA SSH keys working after reinstalling Git Integration for Jira by adding BouncyCastle.
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix the EdDSA provider WARN in Jira logs that stops edDSA SSH keys working after reinstalling Git Integration for Jira by adding BouncyCastle."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: false
+tags: [eddsa, ssh keys, bouncycastle, java security provider, logs]
 taxonomy:
     category: git-integration-for-jira-data-center
-
+custom_fields:
+    rank_math_description: "Fix the EdDSA provider WARN in Jira logs that stops edDSA SSH keys working after reinstalling Git Integration for Jira by adding BouncyCastle."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -45,17 +61,8 @@ failed (SshException) to process: class configured for KeyFactory
 
 &nbsp;
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

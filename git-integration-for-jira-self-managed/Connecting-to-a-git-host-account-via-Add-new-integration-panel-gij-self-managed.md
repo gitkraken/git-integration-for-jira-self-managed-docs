@@ -1,13 +1,38 @@
 ---
 
-title: Connecting to a git host account via Add new integration panel (Integration basics)
-description:
+title: Connecting a git host account to Jira Data Center
+description: "Connect multiple repositories from a Git host account to Jira Data Center with the Add new integration panel, then set Require User PAT and project permissions."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Connect multiple repositories from a Git host account to Jira Data Center with the Add new integration panel, then set Require User PAT and project permissions."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [add new integration, full feature integration, require user pat, project permissions, two-factor authentication]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Connecting to a git host account via Add new integration panel (Integration basics)"
+    nav_order: 10
+    nav_parent: "integration-basics-gij-self-managed"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "green"
+    card_description: "Connect multiple repositories from a Git host account to Jira using the Add new integration panel, then set Require User PAT and project permissions"
+    rank_math_description: "Connect multiple repositories from a Git host account to Jira Data Center with the Add new integration panel, then set Require User PAT and project permissions."
 ---
 
-This process requires a git host account (e.g. GitHub/GitLab/VSTS etc.) Use the Add new integration panel in Jira Cloud/Server to connect git repositories from git hosts to Jira. This is the recommended way of integrating your multiple git repositories to Jira.
+Use the Add new integration panel in Git Integration for Jira Data Center to connect the repositories of a git host account, such as GitHub or GitLab, to Jira. This is the recommended way to connect multiple git repositories to Jira.
 
 1.  On your Jira dashboard menu, click Git ➜ **Manage repositories**.
 

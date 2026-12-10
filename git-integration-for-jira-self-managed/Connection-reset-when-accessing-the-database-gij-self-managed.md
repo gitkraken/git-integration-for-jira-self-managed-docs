@@ -1,10 +1,35 @@
 ---
 
-title: Connection Reset when Accessing the Database
-description:
+title: Connection reset when accessing the database in Jira Data Center
+description: Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure.
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [database, connection reset, connection pool, atlassian-jira.log, reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Connection Reset when Accessing the Database"
+    nav_order: 70
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "alert-triangle"
+    card_color: "red"
+    card_description: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure"
+    rank_math_description: "Resolve sporadic Git Integration for Jira failures and stopped reindexing caused by Connection reset errors after a database reboot or network failure."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -30,17 +55,8 @@ When a database server reboots or a network failure has occurred, all connection
 
 See [Atlassian's Connection Reset when Accessing the Database](https://confluence.atlassian.com/jirakb/connection-reset-when-accessing-the-database-284366332.html) article.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

@@ -1,13 +1,38 @@
 ---
 
-title: Server-side Hook
-description:
+title: Pre-receive Server-side Hook for Jira Data Center
+description: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
+product: Git Integration for Jira Data Center
+feature: Server-side Hooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-12
+llms_include: true
+tags: [server-side hook, pre-receive, python, jira issue keys, commit messages]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Server-side Hook"
+    nav_order: 20
+    nav_parent: "hooks-and-webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "server"
+    card_color: "green"
+    card_description: "Install a pre-receive server-side hook that rejects pushes whose commit messages do not reference a valid Jira issue key"
+    rank_math_description: "Install a pre-receive hook on your Git server that rejects pushes whose commit messages do not reference a valid Jira Data Center issue key."
 ---
 
-In addition to the commit-msg hook, you can use server-side hooks to apply policies for your project.  The server runs these scripts before and after the push.  The server-side hook, like commit-msg hook, requires Python to be installed.
+In addition to the commit-msg hook, Git Integration for Jira Data Center users can use server-side hooks to apply policies for their projects.  The server runs these scripts before and after the push.  The server-side hook, like commit-msg hook, requires Python to be installed.
 
 In Linux and OSX, hook scripts must have executable permissions in the file system.
 
@@ -21,45 +46,20 @@ The **pre-receive** server-side hook requires git administrators to:
 
 2.  Configure **JIRA\_XMLRPC**, **JIRA\_USER**, **JIRA\_PASSWORD** and **PROJECT\_KEYS** in the pre-receive file.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>PROJECT_KEYS</b> setting defines an array of project keys which is compared to a ticket key from the commit message. When Jira is not available, the hook simply checks the commit message if it contains the string pattern satisfying its declared conditions.<br>
-        <div style='margin-bottom:-10px;'>
-            <b>Pattern example:</b><br>
-            <code>(PROJECT_KEY1|PROJECT_KEY2|...)-\d+</code>
-        </div>
-    </div>
-    </div>
-</div>
+> **Info:** The <b>PROJECT_KEYS</b> setting defines an array of project keys which is compared to a ticket key from the commit message. When Jira is not available, the hook simply checks the commit message if it contains the string pattern satisfying its declared conditions.<br>
+> <div style='margin-bottom:-10px;'>
+> <b>Pattern example:</b><br>
+> <code>(PROJECT_KEY1|PROJECT_KEY2|...)-\d+</code>
+> </div>
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <b>PROJECT_KEYS</b> variable is only used when Jira is not available, otherwise, this setting in the <b>pre-receive</b> file is ignored. The hook will not perform any checks if the PROJECT\_KEY array is empty and Jira is not available.
-    </div>
-    </div>
-</div>
+> **Warning:** The <b>PROJECT_KEYS</b> variable is only used when Jira is not available, otherwise, this setting in the <b>pre-receive</b> file is ignored. The hook will not perform any checks if the PROJECT\_KEY array is empty and Jira is not available.
+
 <br>
 
 See the server-side hook script below or right click and download the sample **[pre-receive file ↓](/wp-content/uploads/pre-receive.zip)**. Extract this file and make the necessary changes. Afterwards, place the edited file to the required folder (usually in .git/hooks directory).
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The server-side hook script enforces users to include correct Jira tags.
-    </div>
-    </div>
-</div>
+> **Danger:** The server-side hook script enforces users to include correct Jira tags.
+
 <br>
 
 **Sample contents of the pre-receive file:**

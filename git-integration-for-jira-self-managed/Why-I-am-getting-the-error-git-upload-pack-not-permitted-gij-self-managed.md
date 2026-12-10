@@ -1,22 +1,38 @@
 ---
 
-title: Why I am getting the error, "git-upload-pack not permitted"?
-description:
+title: Fix "git-upload-pack not permitted" errors in Jira Data Center
+description: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
+post_date: "2022-05-06 16:43:16"
+post_excerpt: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
+product: Git Integration for Jira Data Center
+feature: Repository Setup
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [git-upload-pack, credentials, access permissions, proxy, debug logging, basic authentication]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Why I am getting the error, “git-upload-pack not permitted”?"
+    nav_order: 40
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "database"
+    card_color: "red"
+    card_description: "Fix git-upload-pack not permitted errors by checking credentials, access permissions and proxy settings, and by comparing JGit debug logs with git output"
+    rank_math_description: "Fix git-upload-pack not permitted errors in Git Integration for Jira Data Center by checking credentials, access permissions, proxy settings, and logs."
 ---
 
-You are getting this error because of wrong login credentials or a permission issue.
-
-**What’s on this page:**
-- [Having Invalid Credentials](#having-invalid-credentials)
-- [Not Having Enough Access Permissions](#not-having-enough-access-permissions)
-- [Using Proxies](#using-proxies)
-- [Examining Logs and Errors](#examining-logs-and-errors)
-  - [How to find supported authentication schemes?](#how-to-find-supported-authentication-schemes)
-  - [How to find login credentials used in Basic authentication?](#how-to-find-login-credentials-used-in-basic-authentication)
-- [More articles about troubleshooting, workarounds and solutions](#more-articles-about-troubleshooting-workarounds-and-solutions)
+The `git-upload-pack not permitted` error in Git Integration for Jira Data Center comes from wrong login credentials or a permission issue.
 
 &nbsp;
 * * *
@@ -42,7 +58,7 @@ Check the integration properties for the **Username** and **Password/PAT** f
 
 ### Not Having Enough Access Permissions
 
-The other cause is not having enough access permissions to clone repositories. Try to clone a repository via the git client console using the correct `<JIRA_user>` on a Jira server. If an error is raised, the Git Integration for Jira app will also do the same.
+Another cause of the `git-upload-pack not permitted` error is not having enough access permissions to clone repositories. Try to clone a repository via the git client console using the correct `<JIRA_user>` on a Jira server. If an error is raised, the Git Integration for Jira app will also do the same.
 
 To install Git Integration for Jira app and clone a repository:
 
@@ -172,17 +188,8 @@ From the above log:
 
 3.  Verify that `jira` is the expected username and `jirapassword` is the expected password.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

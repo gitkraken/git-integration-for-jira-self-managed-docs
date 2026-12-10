@@ -1,13 +1,38 @@
 ---
 
 title: Java 8 deprecation with Git Integration for Jira v5.0
-description:
+description: "With Java 8 deprecated in Git Integration for Jira Data Center v5.0, check which Jira versions support Java 11 and 17 and how to move to a newer Java."
+post_date: "2024-05-17 09:39:26"
+post_excerpt: "With Java 8 deprecated in Git Integration for Jira Data Center v5.0, check which Jira versions support Java 11 and 17 and how to move to a newer Java."
+product: Git Integration for Jira Data Center
+feature: Policies (EOL / SLA)
+content_type: policy
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: "5.0"
+status: deprecated
+last_verified: 2024-05
+llms_include: true
+tags: [java 8, deprecation, java 17, openjdk, jira upgrade]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Java 8 deprecation with Git Integration for Jira v5.0"
+    nav_order: 10
+    nav_parent: "administration-gij-self-managed"
+    page_type: "content"
+    card_icon: "file-certificate"
+    card_color: "amber"
+    card_description: "Learn why Git Integration for Jira v5.0 drops Java 8 support, which Jira versions are affected, and how to move to a newer Java"
+    rank_math_description: "With Java 8 deprecated in Git Integration for Jira Data Center v5.0, check which Jira versions support Java 11 and 17 and how to move to a newer Java."
 ---
 
-The document explains the importance of updating the Java platform to a newer version. It emphasizes the reasons behind our decision to make this move, which includes prioritizing security, enhancing performance, and ensuring compatibility improvements. Updating Java is crucial for maintaining a secure and efficient software environment.
+Git Integration for Jira Data Center v5.0 deprecates Java 8. Jira administrators should upgrade the machine running Jira to Java 9 or a more recent version for better security and performance.
 
 The Git Integration for Jira v5.0 app (GIJ) utilizes various third-party libraries to improve its functionality, perfornance and security. It is strongly advised that Jira administrators consider upgrading to Java 9 or a more recent version of Java on the machine running Jira.
 

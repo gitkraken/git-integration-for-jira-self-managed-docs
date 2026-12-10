@@ -1,22 +1,40 @@
 ---
 
-title: Jira Git integration development panel
-description:
+title: Git integration development panel on Jira Data Center issues
+description: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
+post_date: "2022-05-06 17:49:39"
+post_excerpt: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
+product: Git Integration for Jira Data Center
+feature: Development Panel
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-10
+llms_include: true
+tags: [development panel, compare code, branches, refresh, view development tools, permissions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Jira Git integration development panel"
+    nav_order: 190
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "index"
+    card_icon: "layout-sidebar-right"
+    card_color: "blue"
+    card_description: "Use the Git integration development panel on Jira issues to see commits, branches and pull requests, refresh Git data and compare code between branches"
+    rank_math_description: "The Git Integration for Jira development panel on Jira Data Center issues links to commits, branches, and pull requests and compares code between branches."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This page applies to Git Integration for Jira Server and Jira Data Center.
-    </div>
-    </div>
-</div>
+On Jira Data Center issues, the Git Integration for Jira development panel links to the issue's Git commits and Git Roll Up and lets you compare code between branches.
+
+> **Info:** This page applies to Git Integration for Jira Server and Jira Data Center.
 
 &nbsp;
 
@@ -60,16 +78,7 @@ Compare code diff of different branches by performing the following options:
 
 The view redirects to the Repository Browser ➜ **Compare** tab showing changes between the compared branches.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The most commonly used name for the main branch is <code>master</code>. For this documentation, the <b><i>master</i></b> branch is also the main branch.
-    </div>
-    </div>
-</div>
+> **Info:** The most commonly used name for the main branch is <code>master</code>. For this documentation, the <b><i>master</i></b> branch is also the main branch.
 
 &nbsp;
 * * *

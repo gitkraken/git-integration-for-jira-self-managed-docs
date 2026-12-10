@@ -1,17 +1,43 @@
 ---
 
 title: Your token has not been granted the required scopes
-description:
+description: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
+post_date: "2024-08-05 15:40:10"
+post_excerpt: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
+product: Git Integration for Jira Data Center
+feature: Personal Access Tokens
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [github, personal access token, scopes, pull requests, general settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Your token has not been granted the required scopes"
+    nav_order: 260
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock-access"
+    card_color: "red"
+    card_description: "Fix GitHub pull request indexing errors about insufficient token scopes by updating the personal access token with the extended scopes now required"
+    git_hosts: ["github"]
+    rank_math_description: "Fix GitHub pull request indexing errors in Git Integration for Jira Data Center by adding read:org and other extended scopes to your personal access token."
 ---
 
 <!-- TROUBLESHOOTING -->
 
 ### Problem
 
-Encountered some new errors on the Github PAT integration having issues indexing pull requests. The errors were pinpointing to insufficient roles on the personal access token.
+Pull request indexing can fail in Git Integration for Jira Data Center for a GitHub integration that uses a personal access token (PAT). The errors point to insufficient scopes on the personal access token.
 
 Error message:
 ```java
@@ -78,17 +104,8 @@ To utilize the new GitHub share PR events, we recommend that users must update t
 *   `repo` (all)
 *   `user:email`
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

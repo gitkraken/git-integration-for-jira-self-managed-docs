@@ -1,11 +1,38 @@
 ---
 
-title: Fix performance issues for nested cloned repositories with enabled Git Service Permissions mode
-description:
+title: Fix nested repository performance issues in Jira Data Center
+description: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
+product: Git Integration for Jira Data Center
+feature: Performance and Memory
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: legacy
+last_verified: 2024-12
+llms_include: true
+tags: [performance, nested repositories, git service permissions, jmespath filters, upgrade]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Fix performance issues for nested cloned repositories with enabled Git Service Permissions mode"
+    nav_order: 10
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "red"
+    card_description: "Fix slow performance and high CPU on GIJ 4.19 and earlier when Git Service Permissions mode is on and nested repositories fail to clone during reindex"
+    rank_math_description: "When Enforce Git service permissions is on in Git Integration for Jira Data Center 4.19 or earlier, nested repositories that fail to clone slow each reindex."
 ---
+
+Git Integration for Jira Data Center 4.19 and earlier can slow down, with high CPU usage, when **Enforce Git service permissions** is on and each reindex keeps trying to clone nested repositories that fail. Upgrade to version 4.20 or later, or exclude those repositories with a JMESPath filter.
 
 <!-- TROUBLESHOOTING -->
 
@@ -49,17 +76,8 @@ If you can’t upgrade due to production workflow policies for now, then setup a
 
 ![](/wp-content/uploads/gij-gitserver-manage-apps-app-update.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

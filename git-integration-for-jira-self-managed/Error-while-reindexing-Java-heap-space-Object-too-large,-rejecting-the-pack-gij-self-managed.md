@@ -1,10 +1,35 @@
 ---
 
-title: Error while reindexing - Java heap space / Object too large, rejecting the pack
-description:
+title: Reindex error Java heap space / Object too large in Jira Data Center
+description: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [java heap space, object too large, 2gb limit, jgit, git lfs, jmespath filters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Error while reindexing – Java heap space / Object too large, rejecting the pack"
+    nav_order: 100
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "red"
+    card_description: "Resolve reindex errors for Git objects over 2GB by cleaning repository history, moving large files to Git LFS, or filtering the repository out"
+    rank_math_description: "Git objects over 2GB stop Git Integration for Jira Data Center from reindexing; remove them from history, move them to Git LFS, or filter the repository out."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -49,16 +74,7 @@ Caused by: org.eclipse.jgit.api.errors.TransportException: Object too large (2,2
 
 ### Solutions
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Making any change to a git repository's history can result in loss of data. Proceed with care.
-    </div>
-    </div>
-</div>
+> **Warning:** Making any change to a git repository's history can result in loss of data. Proceed with care.
 
 *   Remove objects larger than 2GB from the git repository history. See following articles for suggestions:
 
@@ -74,17 +90,8 @@ Caused by: org.eclipse.jgit.api.errors.TransportException: Object too large (2,2
 
 *   Filter out the repository from the special integrations (GitHub, GitLab, AWS CodeCommit, Microsoft TFS/Azure DevOps/VSTS, etc) using [Custom API Path](/git-integration-for-jira-data-center/working-with-custom-api-path-gij-self-managed) or [JMESPath Filters](/git-integration-for-jira-data-center/working-with-jmespath-filters-gij-self-managed).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

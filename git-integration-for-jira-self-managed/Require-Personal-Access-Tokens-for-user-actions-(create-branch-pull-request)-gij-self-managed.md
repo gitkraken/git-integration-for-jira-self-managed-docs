@@ -1,22 +1,41 @@
 ---
 
-title: Require Personal Access Tokens for user actions (create branch/pull request)
-description:
+title: Require Personal Access Tokens for user actions in Jira Data Center
+description: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
+product: Git Integration for Jira Data Center
+feature: Personal Access Tokens
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, azure-devops, azure-devops-server, aws-codecommit]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [require user pat, user attribution, personal access tokens, create branch, pull requests]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Require Personal Access Tokens for user actions (create branch/pull request)"
+    nav_order: 90
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock-access"
+    card_color: "amber"
+    card_description: "Require Jira users to provide their own personal access tokens for creating branches and pull requests, keeping user attribution"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "azure-devops", "azure-devops-server", "aws-codecommit"]
+    rank_math_description: "Turn on Require User PAT in Git Integration for Jira Data Center so users create branches and pull requests with their own tokens, not the integration account."
 ---
 
-<!-- how to -->
+The **Require User PAT** setting on a Git Integration for Jira Data Center integration makes each Jira user enter their own personal access token before creating a branch or pull request from a Jira issue.
 
-**What's on this page:**
-- [Background](#background)
-- [Objective](#objective)
-- [Supported integrations](#supported-integrations)
-- [Instructions](#instructions)
-- [What will Jira users see?](#what-will-jira-users-see)
-- [Optional PAT setup for Create branches and Create pull request dialogs](#optional-pat-setup-for-create-branches-and-create-pull-request-dialogs)
-- [More How-to articles](#more-how-to-articles)
+<!-- how to -->
 
 &nbsp;
 * * *
@@ -97,27 +116,9 @@ To enable/disable the _**Require User PAT**_ setting for all repositories with
 
 5.  Users can reconfigure the PAT in the Repository browser if it was changed from the git server or expired.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Personal Access Tokens are saved per integration by individual Jira users app. While the examples shown above are for the Create branch action, it is also applicable to the Create pull request action. The same token is used for Create branch and Create pull request functions.
-    </div>
-    </div>
-</div>
+> **Info:** Personal Access Tokens are saved per integration by individual Jira users app. While the examples shown above are for the Create branch action, it is also applicable to the Create pull request action. The same token is used for Create branch and Create pull request functions.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Jira users must have the <b>View Development Tools</b> permission in the context of a Jira project to view content from the Git Integration for Jira app.
-    </div>
-    </div>
-</div>
+> **Warning:** Jira users must have the <b>View Development Tools</b> permission in the context of a Jira project to view content from the Git Integration for Jira app.
 
 &nbsp;
 

@@ -1,15 +1,31 @@
 ---
 
-title: When a GIJ license expires, it shows up as a session error to the user
-description:
+title: Session error when a Git Integration for Jira license expires
+description: Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license.
+post_date: "2024-10-21 12:04:29"
+post_excerpt: "Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license."
+product: Git Integration for Jira Data Center
+feature: Licensing
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: false
+tags: [session error, sessiontokennotfoundexception, license expired, trial]
 taxonomy:
     category: git-integration-for-jira-cloud
-
+custom_fields:
+    rank_math_description: "Fix a persistent SessionTokenNotFoundException session error in Git Integration for Jira caused by an expired trial or license."
 ---
 
 ### Problem
 
-I'm getting an error message that says it's a session error, `SessionTokenNotFoundException`, and I cannot proceed to use any GIJ features anymore.
+I'm getting an error message that says it's a session error, `SessionTokenNotFoundException`, and I cannot proceed to use any Git Integration for Jira features anymore.
 
 &nbsp;
 
@@ -27,17 +43,9 @@ Session error message that persist can mean that the trial or license to GIJ had
 
 Once you have renewed you Git Integration for Jira app license, this error message
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-cloud/gij-cloud-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
+
 <br>
 
 &nbsp;

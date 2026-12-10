@@ -1,13 +1,38 @@
 ---
 
-title: Enable/disable Repository Browser via git repository configuration page
-description:
+title: Enable/disable the Jira Data Center Repository Browser per repository
+description: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
+product: Git Integration for Jira Data Center
+feature: Repository Browser
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [repository browser, repository settings, tags, regex pattern, enable, disable]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Enable/disable Repository Browser via git repository configuration page"
+    nav_order: 30
+    nav_parent: "repository-browser-gij-self-managed"
+    page_type: "content"
+    card_icon: "folder-open"
+    card_color: "blue"
+    card_description: "Turn the Repository Browser on or off for a repository and choose which tags it shows from the repository settings page"
+    rank_math_description: "Turn the Repository Browser on or off for one repository in Git Integration for Jira Data Center and choose which tags it shows."
 ---
 
-Access the Repository Browser via Jira dashboard menu Git ➜ **Repository browser** or alternatively, go to Jira Administration ➜ _**Apps**_ ➜ _Git Integration for Jira_ _(sidebar)_ ➜ **Repository browser**.
+The Repository Browser is enabled or disabled for each repository in its Git Integration for Jira Data Center repository settings. Access the Repository Browser via Jira dashboard menu Git ➜ **Repository browser** or alternatively, go to Jira Administration ➜ _**Apps**_ ➜ _Git Integration for Jira_ _(sidebar)_ ➜ **Repository browser**.
 
 &nbsp;
 

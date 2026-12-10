@@ -1,24 +1,40 @@
 ---
 
-title: Fixing reindex issues using Indexing Queue Viewer
-description:
+title: Fixing reindex issues using Indexing Queue Viewer in Jira Data Center
+description: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
+post_date: "2024-09-27 12:02:59"
+post_excerpt: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
+product: Git Integration for Jira Data Center
+feature: Indexing Queue
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [indexing queue viewer, reindex, stuck tasks, debug logging, dedicated node, error state]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Fixing reindex issues using Indexing Queue Viewer"
+    nav_order: 30
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "list-check"
+    card_color: "red"
+    card_description: "Use the Indexing Queue Viewer to find stuck indexing tasks, track integration index progress, check node reindexing and find repositories in error state"
+    rank_math_description: "The Indexing Queue Viewer in Git Integration for Jira Data Center shows stuck indexing tasks, reindex progress, and repositories in an error state."
 ---
 
 <!-- TROUBLESHOOTING -->
 
-Use the Indexing Queue Viewer to check and look for reindex related issues.
-
-**What's on this page:**
-
-- [How to see when some indexing tasks has stuck?](#how-to-see-when-some-indexing-tasks-has-stuck)
-- [How to make sure only the dedicated node is reindexing?](#how-to-make-sure-only-the-dedicated-node-is-reindexing)
-- [How to see the progress of an integration index?](#how-to-see-the-progress-of-an-integration-index)
-- [Why my repository hasn’t been removed yet?](#why-my-repository-hasnt-been-removed-yet)
-- [How to find a nested repository in ERROR state?](#how-to-find-a-nested-repository-in-error-state)
-- [More articles about troubleshooting, workarounds and solutions](#more-articles-about-troubleshooting-workarounds-and-solutions)
+Use the Indexing Queue Viewer in Git Integration for Jira Data Center to check and look for reindex related issues.
 
 &nbsp;
 
@@ -135,17 +151,8 @@ If you’re suspecting a indexing issue from a certain repository in an integrat
 
 2.  View the logs of the error via **&ctdot;** Actions ➜ **View log**. You may send the logs with errors or issues to us at [GIJ Support](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) for analysis.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

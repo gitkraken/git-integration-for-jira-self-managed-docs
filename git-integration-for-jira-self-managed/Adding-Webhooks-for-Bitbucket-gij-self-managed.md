@@ -1,28 +1,47 @@
 ---
 
-title: Adding Webhooks for Bitbucket
-description:
+title: Adding Bitbucket Webhooks for Git Integration for Jira Data Center
+description: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [bitbucket]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [webhooks, bitbucket webhooks, repository push, pull request triggers, reindexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Adding Webhooks for Bitbucket"
+    nav_order: 70
+    nav_parent: "webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-bitbucket"
+    card_color: "green"
+    card_description: "Add a Bitbucket repository webhook for push and pull request events so Git Integration for Jira reindexes the repository immediately"
+    git_hosts: ["bitbucket"]
+    rank_math_description: "Add a Bitbucket repository webhook for push and, optionally, pull request events so Git Integration for Jira Data Center reindexes the repository right away."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
-        <p>Supported webhook events:</p>
-        <ul style='margin-bottom:0px;'>
-            <li><i>Repository</i> - Push</li>
-            <li><i>Pull request</i> - Created</li>
-            <li><i>Pull request</i> - Updated</li>
-        </ul>
-    </div>
-    </div>
-</div>
+Add a webhook under **Repository Settings** ➜ **Webhooks** in Bitbucket so that pushes, and optionally pull requests, trigger a reindex in Git Integration for Jira Data Center.
+
+> **Info:** Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
+> <p>Supported webhook events:</p>
+> <ul style='margin-bottom:0px;'>
+> <li><i>Repository</i> - Push</li>
+> <li><i>Pull request</i> - Created</li>
+> <li><i>Pull request</i> - Updated</li>
+> </ul>
 
 <div class='embed-container' style='padding-bottom:56.25%'>
     <iframe width='709' height='399' src='https://fast.wistia.com/embed/iframe/s26h3avwuo?videoFoam=true' frameborder='0' allowfullscreen ></iframe>
@@ -35,20 +54,11 @@ taxonomy:
 
 &nbsp;
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Before you can proceed with the steps outlined on this guide, webhooks must be enabled in the Git Integration for Jira app repository configuration for your Jira instance. For more details, see <a href='/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed'><b>Integration Webhooks</b></a>.
-    </div>
-    </div>
-</div>
+> **Danger:** Before you can proceed with the steps outlined on this guide, webhooks must be enabled in the Git Integration for Jira app repository configuration for your Jira instance. For more details, see <a href='/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed'><b>Integration Webhooks</b></a>.
 
 1.  Configure webhook by logging in to your Bitbucket:
 
-    ![](/wp-content/uploads/webhooks-bitbucket-add-shooks-c.png)
+    ![](/wp-content/uploads/gij-webhooks-bitbucket-add-shooks-c.png)
 
 2.  Open a project by clicking on it.
 

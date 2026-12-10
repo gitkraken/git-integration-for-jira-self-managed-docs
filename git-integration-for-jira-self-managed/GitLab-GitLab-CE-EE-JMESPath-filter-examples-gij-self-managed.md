@@ -1,17 +1,43 @@
 ---
 
-title: GitLab.com | GitLab CE/EE JMESPath filter examples
-description:
+title: GitLab.com and GitLab CE/EE JMESPath Filters in Jira Data Center
+description: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab, gitlab-self-managed]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-09
+llms_include: true
+tags: [jmespath, gitlab, repository filters, project tags, topics]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "GitLab.com | GitLab CE/EE JMESPath filter examples"
+    nav_order: 30
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-gitlab"
+    card_color: "amber"
+    card_description: "Use example JMESPath expressions to filter GitLab.com and GitLab CE/EE projects by name, topic tags or empty repositories"
+    git_hosts: ["gitlab", "gitlab-self-managed"]
+    rank_math_description: "Filter GitLab.com and GitLab CE/EE projects in Git Integration for Jira Data Center by name or topic, or skip projects without a repository, with JMESPath."
 ---
 
 ![](/wp-content/uploads/gitlab-mobile-custom1.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitLab integrations.
+An optional JMESPath filter can be configured when adding GitLab integrations in Git Integration for Jira Data Center.
 
 &nbsp;
 
@@ -37,16 +63,7 @@ This is a filter based on the text in the repository name. It lists repositories
 
 **3** – Lists repositories with the names that either do not contain the words `'firstword'` OR `'secondword'`.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
 &nbsp;
 
@@ -56,17 +73,7 @@ This is a filter based on the text in the repository name. It lists repositories
 
 Whitelists a project tag.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        GitLab refers to <b><i>project tags</i></b> as tags in the API and in some places in the UI but the actual setting is called <b>Topics</b>.
-    </div>
-    </div>
-</div>
+> **Note:** GitLab refers to <b><i>project tags</i></b> as tags in the API and in some places in the UI but the actual setting is called <b>Topics</b>.
 
 &nbsp;
 
@@ -85,16 +92,7 @@ Lists repositories with the names that start with `'git'` or end with `'test'`.
 
 Lists only repositories from projects that have existing repositories.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 * * *

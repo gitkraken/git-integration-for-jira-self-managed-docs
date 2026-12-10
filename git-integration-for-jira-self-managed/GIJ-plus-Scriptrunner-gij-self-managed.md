@@ -1,13 +1,38 @@
 ---
 
-title: Git Integration + ScriptRunner
-description: 
+title: Git Integration for Jira Data Center and ScriptRunner
+description: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
+post_date: "2022-06-21 16:00:18"
+post_excerpt: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
+product: Git Integration for Jira Data Center
+feature: ScriptRunner
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [scriptrunner, gijfacade, groovy scripts, listeners, workflow transitions, java api]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Git Integration + ScriptRunner"
+    nav_order: 80
+    nav_parent: "features-gij-self-managed"
+    page_type: "index"
+    card_icon: "code"
+    card_color: "purple"
+    card_description: "Use ScriptRunner with the GIJFacade API to script Git actions in Jira, with example Groovy scripts for logging and workflow transitions"
+    rank_math_description: "Use the GIJFacade API of Git Integration for Jira Data Center in ScriptRunner Groovy scripts, with examples that log commits and transition issues."
 ---
 
-[ScriptRunner for Jira Data Center/Server](https://marketplace.atlassian.com/apps/6820/scriptrunner-for-jira?hosting=datacenter&tab=overview) is an app available on the Atlassian Marketplace that allows you to extend Jira functionality through the use of built-in and custom groovy scripts. It provides administrators with an in-line editor where you can write groovy scripts.
+Git Integration for Jira Data Center provides a Java API, the GIJFacade interface, that groovy scripts in [ScriptRunner for Jira Data Center/Server](https://marketplace.atlassian.com/apps/6820/scriptrunner-for-jira?hosting=datacenter&tab=overview) can use to work with Git data. ScriptRunner is an app available on the Atlassian Marketplace that allows you to extend Jira functionality through the use of built-in and custom groovy scripts. It provides administrators with an in-line editor where you can write groovy scripts.
 
 These scripts can be scheduled as a job or to be run on an issue transition within Jira workflows or etc. Out-of-the-box, you can find several built-in scripts ready to go, or you may try some recipes to start using a bit of groovy for custom scripts.
 
@@ -15,26 +40,17 @@ These scripts can be scheduled as a job or to be run on an issue transition with
 
 ### Available APIs
 
-Which APIs or functions can be used while creating these scripts? See [ScriptRunner API quick reference](https://scriptrunner.adaptavist.com/latest/jira/behaviours-api-quickref.html) at Adaptavist.
+Which APIs or functions can be used while creating ScriptRunner scripts? See [ScriptRunner API quick reference](https://scriptrunner.adaptavist.com/latest/jira/behaviours-api-quickref.html) at Adaptavist.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app provides additional Java API (<a href='/git-integration-for-jira-data-center/scriptrunner-javadoc-git-services-GIJFacade-gij-self-managed'>GIJFacade interface</a>) allowing you to operate with git information. The API is close to <a href='/git-integration-for-jira-data-center/REST-API-gij-self-managed'>Git Integration for Jira REST API</a> and provides similar functionality (and more):<br>
-        <ul>
-            <li><b>Repositories</b> - get list of repositories connected, create/delete/update a repository</li>
-            <li><b>Integrations</b> - get list of integrations connected, create/delete/update an integration</li>
-            <li><b>Reindex</b> - start a reindex of repository/integration, check whether the reindex is finished</li>
-            <li><b>Commits</b> - get commits associated with an issue, change a commit issue association</li>
-            <li><b>Branches</b> - get branches associated with an issue, create/delete branch</li>
-            <li><b>Tags</b> - get tags associated with an issue</li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Tip:** The Git Integration for Jira app provides additional Java API (<a href='/git-integration-for-jira-data-center/scriptrunner-javadoc-git-services-GIJFacade-gij-self-managed'>GIJFacade interface</a>) allowing you to operate with git information. The API is close to <a href='/git-integration-for-jira-data-center/REST-API-gij-self-managed'>Git Integration for Jira REST API</a> and provides similar functionality (and more):<br>
+> <ul>
+> <li><b>Repositories</b> - get list of repositories connected, create/delete/update a repository</li>
+> <li><b>Integrations</b> - get list of integrations connected, create/delete/update an integration</li>
+> <li><b>Reindex</b> - start a reindex of repository/integration, check whether the reindex is finished</li>
+> <li><b>Commits</b> - get commits associated with an issue, change a commit issue association</li>
+> <li><b>Branches</b> - get branches associated with an issue, create/delete branch</li>
+> <li><b>Tags</b> - get tags associated with an issue</li>
+> </ul>
 
 <br>
 
@@ -148,16 +164,8 @@ Steps:
   
     In our case the last operation is `gijFacade.getCommitsForIssue("TST-4");` so the tab displays a list of commits associated with issue "TST-4.
   
-<div class="bbb-callout bbb--info">
-  <div class="irow">
-    <div class="ilogobox">
-      <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-      Please be aware that a brief information of the objects are logged by default. For instance, each commit object in the list contains much more information about a commit which can be acquired programmatically. See <a href='/git-integration-for-jira-data-center/scriptrunner-javadoc-git-rest-publicmodels-Commit-gij-self-managed/'>Commit</a> class javadocs to find a full list of information provided.
-    </div>
-  </div>
-</div>
+
+> **Info:** Please be aware that a brief information of the objects are logged by default. For instance, each commit object in the list contains much more information about a commit which can be acquired programmatically. See <a href='/git-integration-for-jira-data-center/scriptrunner-javadoc-git-rest-publicmodels-Commit-gij-self-managed/'>Commit</a> class javadocs to find a full list of information provided.
 
 &nbsp;
   
@@ -203,7 +211,7 @@ Steps:
 
 ### Example 3: How to log more than a brief information?
 
-*   As mentioned above, a commit is logged using brief information by default.
+*   A commit is logged using brief information by default.
   
     For example, files are not logged but are present in commit objects when you retrieve them with help of `gijFacade.getCommitsForIssue("TST-4", true)`.
   

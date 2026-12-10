@@ -1,13 +1,38 @@
 ---
 
-title: Increasing timeout threshold for large repositories while doing a Git pull
-description:
+title: Increasing the timeout for large repositories in Jira Data Center
+description: "When large repositories time out in Git Integration for Jira Data Center, clone them on the Jira server and raise the Git operations timeout."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "When large repositories time out in Git Integration for Jira Data Center, clone them on the Jira server and raise the Git operations timeout."
+product: Git Integration for Jira Data Center
+feature: Performance and Memory
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-09
+llms_include: true
+tags: [timeout, large repositories, git clone, local path, git operations timeout]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Increasing timeout threshold for large repositories while doing a Git pull"
+    nav_order: 100
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "blue"
+    card_description: "Avoid timeouts on large repositories by cloning them manually on the Jira server, connecting by local path and raising the Git operations timeout"
+    rank_math_description: "When large repositories time out in Git Integration for Jira Data Center, clone them on the Jira server and raise the Git operations timeout."
 ---
 
-For this workaround to work, the user must have an access to a Jira hosting instance:
+When Git Integration for Jira Data Center times out while cloning a large repository, clone it manually on the Jira server and connect it by its local path. For this workaround to work, the user must have access to the Jira hosting instance:
 
 1.  Login to the hosting server.
 
@@ -52,18 +77,9 @@ The repository is added and indexing should work.
 
 <img src='/wp-content/uploads/gij-git-serverdc-repo-cfg-git-operations-timeout.png' style='display:block;margin:25px auto;max-width:100%' />
 
-This setting affects how long will Git Integration for Jira app waits for connections performed during git clone and git fetch. We recommend to increase the time value if you have large repositories, and in some cases, when connecting to them mostly results in timeout.
+The Git operations timeout setting affects how long the Git Integration for Jira app waits for connections performed during git clone and git fetch. We recommend to increase the time value if you have large repositories, and in some cases, when connecting to them mostly results in timeout.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have several large repositories and have a problem with exceeded timeout, we recommend that you use our <a href='/git-integration-for-jira-data-center/working-with-tracked-folders'>Tracked folders</a> feature to scan local folders at once and import repositories automatically.
-    </div>
-    </div>
-</div>
+> **Tip:** If you have several large repositories and have a problem with exceeded timeout, we recommend that you use our <a href='/git-integration-for-jira-data-center/working-with-tracked-folders'>Tracked folders</a> feature to scan local folders at once and import repositories automatically.
 
 &nbsp;
 * * *

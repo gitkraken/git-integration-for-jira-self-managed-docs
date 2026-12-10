@@ -1,25 +1,41 @@
 ---
 
-title: Per Node Repository Indexing - General setting
-description:
+title: Per Node Repository Indexing in Jira Data Center
+description: Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic."
+product: Git Integration for Jira Data Center
+feature: Data Center Clustering
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: "4.2"
+status: GA
+last_verified: 2024-07
+llms_include: true
+tags: [per node indexing, data center nodes, repository reindexing, cluster, node configuration]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Per Node Repository Indexing – General setting"
+    nav_order: 120
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "server-2"
+    card_color: "amber"
+    card_description: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic"
+    rank_math_description: "Choose which Jira Data Center nodes run Git Integration for Jira repository reindexing so other nodes can focus on user or API traffic."
 ---
 
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>NEW FEATURE</b>
 <b style='background-color:#EAE5FE; padding:1px 5px; color:#412C92; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>DATA CENTER ONLY</b>
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Available in version Git Integration for Jira Data Center <b>v4.2+</b>.
-    </div>
-    </div>
-</div>
+> **Tip:** Available in version Git Integration for Jira Data Center <b>v4.2+</b>.
 
 Large Jira Data Center deployments can be designed to have specific Jira Data Center nodes focusing exclusively on responding to user activity while other nodes focus on other activities (example: responding to API requests). As of version 4.2+, Git Integration for Jira Data Center allows the Jira administrator to designate some or all DC nodes to perform Git indexing.
 
@@ -39,16 +55,7 @@ If you're using a Jira Server instance this setting is disabled and unavailable 
 
 ### Setting specific nodes for repository reindexing
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is ideal for large Jira Data Center instances.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is ideal for large Jira Data Center instances.
 
 Uncheck the **Allow all nodes…** setting to access the drop down list and assign one or more dedicated nodes for repository reindexing tasks.
 

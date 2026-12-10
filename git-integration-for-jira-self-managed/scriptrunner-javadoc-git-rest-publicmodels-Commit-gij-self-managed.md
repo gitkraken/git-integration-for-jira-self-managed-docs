@@ -1,16 +1,41 @@
 ---
 
 title: ScriptRunner - Javadocs - Class Commit
-description:
+description: "Each Commit object in the Git Integration for Jira Data Center ScriptRunner API carries a commit's author, date, message, notes, branches, and changed files."
+post_date: "2022-07-11 07:51:04"
+post_excerpt: "Each Commit object in the Git Integration for Jira Data Center ScriptRunner API carries a commit's author, date, message, notes, branches, and changed files."
+product: Git Integration for Jira Data Center
+feature: ScriptRunner
+content_type: api-reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2022-08
+llms_include: true
+tags: [scriptrunner, javadoc, api, commit, commits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Class Commit"
+    nav_order: 20
+    nav_parent: "scriptrunner-javadoc-git-services-gijfacade-gij-self-managed"
+    page_type: "content"
+    card_icon: "code"
+    card_color: "purple"
+    card_description: "Commit, the ScriptRunner API model for Git commit information, with its fields and methods"
+    rank_math_description: "Each Commit object in the Git Integration for Jira Data Center ScriptRunner API carries a commit's author, date, message, notes, branches, and changed files."
 ---
 
 * Package [com.bigbrassband.jira.git.rest.publicmodels](#)
 *  *[Object](https://docs.oracle.com/javase/8/docs/api/java/lang/Object.html)*  \> [Commit](#) (This page)
 
-Git commit information.
+Commit holds Git commit information for the Git Integration for Jira Data Center ScriptRunner API, such as the commit ID, author, date, message, branches, and changed files.
 
 
 ## Summary

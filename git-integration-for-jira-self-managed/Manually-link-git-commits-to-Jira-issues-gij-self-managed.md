@@ -1,11 +1,38 @@
 ---
 
-title: Manually link git commits to Jira issues
-description:
+title: Manually link git commits to Jira Data Center issues
+description: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Linking Commits to Issues
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator, Project Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [change commit issues, commit association, issue keys, view full commit, reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Manually link git commits to Jira issues"
+    nav_order: 10
+    nav_parent: "linking-git-commits-to-jira-issues-gij-self-managed"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "blue"
+    card_description: "Manually add, edit or remove the Jira issues associated with a git commit using the Change commit issues dialog"
+    rank_math_description: "Manually add, edit, or remove the Jira issues linked to a git commit with the Change commit issues dialog in Git Integration for Jira Data Center."
 ---
+
+In Git Integration for Jira Data Center, you can add, edit, or delete the Jira issue keys linked to a git commit in the **Change commit issues** dialog. Saving the change triggers a reindex of the repository to show the new links.
 
 <div class='embed-container embed-container--16-10'>
     <iframe width='709' height='443' src='https://fast.wistia.com/embed/iframe/cq3r68b9ou?videoFoam=true' frameborder='0' allowfullscreen ></iframe>
@@ -17,16 +44,7 @@ taxonomy:
 
 &nbsp;
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The process steps in this section applies to Jira Server/Data Center/Cloud with installed Git Integration for Jira app.
-    </div>
-    </div>
-</div>
+> **Warning:** The process steps in this section applies to Jira Server/Data Center/Cloud with installed Git Integration for Jira app.
 
 To manually link a git commit to a Jira issue, access the **Change commit issues** feature from the following locations:
 
@@ -69,16 +87,7 @@ Using the above example:
 
 Click **Save** to save the changes.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Saving the changes triggers a repository reindexing to show new associations.
-    </div>
-    </div>
-</div>
+> **Info:** Saving the changes triggers a repository reindexing to show new associations.
 
 &nbsp;
 * * *

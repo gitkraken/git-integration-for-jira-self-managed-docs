@@ -1,17 +1,44 @@
 ---
 
-title: Troubleshooting articles
-description:
+title: Git Integration for Jira Data Center Troubleshooting Articles
+description: "Browse troubleshooting articles for Git Integration for Jira Data Center, grouped by repository and integration, memory, storage, indexing and other issues."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Browse troubleshooting articles for Git Integration for Jira Data Center, grouped by repository and integration, memory, storage, indexing and other issues."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [troubleshooting, integrations, memory, storage, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Troubleshooting articles"
+    nav_order: 150
+    nav_parent: ""
+    page_type: "index"
+    home_group: "links"
+    home_order: 50
+    card_description: "In-depth articles to help you diagnose and solve problems"
+    rank_math_description: "Browse troubleshooting articles for Git Integration for Jira Data Center, grouped by repository and integration, memory, storage, indexing and other issues."
 ---
 
 <!-- TROUBLESHOOTING -->
 
-This page contains a list of troubleshooting articles, workarounds and solutions to common issues while using Git Integration for Jira Server/Data Center app.
+Git Integration for Jira Data Center troubleshooting articles give workarounds and solutions for common issues, grouped into repository and integration, memory, storage, indexing, and other problems.
 
 &nbsp;
+
+---
 
 ### REPOSITORY / INTEGRATION
 

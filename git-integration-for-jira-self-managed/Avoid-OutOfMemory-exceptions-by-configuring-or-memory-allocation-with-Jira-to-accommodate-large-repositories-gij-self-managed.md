@@ -1,11 +1,38 @@
 ---
 
-title: Avoid OutOfMemory exceptions by configuring or memory allocation with Jira to accommodate large repositories
-description:
+title: Avoid OutOfMemory errors with large repositories in Jira Data Center
+description: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
+product: Git Integration for Jira Data Center
+feature: Performance and Memory
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [outofmemory, java heap space, jvm memory, large repositories, garbage collection, reindex]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Avoid OutOfMemory exceptions by configuring or memory allocation with Jira to accommodate large repositories"
+    nav_order: 50
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "red"
+    card_description: "Fix OutOfMemory errors when cloning, reindexing or running Git GC on large repositories by increasing the memory allocated to Jira"
+    rank_math_description: "Fix OutOfMemory errors in Git Integration for Jira Data Center when cloning, reindexing, or running Git GC on large repositories by giving Jira more memory."
 ---
+
+Large repositories can cause OutOfMemory errors in Git Integration for Jira Data Center, because the JGit library loads all index files into memory. Increase the memory available to Jira to fix them.
 
 ### Story
 
@@ -98,17 +125,8 @@ Verify if the memory for Jira has changed by going to System ➜ System info ➜
 
 ![](/wp-content/uploads/gij-verify-memory-alloc-jira-java-vm.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

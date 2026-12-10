@@ -1,10 +1,36 @@
 ---
 
-title: Cannot auto-deploy some tracked repositories -- Specified origin is incorrect or not supported
-description:
+title: "\"Specified origin is incorrect or not supported\" in Jira Data Center"
+description: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
+post_date: "2022-10-04 09:34:44"
+post_excerpt: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab-self-managed, github-enterprise]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [auto-deploy, specified origin, repository permissions, service account, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Cannot auto-deploy some tracked repositories — Specified origin is incorrect or not supported"
+    nav_order: 60
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "red"
+    card_description: "Fix tracked repositories that fail to auto-deploy with Specified origin is incorrect or not supported by giving the service user enough GitLab or GitHub access"
+    git_hosts: ["gitlab-self-managed", "github-enterprise"]
+    rank_math_description: "When Git Integration for Jira Data Center cannot auto-deploy tracked GitLab or GitHub repositories, give its service user enough access to view the code."
 ---
 
 ### Problem
@@ -33,17 +59,8 @@ Grant sufficient access to the service account user in GitLab or GitHub:
 
 *   See [GitHub permissions](https://help.github.com/en/articles/access-permissions-on-github#personal-user-accounts) (Read for GitHub organizations or Collaborator for personal owned repositories is is minimum required).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

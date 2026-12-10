@@ -1,25 +1,41 @@
 ---
 
-title: Recommended reindex interval setting
-description:
+title: Recommended reindex interval for Git Integration for Jira Data Center
+description: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [reindex interval, scheduled jobs, indexing queue, last run duration, performance]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Recommended reindex interval setting"
+    nav_order: 70
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "blue"
+    card_description: "Set the automatic reindex interval in General settings and compare it with the last run duration in the indexing queue to improve Jira performance"
+    rank_math_description: "If indexing takes 3 minutes or more, raise the Git Integration for Jira Data Center reindex interval above the last run duration in the indexing queue."
 ---
 
-The configuration of the scheduler jobs are no longer accessible in the Jira administration page. For this case, the Git Integration for Jira app offers Jira administrators this capability via the [General settings](/git-integration-for-jira-data-center/general-settings-gij-self-managed) page.
+Jira administrators set how often Git Integration for Jira Data Center reindexes repositories in the app's [General settings](/git-integration-for-jira-data-center/general-settings-gij-self-managed) page, since scheduler jobs are no longer configurable in the Jira administration page. To improve Jira performance, set the reindex interval greater than the `Last run duration` shown in the indexing queue.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>VERSION 3.7+</b><br>
-        The <b><i>Repository reindexing</i></b> and <b><i>Garbage collection and revision validation checkers</i></b> settings are now moved into the <a href='/git-integration-for-jira-data-center/scheduled-jobs-gij-self-managed'><b>Scheduled Jobs</b></a> settings group.
-    </div>
-    </div>
-</div>
+> **Note:** <b>VERSION 3.7+</b><br>
+> The <b><i>Repository reindexing</i></b> and <b><i>Garbage collection and revision validation checkers</i></b> settings are now moved into the <a href='/git-integration-for-jira-data-center/scheduled-jobs-gij-self-managed'><b>Scheduled Jobs</b></a> settings group.
 
 &nbsp;
 
@@ -27,32 +43,14 @@ The configuration of the scheduler jobs are no longer accessible in the Jira adm
 
 Set the automatic reindex interval frequency value in minutes as required. The default value is **5 minutes**.  Min = **1**, Max = **76,861,433,640,456**.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>VERSION 4.0+</b><br>
-        Starting from v4.0+ of the Git Integration for Jira app, the Reindex All task became much simplier. Reindex tasks are added for each repository and finishes all tasks without waiting for the completion of the new index tasks.
-    </div>
-    </div>
-</div>
+> **Info:** <b>VERSION 4.0+</b><br>
+> Starting from v4.0+ of the Git Integration for Jira app, the Reindex All task became much simplier. Reindex tasks are added for each repository and finishes all tasks without waiting for the completion of the new index tasks.
 
 &nbsp;
 
 Since indexing queue does not allow duplicate tasks, Reindex All task will not be processed twice.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Improving Jira performance depends on the duration value of the scheduled jobs. That's why, it's important to set the Reindex interval to greater than the Last run duraton value.
-    </div>
-    </div>
-</div>
+> **Info:** Improving Jira performance depends on the duration value of the scheduled jobs. That's why, it's important to set the Reindex interval to greater than the Last run duraton value.
 
 &nbsp;
 
@@ -72,16 +70,7 @@ To see the `Last run duration` value, do the following steps:
 
 If the `Last run duration` value shows `3 minutes` _or greater_, we recommend to increase the reindex interval.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The reindex interval must be greater or equal to the <code>Last run duration</code> value of <i>RevisionIndexJob</i> to improve Jira performance. For example, if the <code>Last run duration</code> value is <b>19 minutes</b>, set the Reindex interval value to <b>20 minutes or more</b> in the General settings page.
-    </div>
-    </div>
-</div>
+> **Tip:** The reindex interval must be greater or equal to the <code>Last run duration</code> value of <i>RevisionIndexJob</i> to improve Jira performance. For example, if the <code>Last run duration</code> value is <b>19 minutes</b>, set the Reindex interval value to <b>20 minutes or more</b> in the General settings page.
 
 &nbsp;
 * * *

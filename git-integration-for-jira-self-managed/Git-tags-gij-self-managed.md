@@ -1,10 +1,35 @@
 ---
 
-title: Git tags
-description:
+title: Git tags on Jira Data Center issues
+description: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
+product: Git Integration for Jira Data Center
+feature: Git Tags
+content_type: concept
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [git tags, lightweight tags, annotated tags, tag associations, reindexing tags, general settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Git tags"
+    nav_order: 200
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "tag"
+    card_color: "blue"
+    card_description: "Learn how lightweight and annotated Git tags appear in the Jira issue Git panel, how tags associate with issues, and how to enable and reindex tags safely"
+    rank_math_description: "Show lightweight and annotated Git tags on Jira issues with Git Integration for Jira Data Center, and see how tags link to issues through commits."
 ---
 
 The Git Integration for Jira app supports both lightweight and annotated tags. The tags are loaded separately from the rest of the Git Source Code.
@@ -17,29 +42,11 @@ Git tags identify specific release versions of your code in a particular branch 
 
 The git tags refers to merged, released work.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Having more than one tag with the same name across different branches can become difficult to maintain.
-    </div>
-    </div>
-</div>
+> **Note:** Having more than one tag with the same name across different branches can become difficult to maintain.
 
 Tags cannot be moved since it is linked to a specific commit and are not pushed by default. 
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Create a branch to start working from it if a tag is checked out.
-    </div>
-    </div>
-</div>
+> **Info:** Create a branch to start working from it if a tag is checked out.
 
 &nbsp;
 
@@ -69,40 +76,13 @@ The Git Integration for Jira app will show the last 3 and first tags if no filte
 
 If there are several git tags listed, click the **more...** label link to expand the list in increments of five tags.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Notification</b><br>
-        If loading of tags on a Jira issue takes longer than 60 seconds, the Git Integration app will notify the user about it and aborts the operation. This could happen if the Jira issue contains several hundreds of git tags or more.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Notification</b><br>
+> If loading of tags on a Jira issue takes longer than 60 seconds, the Git Integration app will notify the user about it and aborts the operation. This could happen if the Jira issue contains several hundreds of git tags or more.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Cached Tags</b><br>
-        Git tags and branches are cached for the most recently viewed 1000 Jira issues (across all Jira projects). The cache is reset each time a new change in any repository is detected. The cache is built the first time an issue with a tag and/or branch is loaded by a user. Thus, subsequent loading of Jira issues with tag or branch information will utilize cached values.
-    </div>
-    </div>
-</div>
+> **Note:** <b>Cached Tags</b><br>
+> Git tags and branches are cached for the most recently viewed 1000 Jira issues (across all Jira projects). The cache is reset each time a new change in any repository is detected. The cache is built the first time an issue with a tag and/or branch is loaded by a user. Thus, subsequent loading of Jira issues with tag or branch information will utilize cached values.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The tag calculation timeout is <b>86400</b> seconds.
-    </div>
-    </div>
-</div>
+> **Info:** The tag calculation timeout is <b>86400</b> seconds.
 
 &nbsp;
 
@@ -126,16 +106,7 @@ Move the mouse pointer over the tag to display the following tooltip information
 
 Tags are only associated with the Jira issue by Jira keys that are specified in commits that belong to the tag. Specifying a Jira key in the name of a tag does not associate this tag with the mentioned ticket.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If some commits relate only to tags, these commits will not be displayed. For more information, see the <a href='/git-integration-for-jira-data-center/Known-issues#commits-relating-only-to-tags-are-not-displayed-gij-self-managed'>related known issue</a>.
-    </div>
-    </div>
-</div>
+> **Info:** If some commits relate only to tags, these commits will not be displayed. For more information, see the <a href='/git-integration-for-jira-data-center/Known-issues#commits-relating-only-to-tags-are-not-displayed-gij-self-managed'>related known issue</a>.
 
 &nbsp;
 

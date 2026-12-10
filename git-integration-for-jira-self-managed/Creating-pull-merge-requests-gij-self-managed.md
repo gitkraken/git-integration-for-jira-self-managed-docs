@@ -1,67 +1,68 @@
 ---
 
-title: Features - Creating pull/merge requests
-description:
+title: Creating pull/merge requests in Jira Data Center
+description: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
+product: Git Integration for Jira Data Center
+feature: Branches and Pull Requests
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, gitlab, aws-codecommit, azure-devops, azure-devops-server]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-03
+llms_include: true
+tags: [pull requests, merge requests, create pull request, development panel, issue association, draft pull requests]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Creating pull/merge requests"
+    nav_order: 150
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-pull-request"
+    card_color: "purple"
+    card_description: "Create a pull or merge request directly from a Jira issue and associate PRs created on the Git host with Jira issues by issue key"
+    git_hosts: ["github", "gitlab", "aws-codecommit", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Git Integration for Jira Data Center lets Jira users create pull or merge requests from an issue, and links PRs opened on the Git host to issues by issue key."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Jira administrator notes</b><br>
-        <ul>
-            <li>
-                Jira users can be required to provide their own Personal Access Token when creating a branch or pull request. See <a href='/git-integration-for-jira-data-center/require-personal-access-tokens-for-user-actions-create-branch-pull-request-gij-self-managed'>Require Personal Access Tokens for user actions (create branch/pull request)</a> for instructions on how to configure this feature.
-            </li>
-            <li>
-                The <b>View developer tools</b> <i>permission</i> is required to view the Git integration development panel (see more in <a href='/git-integration-for-jira-data-center/jira-git-integration-development-panel-gij-self-managed'>Jira Issue Git integration development panel</a>). Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
-            </li>
-            <li>
-                Creating pull/merge request feature can be disabled for all Jira users (regardless of permissions) in <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'>General settings</a>.
-            </li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Jira administrator notes</b><br>
+> <ul>
+> <li>
+> Jira users can be required to provide their own Personal Access Token when creating a branch or pull request. See <a href='/git-integration-for-jira-data-center/require-personal-access-tokens-for-user-actions-create-branch-pull-request-gij-self-managed'>Require Personal Access Tokens for user actions (create branch/pull request)</a> for instructions on how to configure this feature.
+> </li>
+> <li>
+> The <b>View developer tools</b> <i>permission</i> is required to view the Git integration development panel (see more in <a href='/git-integration-for-jira-data-center/jira-git-integration-development-panel-gij-self-managed'>Jira Issue Git integration development panel</a>). Jira users must also have the <b>Browse Project</b> <i>permissions</i> to a project associated with a repository to view.
+> </li>
+> <li>
+> Creating pull/merge request feature can be disabled for all Jira users (regardless of permissions) in <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'>General settings</a>.
+> </li>
+> </ul>
+
 <br>
 
 <hr>
 
 <br>
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>GitLab note</b><br>
-        GitLab uses the term Merge Request rather than Pull Request (used by the other major git services). In the following article, Pull Request and Merge Request can be used interchangeably.
-    </div>
-    </div>
-</div>
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Feature note</b><br>
-        This feature is not available for single or plain git repository connections.
-    </div>
-    </div>
-</div>
+> **Note:** <b>GitLab note</b><br>
+> GitLab uses the term Merge Request rather than Pull Request (used by the other major git services). In the following article, Pull Request and Merge Request can be used interchangeably.
+
+> **Danger:** <b>Feature note</b><br>
+> This feature is not available for single or plain git repository connections.
 
 &nbsp;
 
 ### Introduction
 
-The **Create pull/merge request** feature offers Jira users the ability to create a git pull request directly from the Jira issue.
+The **Create pull/merge request** feature in Git Integration for Jira Data Center offers Jira users the ability to create a git pull request directly from the Jira issue.
 
 <img src='/wp-content/uploads/gij-gitserver-create-pull-merge-req-dlg.png' width=603 height=313 style='display:block;margin:25px auto;max-width:100%' />
 

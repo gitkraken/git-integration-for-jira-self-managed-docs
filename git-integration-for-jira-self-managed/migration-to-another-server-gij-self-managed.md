@@ -1,27 +1,44 @@
 ---
 
-title: Migration to another server
-description:
+title: Migration to another server with Git Integration for Jira Data Center
+description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
+post_date: "2022-09-08 17:13:15"
+post_excerpt: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
+product: Git Integration for Jira Data Center
+feature: Upgrades and Migration
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-04
+llms_include: true
+tags: [migration, new server, upgrade, test environment, manage git repositories]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Migration to another server"
+    nav_order: 50
+    nav_parent: "administration-gij-self-managed"
+    page_type: "content"
+    card_icon: "arrow-big-up-lines"
+    card_color: "amber"
+    card_description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide"
+    rank_math_description: "Migrate Jira with Git Integration for Jira to a different server, with steps to take before and after following the Atlassian guide."
 ---
 
 <!-- ADMINISTRATION -->
 
-The following instructions are for migrations of Jira to a different server. See [Upgrades and migrations within same server](/git-integration-for-jira-data-center/upgrades-and-migrations-within-same-server-gij-self-managed) instructions for in-place upgrades or migrations.
+To migrate Jira with Git Integration for Jira Data Center to a different server, upgrade the app first, follow Atlassian's migration instructions, and then check that your repositories index properly. See [Upgrades and migrations within same server](/git-integration-for-jira-data-center/upgrades-and-migrations-within-same-server-gij-self-managed) instructions for in-place upgrades or migrations.
 
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        We strongly recommend performing your migration in a test environment first. Do not migrate your production Jira server application until you are satisfied that your test environment upgrade is successful.
-    </div>
-    </div>
-</div>
+> **Info:** We strongly recommend performing your migration in a test environment first. Do not migrate your production Jira server application until you are satisfied that your test environment upgrade is successful.
+
 <br>
 
 ### Before you migrate

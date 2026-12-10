@@ -1,26 +1,37 @@
 ---
 
-title: REST API
-description:
+title: Git Integration for Jira Data Center REST API
+description: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: overview
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2025-02
+llms_include: true
+tags: [rest api, api index, repository api, integration api, reindex api, cors]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "REST API"
+    nav_order: 120
+    nav_parent: ""
+    page_type: "index"
+    rank_math_description: "Browse the index of Git Integration for Jira Data Center REST APIs for bulk change, repositories, reindex, commits, branches, tags and integrations."
 ---
 
-Welcome to the Git Integration for Jira app REST API reference page index.
+The Git Integration for Jira Data Center REST API lets you automate bulk configuration import and export, manage repositories and integrations, start and track reindexing, and read the commits, branches, and tags linked to a Jira issue.
 
-On this page, you will find the list of available REST APIs supported by the Git Integration for Jira app.  Click on a topic title to view its content or search through the related topics.
-
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Starting Git Integration for Jira DC v5.2.1, the REST API now supports CORS.
-    </div>
-    </div>
-</div>
+> **Info:** Starting Git Integration for Jira DC v5.2.1, the REST API now supports CORS.
 
 &nbsp;
 <hr>

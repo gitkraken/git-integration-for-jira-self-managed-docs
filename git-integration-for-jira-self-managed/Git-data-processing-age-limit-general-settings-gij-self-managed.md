@@ -1,33 +1,43 @@
 ---
 
-title: Git data processing age limit
-description:
+title: Git data processing age limit in Jira Data Center
+description: Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts.
+post_date: "2022-09-30 07:54:44"
+post_excerpt: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2022-11
+llms_include: true
+tags: [git data processing age limit, smart commits, workflow scripts, pull requests, advanced settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Git data processing age limit"
+    nav_order: 190
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts"
+    rank_math_description: "Set the maximum age in days for commits and pull or merge requests that Git Integration for Jira processes for smart commits and scripts."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'>General Settings</a> configuration page.
-    </div>
-    </div>
-</div>
+The **Git Data Processing Age Limit** (formerly **Max commit age**) in Git Integration for Jira Data Center sets the maximum age, in days, of the commits and pull/merge requests the app processes; older ones are skipped. The default value is 14 days.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting resides in the <b>Advanced settings</b> in General settings.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'>General Settings</a> configuration page.
+
+> **Tip:** This setting resides in the <b>Advanced settings</b> in General settings.
+
 <br>
 
 **NOTE:** This setting replaces the Smart commit max age setting.

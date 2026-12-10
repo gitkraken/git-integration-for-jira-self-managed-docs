@@ -1,10 +1,35 @@
 ---
 
-title: Installation fails when installing manually
-description:
+title: Manual installation of Git Integration for Jira Data Center fails
+description: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
+product: Git Integration for Jira Data Center
+feature: Installation
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [manual installation, upm, file upload, proxy, request size]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Installation fails when installing manually"
+    nav_order: 140
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "download"
+    card_color: "red"
+    card_description: "Fix a manual app installation that hangs or fails in the Universal Plugin Manager when a proxy or firewall limits request size"
+    rank_math_description: "A proxy or firewall that limits request size can make a file upload install of Git Integration for Jira Data Center hang in the Universal Plugin Manager."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -39,17 +64,8 @@ See the following articles from Atlassian on a resolution:
 
 *   [Attaching a File Results in Request Entity Too Large](https://confluence.atlassian.com/jirakb/attaching-a-file-results-in-request-entity-too-large-320602682.html)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

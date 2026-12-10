@@ -1,13 +1,39 @@
 ---
 
-title: Generating SSH keys
-description:
+title: Generating SSH keys for Git Integration for Jira Data Center
+description: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [beanstalk, bitbucket, gerrit, gitblit, github, gitlab, gitlab-self-managed, gitolite, azure-devops, azure-devops-server]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [ssh keys, generate ssh key, rsa, git hosts, external guides]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Generating SSH keys"
+    nav_order: 10
+    nav_parent: "working-with-ssh-keys-gij-self-managed"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "blue"
+    card_description: "Find guides for generating and configuring SSH keys on Beanstalk, Bitbucket, Gerrit, GitBlit, GitHub, GitLab, Gitolite and Azure DevOps"
+    git_hosts: ["beanstalk", "bitbucket", "gerrit", "gitblit", "github", "gitlab", "gitlab-self-managed", "gitolite", "azure-devops", "azure-devops-server"]
+    rank_math_description: "Find each git host's guide to generating SSH keys for Git Integration for Jira Data Center, including GitHub, GitLab, Bitbucket, Gerrit, and Azure DevOps."
 ---
 
-Configure and generate SSH keys for the following git hosting systems by following the reference links on each sub-section:
+To connect git repositories to Git Integration for Jira Data Center over SSH, generate and configure SSH keys with your git host's own guides:
 
 ### Beanstalk
 
@@ -25,16 +51,7 @@ Configure and generate SSH keys for the following git hosting systems by followi
 
 ### Gerrit
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Integration for Jira app supports Gerrit web linking.
-    </div>
-    </div>
-</div>
+> **Info:** The Git Integration for Jira app supports Gerrit web linking.
 
 *   For information about Gerrit software, see [Gerrit Software Wiki](http://en.wikipedia.org/wiki/Gerrit_(software)) and [Gerrit at Code Review](https://code.google.com/p/gerrit/).
 
@@ -56,16 +73,7 @@ Configure and generate SSH keys for the following git hosting systems by followi
 
 ### GitHub
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <a href='https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys' target='_blank'>Check for existing SSH keys</a> before you proceed to generate new keys.
-    </div>
-    </div>
-</div>
+> **Tip:** <a href='https://docs.github.com/en/authentication/connecting-to-github-with-ssh/checking-for-existing-ssh-keys' target='_blank'>Check for existing SSH keys</a> before you proceed to generate new keys.
 
 See GitHub supported platforms for generating SSH keys by following [this article](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
@@ -77,7 +85,7 @@ See GitHub supported platforms for generating SSH keys by following [this articl
 
 ### GitLab CE/EE
 
-Follow the above GitLab references for GitLab CE/EE. Then verify that your GitLab server should have the following SSH settings:
+Follow the GitLab references for GitLab CE/EE. Then verify that your GitLab server should have the following SSH settings:
 
 ![](/wp-content/uploads/gij-gitlab-server-ssh-settings-c.png)
 
@@ -103,31 +111,13 @@ Other SSH key formats may be supported by Git Integration for Jira app, but pref
 
 ### VSTS \| TFS \| Azure DevOps/Azure Repos
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The SSH support starts with TFS 2013 and later versions.
-    </div>
-    </div>
-</div>
+> **Info:** The SSH support starts with TFS 2013 and later versions.
 
 *   For information about TFS/Azure DevOps Server, see [MS Team Foundation Server](https://azure.microsoft.com/en-us/services/devops/server/).
 
 *   For general reference and terms, see [Git Experience Futures](https://devblogs.microsoft.com/devops/git-experience-futures/).
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Users can use HTTPS or SSH to securely connect to git repositories. HTTPS connections will require the user's login credentials, while SSH connections will require SSH keys.
-    </div>
-    </div>
-</div>
+> **Note:** Users can use HTTPS or SSH to securely connect to git repositories. HTTPS connections will require the user's login credentials, while SSH connections will require SSH keys.
 
 &nbsp;
 * * *

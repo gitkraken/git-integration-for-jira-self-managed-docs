@@ -1,15 +1,41 @@
 ---
 
-title: Personal access token failing Azure DevOps integration with Not Authorized error
-description:
+title: Azure DevOps personal access token Not Authorized in Jira Data Center
+description: "Azure DevOps personal access tokens used with Git Integration for Jira Data Center must be created for All accessible organizations with Code read access."
+post_date: "2022-10-05 12:40:01"
+post_excerpt: "Azure DevOps personal access tokens used with Git Integration for Jira Data Center must be created for All accessible organizations with Code read access."
+product: Git Integration for Jira Data Center
+feature: Personal Access Tokens
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [azure devops, personal access token, not authorized, organizations, scopes]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Personal access token failing Azure DevOps integration with Not Authorized error"
+    nav_order: 170
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock-access"
+    card_color: "red"
+    card_description: "Fix Not authorized errors with Azure DevOps by creating a personal access token for all accessible organizations with the required scopes"
+    git_hosts: ["azure-devops"]
+    rank_math_description: "Azure DevOps personal access tokens used with Git Integration for Jira Data Center must be created for All accessible organizations with Code read access."
 ---
 
 ### Problem
 
-The Personal Access Token created in Azure DevOps is not valid for authentication.
+The Personal Access Token created in Azure DevOps is not valid for authentication in Git Integration for Jira Data Center.
 
 ### Diagnosis
 
@@ -45,7 +71,7 @@ at com.bigbrassband.jira.git.services.integration.microsoft.MicrosoftApi.getRepo
 
 ### Solution
 
-Azure DevOps Personal Access Tokens must be created using the All accessible organizations in the **Organization** dropdown. Additionally - the token must either have _**Full access**_ scope or _**Code: Read & Write**_ (as shown below). Minimum requirement is _**Code: Read**_.
+Azure DevOps Personal Access Tokens must be created using the All accessible organizations in the **Organization** dropdown. Additionally - the token must either have _**Full access**_ scope or _**Code: Read & Write**_. Minimum requirement is _**Code: Read**_.
 
 1.  Create new Personal Access Token:
 
@@ -65,17 +91,8 @@ Azure DevOps Personal Access Tokens must be created using the All accessible org
 
 5.  Click **Connect**.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

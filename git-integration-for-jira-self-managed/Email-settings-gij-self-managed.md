@@ -1,24 +1,40 @@
 ---
 
-title: Email settings
-description:
+title: Email settings in Git Integration for Jira Data Center
+description: Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [email settings, commit notification emails, regex filter, smart commits, performance]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Email settings"
+    nav_order: 100
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings"
+    rank_math_description: "Turn commit notification emails on or off and filter recipients with a regular expression in Git Integration for Jira general settings."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
 
-The settings in this group controls email notifications and recipient filters.
+The Email settings group in Git Integration for Jira Data Center controls commit notification emails and their recipient filter.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-email-settings.png' style='display:block;margin:25px auto;max-width:100%;' />
 
@@ -34,27 +50,9 @@ No notifications are sent when this setting is off, if the provided regex box is
 
 For more information, see [**Commit Email Notifications**](/git-integration-for-jira-data-center/commit-email-notifications-gij-self-managed).
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To avoid the possibility to set invalid regular expressions in the provided regex box, the <b>To address</b> must match the regex pattern.
-    </div>
-    </div>
-</div>
+> **Warning:** To avoid the possibility to set invalid regular expressions in the provided regex box, the <b>To address</b> must match the regex pattern.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Disabling this setting will improve Jira performance.
-    </div>
-    </div>
-</div>
+> **Tip:** Disabling this setting will improve Jira performance.
 
 &nbsp;
 

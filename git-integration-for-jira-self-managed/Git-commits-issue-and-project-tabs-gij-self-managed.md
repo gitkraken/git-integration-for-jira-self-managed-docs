@@ -1,26 +1,42 @@
 ---
 
-title: Git commits issue and project tabs
-description:
+title: Git commits issue and project tabs in Jira Data Center
+description: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [git commits tab, project tab, sort order, commits limit, performance]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Git commits issue and project tabs"
+    nav_order: 60
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Choose which projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed"
+    rank_math_description: "Choose which Jira Data Center projects show the Git Commits issue and project tabs, set the commit sort order, and limit how many commits are displayed."
 ---
 
 <!-- GENERAL SETTINGS -->
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-This setting affects how the information is displayed in the **Git commits issue** and **Project** tabs on the Jira issue.
+This Git Integration for Jira Data Center setting affects how the information is displayed in the **Git commits issue** and **Project** tabs on the Jira issue.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-git-commits-issue-and-proj-tabs.png' style='display:block;margin:25px auto;max-width:100%;' />
 
@@ -39,16 +55,7 @@ This tab will only be displayed on the issue and project screens on selected pro
 
 Turn this setting to `ON` to sort commits in the Git Commits tab from newest (top) to oldest (bottom). Set this to off to sort commits from oldest (top) to newest (bottom). This setting is `ON` by default. On app upgrade, it defaults to `ON`.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This only sets the default sorting of commits when opening/loading the Git Commits tab.
-    </div>
-    </div>
-</div>
+> **Info:** This only sets the default sorting of commits when opening/loading the Git Commits tab.
 
 &nbsp;
 
@@ -56,16 +63,7 @@ Turn this setting to `ON` to sort commits in the Git Commits tab from newest (to
 
 _Required_. Set the maximum number of commits to display on the Jira issue Git Commits tab. The default setting is **20**.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Increasing this value impacts Jira display performance.
-    </div>
-    </div>
-</div>
+> **Warning:** Increasing this value impacts Jira display performance.
 
 &nbsp;
 

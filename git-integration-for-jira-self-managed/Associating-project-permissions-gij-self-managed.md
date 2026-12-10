@@ -1,13 +1,38 @@
 ---
 
-title: Associating project permissions
-description:
+title: Associating project permissions in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
+post_date: "2022-05-06 19:14:23"
+post_excerpt: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
+product: Git Integration for Jira Data Center
+feature: Permissions
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [project permissions, restrict to projects, associate with all projects, repository settings, integration settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Associating project permissions"
+    nav_order: 110
+    nav_parent: "setting-up-repositories-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock"
+    card_color: "blue"
+    card_description: "Restrict which Jira projects can see development information from a repository or integration by setting project associations"
+    rank_math_description: "Git Integration for Jira Data Center associates new repositories and integrations with all Jira projects, and you can restrict each to specific projects."
 ---
 
-Integrations and/or repositories can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
+Integrations and/or repositories in Git Integration for Jira Data Center can be associated with one or more Jira projects to restrict which users can view development information. All newly-connected repositories or integrations are associated with all Jira projects by default.
 
 This feature is displayed on the following locations:
 

@@ -1,13 +1,38 @@
 ---
 
-title: Smart commits helper
-description:
+title: Smart commits helper in Git Integration for Jira Data Center
+description: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: "2.9.3"
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [smart commit helper, status indicator, smart commit error, git commits tab, repository browser]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Smart commits helper"
+    nav_order: 50
+    nav_parent: "smart-commits-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "Read the smart commit helper indicators next to commits to see whether a commit was processed as a smart commit or failed with an error"
+    rank_math_description: "Read the COMMIT, SMART COMMIT, and SMART COMMIT ERROR indicators that Git Integration for Jira Data Center shows next to a commit's author."
 ---
 
-The smart commit helper is available at the following locations in Jira:
+The smart commit helper in Git Integration for Jira Data Center shows whether a commit was processed as a smart commit or failed with a smart commit error. It is available at the following locations in Jira:
 
 *   Issue ➜ **Git Commits tab**
 
@@ -39,16 +64,7 @@ A smart commit helper indicator is displayed to the right of the user/commit aut
 
 *   for processed commits with ticket ID but without smart commit keyword when **Smart commits** setting is disabled for that repository.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        When <b>Smart commits</b> setting is <code>Disabled</code> for that repository, the Git Integration for Jira app will not show the COMMIT indicators.
-    </div>
-    </div>
-</div>
+> **Info:** When <b>Smart commits</b> setting is <code>Disabled</code> for that repository, the Git Integration for Jira app will not show the COMMIT indicators.
 
 &nbsp;
 
@@ -83,16 +99,7 @@ Refer to the commit message case examples below:
 | Commit3 | No status indicator. | No status indicator because it was marked as ignored. |
 | Commit4 | No status indicator. | No status indicator because it was marked as ignored. |
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The commit status shown on the Issue page depends on the <b>Smart commits</b> setting that was set at the time the commits were processed.
-    </div>
-    </div>
-</div>
+> **Note:** The commit status shown on the Issue page depends on the <b>Smart commits</b> setting that was set at the time the commits were processed.
 
 &nbsp;
 * * *

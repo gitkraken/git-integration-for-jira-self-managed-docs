@@ -1,51 +1,58 @@
 ---
 
-title: Setting Project Permissions
-description:
+title: Setting Project Permissions for Git Repositories in Jira Data Center
+description: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
+product: Git Integration for Jira Data Center
+feature: Permissions
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [project permissions, project association, integration settings, view development tools]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "Setting Project Permissions"
+    nav_order: 20
+    nav_parent: "how-to-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "lock"
+    card_color: "amber"
+    card_description: "Limit which Jira projects are associated with an integration or repository to control where Git content is shown"
+    rank_math_description: "Jira administrators can limit a Git Integration for Jira Data Center integration or repository to selected Jira projects, so its content appears only there."
 ---
 
 <!-- HOW TO ARTICLES -->
 
 ### Introduction
 
-By default - integrations (GitLab, GitHub, etc) and individual repositories are associated with all Jira projects. Jira administrators can limit which Jira projects are associated to integrations or individual repositories.
+By default, integrations (GitLab, GitHub, etc.) and individual repositories in Git Integration for Jira Data Center are associated with all Jira projects. Jira administrators can limit which Jira projects are associated to integrations or individual repositories.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Related Features</b><br>
-        Associating a Jira project with an integration or repository will limit repository content displaying in:<br><br>
-        <ul style='margin-bottom:-10px'>
-            <li><b>Git Commits</b> issue tab</li>
-            <li><b>Git Roll Up</b> issue tab</li>
-            <li><b>Git integration</b> issue side panel</li>
-            <li><b>View all repositories</b> page</li>
-            <li><b>Repository Browser: Browse</b> page</li>
-            <li><b>Repository Browser: Commits</b> page</li>
-            <li><b>Repository Browser: Compare</b> page</li>
-            <li><b>Create branch issue</b> dialog</li>
-            <li><b>Create pull/merge request</b> dialog</li>
-        </ul>
-    </div>
-    </div>
-</div>
+> **Info:** <b>Related Features</b><br>
+> Associating a Jira project with an integration or repository will limit repository content displaying in:<br><br>
+> <ul style='margin-bottom:-10px'>
+> <li><b>Git Commits</b> issue tab</li>
+> <li><b>Git Roll Up</b> issue tab</li>
+> <li><b>Git integration</b> issue side panel</li>
+> <li><b>View all repositories</b> page</li>
+> <li><b>Repository Browser: Browse</b> page</li>
+> <li><b>Repository Browser: Commits</b> page</li>
+> <li><b>Repository Browser: Compare</b> page</li>
+> <li><b>Create branch issue</b> dialog</li>
+> <li><b>Create pull/merge request</b> dialog</li>
+> </ul>
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Jira users must have the <b>View Development Tools</b> permission in the context of a Jira project to view content from the Git Integration for Jira app.
-    </div>
-    </div>
-</div>
+> **Warning:** Jira users must have the <b>View Development Tools</b> permission in the context of a Jira project to view content from the Git Integration for Jira app.
 
 &nbsp;
 

@@ -1,15 +1,40 @@
 ---
 
-title: Connecting to a single git repository (HTTPS/SSH) (Integration basics)
-description:
+title: Connecting a single git repository (HTTPS/SSH) to Jira Data Center
+description: "Connect one Git repository to Git Integration for Jira Data Center over HTTPS or SSH with the Connect Wizard, including authentication and smart commits."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Connect one Git repository to Git Integration for Jira Data Center over HTTPS or SSH with the Connect Wizard, including authentication and smart commits."
+product: Git Integration for Jira Data Center
+feature: Repository Setup
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-03
+llms_include: true
+tags: [single repository, connect wizard, https, ssh, authentication]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Connecting to a single git repository (HTTPS/SSH) (Integration basics)"
+    nav_order: 20
+    nav_parent: "integration-basics-gij-self-managed"
+    page_type: "content"
+    card_icon: "database"
+    card_color: "green"
+    card_description: "Connect one Git repository to Jira over HTTPS or SSH with the Connect Wizard, including authentication and smart commit settings"
+    rank_math_description: "Connect one Git repository to Git Integration for Jira Data Center over HTTPS or SSH with the Connect Wizard, including authentication and smart commits."
 ---
 
-![](wp-content/uploads/gij-gitlab-repository-home.png)
+![](/wp-content/uploads/gij-gitserver-gitlab-clone-home-repo-url.png)
 
-This process requires an existing git host repository. Obtain the **HTTPS** or **SSH** git clone URL from the repository home of your git host service.
+Connecting a single git repository to Git Integration for Jira Data Center over HTTPS or SSH requires an existing git host repository. Obtain the **HTTPS** or **SSH** git clone URL from the repository home of your git host service.
 
 To connect a git repository to Jira via the Git Integration for Jira app:
 

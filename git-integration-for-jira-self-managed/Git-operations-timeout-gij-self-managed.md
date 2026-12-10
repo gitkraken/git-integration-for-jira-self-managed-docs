@@ -1,33 +1,40 @@
 ---
 
-title: Git operations timeout
-description:
+title: Git operations timeout in Jira Data Center
+description: Set how many seconds Git Integration for Jira waits for git clone and git fetch connections before timing out.
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set how many seconds Git Integration for Jira waits for git clone and git fetch connections before timing out."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [git operations timeout, git clone, git fetch, advanced settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Git operations timeout"
+    nav_order: 180
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Set how many seconds Git Integration for Jira waits for git clone and git fetch connections before timing out"
+    rank_math_description: "Set how many seconds Git Integration for Jira waits for git clone and git fetch connections before timing out."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed/'><b>General Settings</b></a> configuration page.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>VERSION 4.0.1+</b><br> This setting is now moved to the <b>Advanced settings</b> in General settings.
-    </div>
-    </div>
-</div>
+> **Tip:** <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px 0 0; font-size: small;'>VERSION 4.0.1+</b><br> This setting is now moved to the <b>Advanced settings</b> in General settings.
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-git-operations-timeout.png' style='display:block;margin:25px auto;max-width:100%' />
 

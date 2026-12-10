@@ -1,15 +1,40 @@
 ---
 
-title: Indexing queue explainer - Administration
-description:
+title: How the indexing queue works in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
+product: Git Integration for Jira Data Center
+feature: Indexing Queue
+content_type: concept
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: "4.0"
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [indexing queue, reindexing, priorities, task skipping, webhook sleeping, database tables, logging]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Indexing queue explainer – Administration"
+    nav_order: 100
+    nav_parent: "administration-gij-self-managed"
+    page_type: "content"
+    card_icon: "list-check"
+    card_color: "amber"
+    card_description: "Understand how the database-backed reindexing queue works in Data Center, including priorities, task skipping, webhook sleeping and logging"
+    rank_math_description: "Git Integration for Jira Data Center keeps its reindexing queue in the Jira database, where all nodes process tasks by priority and skip duplicate requests."
 ---
 
 <!-- ADMINISTRATION -->
 
-Git Integration for Jira (GIJ) Data Center (DC) and Server v4.0 introduces a new reindexing queue based on using the Jira database. This article provides in-depth details about this queue implementation that may be helpful for Jira administrators.
+Since v4.0, Git Integration for Jira Data Center uses a reindexing queue stored in the Jira database, which every node in the cluster can read and process.
 
 &nbsp;
 
@@ -168,16 +193,7 @@ When a new indexing cycle is started for a repository -- all existing entries ol
     10 -- Remove repository.
     2 -- Git GC.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The reindex priority can be assigned using the <a href='/git-integration-for-jira-data-center/Reindex-POST-API/'>Reindex POST API</a>. Set the <b><i>priority</i></b> parameter to place the task being added at the particular position in the indexing queue.
-    </div>
-    </div>
-</div>
+> **Note:** The reindex priority can be assigned using the <a href='/git-integration-for-jira-data-center/Reindex-POST-API/'>Reindex POST API</a>. Set the <b><i>priority</i></b> parameter to place the task being added at the particular position in the indexing queue.
 
 When a sub-repository (a repository inside an integration) is pushed into the queue - it gets the priority of the base (i.e. – integration) request +1.
 

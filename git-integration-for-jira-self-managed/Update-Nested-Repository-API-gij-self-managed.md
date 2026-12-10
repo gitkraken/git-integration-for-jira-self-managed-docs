@@ -1,24 +1,40 @@
 ---
 
-title: Update Nested Repository API
-description:
+title: Update Nested Repository API for Jira Data Center
+description: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
+post_date: "2022-05-06 14:54:52"
+post_excerpt: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-04
+llms_include: true
+tags: [rest api, repository api, nested repositories, update repository, read-only fields]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Update Nested Repository API"
+    nav_order: 50
+    nav_parent: "repository-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Update the editable settings of a nested repository within an integration with a PUT call to the Repository REST API"
+    rank_math_description: "Update the editable settings of a nested repository in Git Integration for Jira Data Center with a PUT call to the Repository REST API."
 ---
 
-Updates the existing nested repository using the REST API.
+Updates an existing nested repository in Git Integration for Jira using the REST API.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Update Nested Repository API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Update Nested Repository API call.
 
 ### url
 `{JiraBaseURL}/rest/gitplugin/1.0/repository`
@@ -30,16 +46,7 @@ PUT
 
 The Request body is a _JSON_ structure similar to the [Update Existing Repository API](/git-integration-for-jira-data-center/update-existing-repository-gij-self-managed) plus the _**id**_ parameter:
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        In the table below, fields marked with a <b>Read-only</b> flag cannot be changed. Any defined value is ignored.
-    </div>
-    </div>
-</div>
+> **Note:** In the table below, fields marked with a <b>Read-only</b> flag cannot be changed. Any defined value is ignored.
 
 | Field | Description |
 | :--- | :--- |

@@ -1,22 +1,40 @@
 ---
 
-title: Smart commits - Viewing workflows
-description:
+title: Viewing workflows for smart commits in Jira Data Center
+description: "Open View Workflow on a Jira Data Center issue to find the transition names that Git Integration for Jira smart commits use, and how far you can shorten them."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Open View Workflow on a Jira Data Center issue to find the transition names that Git Integration for Jira smart commits use, and how far you can shorten them."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [workflows, transitions, transition names, view workflow, smart commits]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Smart commits – Viewing workflows"
+    nav_order: 40
+    nav_parent: "smart-commits-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "blue"
+    card_description: "Find the transition names to use in smart commits by viewing an issue's workflow, and learn how names are shortened and kept unique"
+    rank_math_description: "Open View Workflow on a Jira Data Center issue to find the transition names that Git Integration for Jira smart commits use, and how far you can shorten them."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Accessing the View workflow feature on the Issue page requires a user or user group to have the <b>View Read-Only Workflow</b> project permissions.
-    </div>
-    </div>
-</div>
+Smart commits in Git Integration for Jira Data Center use an issue's workflow transition names, not its status names. Open **View Workflow** on a Jira issue to see the transition names you can use.
+
+> **Warning:** Accessing the View workflow feature on the Issue page requires a user or user group to have the <b>View Read-Only Workflow</b> project permissions.
 
 
 ![](/wp-content/uploads/gij-gitserver-issue-page-view-workflow-sel.png)
@@ -78,18 +96,9 @@ Both of these transitions are smart commit-friendly and the possible transitions
 *   `#SEND-TO-D...`
 *   `#SEND-TO-B...`
 
-The "..." indicates the truncation with the least character length to have the transition names be recognized as unique by Smart Commits. Any length shorter than this will fail the transition as explained in [**Example 2**](#example-2) above.
+The "..." indicates the truncation with the least character length to have the transition names be recognized as unique by Smart Commits. Any length shorter than this will fail the transition as explained in [**Example 2**](#example-2).
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If a smart commit fails, an email notification is sent to either the Jira user, or to the Git user if a Jira user can't be identified.
-    </div>
-    </div>
-</div>
+> **Info:** If a smart commit fails, an email notification is sent to either the Jira user, or to the Git user if a Jira user can't be identified.
 
 &nbsp;
 * * *

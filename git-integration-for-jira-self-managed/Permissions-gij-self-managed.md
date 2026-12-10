@@ -1,36 +1,42 @@
 ---
 
-title: Permissions
-description:
+title: Jira Permissions for Git Integration for Jira Data Center
+description: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
+post_date: "2022-05-05 15:37:47"
+post_excerpt: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
+product: Git Integration for Jira Data Center
+feature: Permissions
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [permissions, view development tools, permission scheme, developers group, code diffs]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "permissions-gij-self-managed"
+    nav_label: "Permissions"
+    nav_order: 50
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Grant the View Development Tools permission so users see Git Integration for Jira Data Center commit information on Jira issue pages."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Depreciation notes</b>
-        <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0+</b> -- We are dropping support for Jira 7.x.x.<br>
-        <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 3.5.1+</b> -- Dropped support for Internet Explorer 11 browser.<br>
-        <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 2.13.0+</b> -- We are dropping support for Java 7, Jira 6.3 and 6.4.
-    </div>
-    </div>
-</div>
+Users, administrators included, need the **View Development Tools** permission in Jira to see Git Integration for Jira Data Center commit information on Jira issue pages.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Universal Plugin Manager 2.2</b> or later is required to properly install this app.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Depreciation notes</b>
+> <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0+</b> -- We are dropping support for Jira 7.x.x.<br>
+> <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 3.5.1+</b> -- Dropped support for Internet Explorer 11 browser.<br>
+> <b style='background-color:#DEEAFE; padding:1px 5px; color:#0C42A3; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 2.13.0+</b> -- We are dropping support for Java 7, Jira 6.3 and 6.4.
+
+> **Info:** <b>Universal Plugin Manager 2.2</b> or later is required to properly install this app.
 
 &nbsp;
 
@@ -44,18 +50,9 @@ taxonomy:
     <i>Right click <a href='https://gitkraken.wistia.com/medias/ynjggc2wzg'><b>here</b></a> to open this video in a new browser tab for more viewing options.</i>
 </div>
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Users must have ‘<b><i>View Development Tools</i></b>’ permission in order to view commit information on the issue page.
-        <div class="nextpara">
-            Administrators must grant themselves the ‘<b><i>View Development Tools</i></b>’ permission in order to view commit information on the issue pages.</div>
-        </div>
-    </div>
-</div>
+> **Warning:** Users must have ‘<b><i>View Development Tools</i></b>’ permission in order to view commit information on the issue page.
+> <div class="nextpara">
+> Administrators must grant themselves the ‘<b><i>View Development Tools</i></b>’ permission in order to view commit information on the issue pages.</div>
 
 The user needs to be in the developers group to view code diffs when default permission scheme is used.
 

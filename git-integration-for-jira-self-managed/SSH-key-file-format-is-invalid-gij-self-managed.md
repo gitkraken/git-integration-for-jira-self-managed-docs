@@ -1,10 +1,35 @@
 ---
 
-title: SSH key file format is invalid
-description:
+title: SSH key file format is invalid in Git Integration for Jira Data Center
+description: Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira.
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [ssh keys, private key, rsa, pem, puttygen, ssh-keygen]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "SSH key file format is invalid"
+    nav_order: 210
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "red"
+    card_description: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira"
+    rank_math_description: "Fix the SSH key file format is invalid error by generating an RSA private key in OpenSSL PEM format and adding it to Git Integration for Jira."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -66,16 +91,8 @@ Jira admin has provided an SSH public key or an SSH private key with an incorrec
     ssh-keygen -t rsa -b 4096 -m pem -C [your_email@example.com](mailto:your_email@example.com)
     ```
 
-    <div class="bbb-callout bbb--alert">
-      <div class="irow">
-        <div class="ilogobox">
-          <span class="logoimg"></span>
-        </div>
-        <div class="imsgbox">
-          MacOS often incorrectly creates an OpenSSH format certificate. For more details, see information on this <a href='https://serverfault.com/questions/939909/ssh-keygen-does-not-create-rsa-private-key' title='Opens in new tab/window.' target='_blank'><b>common problem</b></a>.
-        </div>
-      </div>
-    </div>
+    > **Warning:** MacOS often incorrectly creates an OpenSSH format certificate. For more details, see information on this <a href='https://serverfault.com/questions/939909/ssh-keygen-does-not-create-rsa-private-key' title='Opens in new tab/window.' target='_blank'><b>common problem</b></a>.
+
     
     **On Windows:**
 
@@ -106,17 +123,8 @@ Jira admin has provided an SSH public key or an SSH private key with an incorrec
 
 5. Provide the private SSH key to the Git Integration for Jira app ➜ **SSH Keys** or when prompted on connecting SSH git repositories in Jira.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

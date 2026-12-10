@@ -1,25 +1,43 @@
 ---
 
-title: Add New Integration Type API (examples)
-description:
+title: Add New Integration Type API examples for Jira Data Center
+description: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise, gitlab, gitlab-self-managed, aws-codecommit, azure-devops, azure-devops-server, gerrit]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, integration api, json examples, integration types, personal access tokens, tracked folders]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Add New Integration Type API (examples)"
+    nav_order: 20
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "See example JSON request bodies for adding an integration of each supported Git host type through the Integration REST API"
+    git_hosts: ["github", "github-enterprise", "gitlab", "gitlab-self-managed", "aws-codecommit", "azure-devops", "azure-devops-server", "gerrit"]
+    rank_math_description: "Copy a request body for adding a GitHub, GitLab, Azure DevOps, AWS CodeCommit, Gerrit, or tracked folder integration to Git Integration for Jira Data Center."
 ---
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Add New Integration Type API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Add New Integration Type API call.
+
 <br>
 
-Below are integration API examples for each integration types:
+Each integration type in Git Integration for Jira Data Center has its own example request body for the Add New Integration Type API.
 
 ### url
 `{JiraBaseURL}/rest/gitplugin/1.0/`**integration**
@@ -33,16 +51,8 @@ Request body is a JSON structure.
 
 For complete reference of the parameters, see [Add New Integration API](/git-integration-for-jira-data-center/add-new-integration-gij-self-managed/).
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        When adding new repositories, we recommend to leave the <code>trustFolderStat</code> setting to <b>false</b> <i>(default)</i>. You can change this setting later on via <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ <b>Edit repository settings</b> in the Manage repositories page.
-    </div>
-    </div>
-</div>
+> **Tip:** When adding new repositories, we recommend to leave the <code>trustFolderStat</code> setting to <b>false</b> <i>(default)</i>. You can change this setting later on via <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ <b>Edit repository settings</b> in the Manage repositories page.
+
 <br>
 
 
@@ -189,17 +199,8 @@ For complete reference of the parameters, see [Add New Integration API](/git-int
 
 ### GERRIT
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Note</b><br>
-        The origin field parameter is required.
-    </div>
-    </div>
-</div>
+> **Warning:** <b>Note</b><br>
+> The origin field parameter is required.
 
 ```json
 {

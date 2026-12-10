@@ -1,11 +1,38 @@
 ---
 
-title: Edit nested repository settings
-description:
+title: Edit nested repository settings in Jira Data Center
+description: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
+post_date: "2025-04-08 09:13:06"
+post_excerpt: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
+product: Git Integration for Jira Data Center
+feature: Nested Repositories
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-04
+llms_include: true
+tags: [nested repositories, repository settings, version 5, main branch, ssl verify, credentials]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Edit nested repository settings"
+    nav_order: 60
+    nav_parent: "managing-repository-or-integration-configuration-gij-self-managed"
+    page_type: "content"
+    card_icon: "folders"
+    card_color: "blue"
+    card_description: "Edit a nested repository's settings in GIJ 5.x and earlier, including repository root, origin, main branch, SSL and feature options"
+    rank_math_description: "Edit a nested repository's root, origin, main branch, SSL Verify, and feature settings in Git Integration for Jira Data Center 5.x and earlier."
 ---
+
+From the Manage repositories configuration page in Git Integration for Jira Data Center, you can edit a nested repository's settings, such as its origin, main branch, and SSL Verify. The steps differ between app versions earlier than 5.x and version 5.x.
 
 ## Pre-GIJ version 5.x.x
 
@@ -37,38 +64,11 @@ Go to the Manage repositories configuration page and navigate to the nested repo
 
 For single connected nested repository integration, click on <img src='/wp-content/uploads/actions-icon.png' /> Actions ➜ **Edit repository** to modify/update nested repository settings.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For Azure DevOps Server and GitHub Enterprise, by default, only PAT is available for editing. Regardless of whether the integration was previously installed with user/password or not.
-    </div>
-    </div>
-</div>
+> **Info:** For Azure DevOps Server and GitHub Enterprise, by default, only PAT is available for editing. Regardless of whether the integration was previously installed with user/password or not.
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        When adding a nested repository to an integration - no SSH key is inherited from the integration because it does not carry the SSH key.
-    </div>
-    </div>
-</div>
+> **Note:** When adding a nested repository to an integration - no SSH key is inherited from the integration because it does not carry the SSH key.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The login credentials are not inherited with nested repositories to interact with external APIs and .git is based on the integration's credentials.
-    </div>
-    </div>
-</div>
+> **Info:** The login credentials are not inherited with nested repositories to interact with external APIs and .git is based on the integration's credentials.
 
 &nbsp;
 

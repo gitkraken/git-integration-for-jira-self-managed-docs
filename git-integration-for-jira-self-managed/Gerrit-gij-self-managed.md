@@ -1,10 +1,36 @@
 ---
 
-title: Gerrit
-description:
+title: Gerrit in Git Integration for Jira Data Center
+description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
+post_date: "2022-05-06 15:03:21"
+post_excerpt: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gerrit]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [gerrit, full feature integration, refspec, single repository, web links, debug logging]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "integration-guides-gij-self-managed"
+    nav_label: "Gerrit"
+    nav_order: 110
+    nav_parent: "integration-guides-gij-self-managed"
+    page_type: "content"
+    card_icon: "plug-connected"
+    card_color: "green"
+    card_description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging"
+    git_hosts: ["gerrit"]
+    rank_math_description: "Connect Gerrit repositories to Jira Data Center with full feature or single repository integration, set web links, and enable debug logging."
 ---
 ![](/wp-content/uploads/gerrit-banner-logo.png)
 
@@ -12,18 +38,8 @@ taxonomy:
 
 ## Integrate Gerrit with Jira Data Center
 
-Quickly learn how to connect Gerrit git repositories via Git Integration for Jira Data Center.
+Gerrit servers connect to Git Integration for Jira Data Center by Host URL and a Gerrit username and password, and single Gerrit repositories connect by their SSH, HTTP, or HTTPS URL.
 For the Jira Cloud version of this document click [Here](/git-integration-for-jira-cloud/gerrit-gij-self-managed)
-
-**What's on this page:**
-- [Integrate Gerrit with Jira Data Center](#integrate-gerrit-with-jira-data-center)
-  - [Using Full feature Integration](#using-full-feature-integration)
-  - [Single Repository (Manually Connect via SSH, HTTP, HTTPS)](#single-repository-manually-connect-via-ssh-http-https)
-  - [Setting Up Gerrit Web Links](#setting-up-gerrit-web-links)
-  - [Viewing Git Commits in Jira Data Center](#viewing-git-commits-in-jira-data-center)
-  - [Default Branch](#default-branch)
-  - [How to enable GetRepositories log response from Gerrit to the Jira log?](#how-to-enable-GetRepositories-log-response-from-Gerrit-to-the-Jira-log)
-  - [More Integration Guides](#more-integration-guides)
 
 <br>
 <hr>
@@ -61,17 +77,7 @@ For the Jira Cloud version of this document click [Here](/git-integration-for-ji
 
         *   For more detailed information on formatting, see <a href='https://git-scm.com/docs/git-fetch' taget='_blank'><b>Git Fetch</b></a>.
 
-            <div class="bbb-callout bbb--note">
-            <div class="irow">
-                <div class="ilogobox">
-                <span class="logoimg"></span>
-                </div>
-                <div class="imsgbox">
-                    <b>Note:</b><br>
-                    <i>The new values will be applied to the subsequent fetches only instead of applying it to the objects that have been already fetched</i>.
-                </div>
-            </div>
-            </div>
+            > **Note:** <i>The new values will be applied to the subsequent fetches only instead of applying it to the objects that have been already fetched</i>.
 
 3.  Click **Connect**. The Auto-connect wizard automatically reads git repositories for import into the git configuration.
 
@@ -107,16 +113,7 @@ Login to your Gerrit account. Obtain the repository URL from the Gerrit reposito
 
 5.  Click **Finish** to complete this process.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The refspec options are not available for single repository connections of Gerrit integration.
-    </div>
-    </div>
-</div>
+> **Info:** The refspec options are not available for single repository connections of Gerrit integration.
 
 The repository is now connected to Jira Data Center.
 
@@ -164,16 +161,7 @@ Most git integrations allow changing of the default branch of the repository/pro
 
 For the case with Gerrit, the default main branch is always “master”.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Main branch for repositories within an integration can only be changed on the git server.
-    </div>
-    </div>
-</div>
+> **Warning:** Main branch for repositories within an integration can only be changed on the git server.
 
 ### How to enable GetRepositories log response from Gerrit to the Jira log?
 

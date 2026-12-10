@@ -1,15 +1,40 @@
 ---
 
-title: Git Roll Up tab - Jira issue page
-description:
+title: Git Roll Up tab in Git Integration for Jira Data Center
+description: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
+product: Git Integration for Jira Data Center
+feature: Git Roll Up Tab
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [git roll up, compare, code diff, commit statistics, summary, issue navigator]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Git Roll Up tab – Jira issue page"
+    nav_order: 10
+    nav_parent: "jira-issue-page-gij-self-managed"
+    page_type: "content"
+    card_icon: "list-details"
+    card_color: "blue"
+    card_description: "Use the Git Roll Up tab on a Jira issue to view commit statistics, compare base and compare versions, see diffs and list related issues"
+    rank_math_description: "The Git Roll Up tab of Git Integration for Jira Data Center shows commit statistics, base-to-compare diffs, and related issues for a Jira issue."
 ---
 
 <!-- jira issue page - git roll up tab documentation -->
 
-The Git Roll Up tab now allows users to view the code diff between the base and the compare versions.
+On a Jira issue, the Git Roll Up tab of Git Integration for Jira Data Center lets users view the code diff between the base and the compare versions.
 
 Open an issue then go to the Git Roll Up tab to view commit statistics, diffs and related issues.
 
@@ -44,16 +69,7 @@ The git commit compare function (_Repository Browser - Compare_) is added into t
 
 *   For example, the JQL will look like `issuekey in (GIT-1851, GIT-1159, GITCL-284, GITCL-254)`.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The Git Roll Up issue tab will find the best matching branch name using the Jira issue key to find it. For example, if you have a branch name of <code>v2.1-ABC-123</code>, that branch will be automatically selected when you open the Git Roll Up issue tab.
-    </div>
-    </div>
-</div>
+> **Info:** The Git Roll Up issue tab will find the best matching branch name using the Jira issue key to find it. For example, if you have a branch name of <code>v2.1-ABC-123</code>, that branch will be automatically selected when you open the Git Roll Up issue tab.
 
 Sort the code statistics by clicking the respective **Sort** button then selecting the required sorting option.
 
@@ -65,16 +81,7 @@ Select roll up options by clicking the respective **Rollup** button.
 
 <img src='/wp-content/uploads/gij-git-rollup-02.png' style='margin:25px auto;max-width:100%;display:block;' />
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To view the code diff of the file, click the corresponding  filename on the <b>Files</b> summary table. A dialog will appear displaying the file diff between the first and last revisions of the commit.
-    </div>
-    </div>
-</div>
+> **Tip:** To view the code diff of the file, click the corresponding  filename on the <b>Files</b> summary table. A dialog will appear displaying the file diff between the first and last revisions of the commit.
 
 &nbsp;
 * * *

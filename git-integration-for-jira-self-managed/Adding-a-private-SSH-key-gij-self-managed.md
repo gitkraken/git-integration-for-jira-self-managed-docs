@@ -1,24 +1,42 @@
 ---
 
-title: Adding a private SSH key
-description:
+title: Adding a private SSH key to Git Integration for Jira Data Center
+description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
+post_date: "2022-05-06 19:07:04"
+post_excerpt: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
+product: Git Integration for Jira Data Center
+feature: SSH Keys
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [ssh keys, private key, passphrase, openssh]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Adding a private SSH key"
+    nav_order: 20
+    nav_parent: "working-with-ssh-keys-gij-self-managed"
+    page_type: "content"
+    card_icon: "key"
+    card_color: "blue"
+    card_description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration"
+    rank_math_description: "Add a private SSH key, with an optional passphrase, on the SSH keys page of the Git Integration for Jira configuration."
 ---
+
+Add a private SSH key to Git Integration for Jira Data Center on the **SSH keys** page under Git ➜ **Manage repositories**, with the key's passphrase if it has one.
 
 ![Manage git integration for jira highlighting sidebar SSH keys menu item](/wp-content/uploads/gij-gitserver-add-ssh-keys.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0+</b> OpenSSH is now fully supported.
-    </div>
-    </div>
-</div>
+> **Info:** <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0+</b> OpenSSH is now fully supported.
 
 1.  From your Jira dashboard menu, go to Git ➜ **Manage repositories**. On the sidebar under _Git Integration for Jira_, select **SSH keys**.
 

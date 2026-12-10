@@ -1,33 +1,50 @@
 ---
 
-title: Reindex GET API
-description:
+title: Reindex GET API in Git Integration for Jira Data Center
+description: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, reindex api, reindex status, thread id, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Reindex GET API"
+    nav_order: 20
+    nav_parent: "reindex-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Track the messages and status of a reindex thread, for one repository or all, with the Reindex GET REST API"
+    rank_math_description: "The Reindex GET REST API in Git Integration for Jira Data Center reports the messages and status of a reindex thread, for one repository or all."
 ---
 
-Use this method to track messages for a particular thread.
+Use the Reindex GET API to track messages for a particular Git Integration for Jira indexer thread.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <ol style='margin-bottom:-20px;'>
-            <li>Jira <b>administrators</b></li>
-            <li>Jira user who has <b>all</b> of the following:
-                <ol type='a'>
-                    <li><b>View/browse permissions</b> to the project;</li>
-                    <li><b>View Development Tools permissions</b> to the same project; and</li>
-                    <li>The repository is <b>associated</b> to the project.</li>
-                </ol>
-            </li>
-        </ol>
-    </div>
-    </div>
-</div>
+> **Warning:**
+> <ol style='margin-bottom:-20px;'>
+> <li>Jira <b>administrators</b></li>
+> <li>Jira user who has <b>all</b> of the following:
+> <ol type='a'>
+> <li><b>View/browse permissions</b> to the project;</li>
+> <li><b>View Development Tools permissions</b> to the same project; and</li>
+> <li>The repository is <b>associated</b> to the project.</li>
+> </ol>
+> </li>
+> </ol>
 
 &nbsp;
 

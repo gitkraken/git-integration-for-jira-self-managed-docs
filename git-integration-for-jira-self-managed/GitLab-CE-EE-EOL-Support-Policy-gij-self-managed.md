@@ -1,10 +1,33 @@
 ---
 
-title: GitLab CE/EE EOL Support Policy
-description:
+title: GitLab CE/EE EOL Support Policy for Jira Data Center Integrations
+description: "If you connect self-managed GitLab CE or EE to Git Integration for Jira Data Center, check GitLab's release support and security backport policy."
+post_date: "2022-05-05 22:26:34"
+post_excerpt: "If you connect self-managed GitLab CE or EE to Git Integration for Jira Data Center, check GitLab's release support and security backport policy."
+product: Git Integration for Jira Data Center
+feature: Policies (EOL / SLA)
+content_type: policy
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [gitlab-self-managed]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2022-11
+llms_include: true
+tags: [gitlab ce/ee, support policy, security backports, patch releases]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "git-services-support-page"
+    nav_label: "GitLab CE/EE EOL Support Policy"
+    nav_order: 20
+    nav_parent: "git-services-support-page"
+    page_type: "content"
+    git_hosts: ["gitlab-self-managed"]
+    rank_math_description: "If you connect self-managed GitLab CE or EE to Git Integration for Jira Data Center, check GitLab's release support and security backport policy."
 ---
 
 GitLab’s current policy is to support one stable release at any given time, but for medium-level security issues, GitLab may backport security fixes to the previous two monthly releases. For critical security issues, there is precedent to backport security fixes to even more monthly releases of GitLab. This decision is made on a case-by-case basis.

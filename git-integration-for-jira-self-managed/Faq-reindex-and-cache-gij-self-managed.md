@@ -1,15 +1,40 @@
 ---
 
-title: Reindex and cache FAQ
-description:
+title: Reindex and cache FAQ for Jira Data Center
+description: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
+post_date: "2022-06-12 09:34:08"
+post_excerpt: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
+product: Git Integration for Jira Data Center
+feature: Indexing (Reindex)
+content_type: faq
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [reindex, cache, indexes, webhooks, scheduled jobs, git notes]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "Reindex and cache FAQ"
+    nav_order: 110
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "refresh"
+    card_color: "purple"
+    card_description: "Answers to questions about what reindexing does, controlling and triggering reindex, rebuilding plugin indexes and clearing the app cache manually"
+    rank_math_description: "Find out what a reindex does in Git Integration for Jira Data Center, how to trigger one sooner, and how to rebuild the indexes or clear the app cache."
 ---
 
-This page contains related questions about git notes, reindex tracking and control.
+A reindex in Git Integration for Jira Data Center updates the local repository from the remote and updates the local indexes that hold information about every commit. Synchronization runs as a background job, GitRevisionIndexerJob, so new commits appear after its next run, and webhooks or the Reindex API can start a reindex sooner.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=Reindex%20issues%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [What does re-index do?](#what-does-re-index-do)
 - [Is there any way to control the reindex?](#is-there-any-way-to-control-the-reindex)
@@ -77,16 +102,7 @@ If you think that the Git indexes are corrupt and needed to be completely rebuil
 
 On the next startup, the app will create the above folders again.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have large Git repositories, please do this after prime time.
-    </div>
-    </div>
-</div>
+> **Warning:** If you have large Git repositories, please do this after prime time.
 
 &nbsp;
 
@@ -114,17 +130,8 @@ If you think that the Git caches are corrupt and needed to be removed, please do
 
 8.  Click **Reindex All**.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>The above solution also applies to:</b><br>
-        Commit information that are not shown for commits having issue key(s) in its message that were already indexed.
-    </div>
-    </div>
-</div>
+> **Info:** <b>The above solution also applies to:</b><br>
+> Commit information that are not shown for commits having issue key(s) in its message that were already indexed.
 
 &nbsp;
 
@@ -144,16 +151,7 @@ Yes  –  use the following url:
 
 ... where `\<JIRA\_BASE\_URL\>` is your domain host and `\<SECRET|_KEY\>` is your webhook secret key. The secret key can be found in your GIJ Webhooks page.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The reindex process won't start if reindex is already running.
-    </div>
-    </div>
-</div>
+> **Info:** The reindex process won't start if reindex is already running.
 
 #### The git notes are still not visible in Jira. What should I do?
 

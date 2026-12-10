@@ -1,11 +1,38 @@
 ---
 
-title: Glossary and terms
-description:
+title: Glossary and terms for Git Integration for Jira Data Center
+description: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
+post_date: "2022-05-06 17:57:56"
+post_excerpt: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
+product: Git Integration for Jira Data Center
+feature: Glossary
+content_type: reference
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [glossary, terms, issue key, lucene indexes, gitrevisionindexerjob]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Glossary and terms"
+    nav_order: 270
+    nav_parent: "documentation-gij-self-managed"
+    page_type: "content"
+    card_icon: "vocabulary"
+    card_color: "blue"
+    card_description: "Look up definitions of Git and Jira terms used in the docs, such as branch, issue key, local repository clone, Lucene indexes and GitRevisionIndexerJob"
+    rank_math_description: "Look up the Git and Jira terms used in the Git Integration for Jira Data Center docs, such as issue key, local repository clone, and Lucene indexes."
 ---
+
+Git Integration for Jira Data Center documentation uses the following Git, Jira, and indexing terms.
 
 ### Git
 
@@ -55,16 +82,7 @@ For every configured repository, this process do the following:
 
 *   Updates the lucene indexes with commits added recently
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Due to the async structure of the Git Integration for Jira app, commits that have been registered with index become visible after the revision indexer job has been executed. To show commits immediately, you have to start the reindex manually.
-    </div>
-    </div>
-</div>
+> **Note:** Due to the async structure of the Git Integration for Jira app, commits that have been registered with index become visible after the revision indexer job has been executed. To show commits immediately, you have to start the reindex manually.
 
 &nbsp;
 * * *

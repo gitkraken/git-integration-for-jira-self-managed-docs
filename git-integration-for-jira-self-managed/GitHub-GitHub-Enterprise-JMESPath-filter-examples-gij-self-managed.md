@@ -1,17 +1,43 @@
 ---
 
-title: GitHub.com | GitHub Enterprise JMESPath filter examples
-description:
+title: GitHub.com and GitHub Enterprise JMESPath Filters in Jira Data Center
+description: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
+post_date: "2022-05-06 15:23:08"
+post_excerpt: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
+product: Git Integration for Jira Data Center
+feature: JMESPath Filters
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [github, github-enterprise]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [jmespath, github, github enterprise, repository filters]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "how-to-articles-gij-self-managed"
+    nav_label: "GitHub.com | GitHub Enterprise JMESPath filter examples"
+    nav_order: 10
+    nav_parent: "working-with-jmespath-filters-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-github"
+    card_color: "amber"
+    card_description: "Use example JMESPath expressions to include or exclude GitHub.com and GitHub Enterprise repositories by name when adding an integration"
+    git_hosts: ["github", "github-enterprise"]
+    rank_math_description: "When you add a GitHub.com or GitHub Enterprise integration to Git Integration for Jira Data Center, a JMESPath filter can pick repositories by name."
 ---
 
 ![](/wp-content/uploads/gij-github-mobile-logo-dark.png)
 
 &nbsp;
 
-An optional JMESPath filter can be configured when adding GitHub integrations.
+In Git Integration for Jira Data Center, an optional JMESPath filter can be configured when adding GitHub integrations.
 
 &nbsp;
 
@@ -43,27 +69,9 @@ Lists repositories with the names that start with `'git'` or end with `'test'`.
 
 &nbsp;
 
-<div class="bbb-callout bbb--note">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
-    </div>
-    </div>
-</div>
+> **Note:** The <code>!condition</code> must be wrapped in a parenthesis so it won’t invert the whole expression.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Do note that the declared string format is case-sensitive.
-    </div>
-    </div>
-</div>
+> **Info:** Do note that the declared string format is case-sensitive.
 
 &nbsp;
 <hr>

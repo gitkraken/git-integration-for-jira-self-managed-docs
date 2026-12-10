@@ -1,13 +1,39 @@
 ---
 
-title: Adding a repository hosted on Windows Servers or Windows Network Share (Admins)
-description:
+title: Adding a Windows-hosted repository to Jira Data Center (Admins)
+description: "Connect a Git repository on a Windows server or network share to Git Integration for Jira Data Center, set Enable Fetches, and test the path with git clone."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Connect a Git repository on a Windows server or network share to Git Integration for Jira Data Center, set Enable Fetches, and test the path with git clone."
+product: Git Integration for Jira Data Center
+feature: Integrations
+content_type: integration
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [windows-network-share]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [windows network share, windows server, enable fetches, network path, git clone]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Adding a repository hosted on Windows Servers or Windows Network Share (Admins)"
+    nav_order: 40
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-windows"
+    card_color: "blue"
+    card_description: "Connect a Git repository hosted on a Windows server or network share, set Enable Fetches correctly and verify the path by cloning it"
+    git_hosts: ["windows-network-share"]
+    rank_math_description: "Connect a Git repository on a Windows server or network share to Git Integration for Jira Data Center, set Enable Fetches, and test the path with git clone."
 ---
 
-Add a new network share or Windows server hosted repository via the Connect to Git Repository wizard.
+Add a new network share or Windows server hosted repository to Git Integration for Jira Data Center via the Connect to Git Repository wizard.
 
 The wizard will continue without errors if the following conditions are met:
 
@@ -24,7 +50,7 @@ Under **Repository Settings**, set _**Enable Fetches**_ option to `Git repos
 
 <img src='/wp-content/uploads/gij-gitserver-edit-repocfg-fetches-sel2.png' style='display:block;margin:25px auto;max-width:100%' />
 
-Considering the above conditions, verify if the repository can be cloned successfully using the network path. With the server which hosts Jira, start the command-line session under the same user which Jira is running on.
+Considering the conditions, verify if the repository can be cloned successfully using the network path. With the server which hosts Jira, start the command-line session under the same user which Jira is running on.
 
 For example:
 

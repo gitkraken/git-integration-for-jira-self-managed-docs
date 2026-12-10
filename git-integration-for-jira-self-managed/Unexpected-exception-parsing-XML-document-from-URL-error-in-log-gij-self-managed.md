@@ -1,10 +1,35 @@
 ---
 
 title: Unexpected exception parsing XML document from URL error in log
-description:
+description: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
+post_date: "2022-05-05 20:27:23"
+post_excerpt: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
+product: Git Integration for Jira Data Center
+feature: Troubleshooting
+content_type: troubleshooting
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-12
+llms_include: true
+tags: [plugin cache, xml parsing, osgi, app not enabling]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "troubleshooting-articles-gij-self-managed"
+    nav_label: "Unexpected exception parsing XML document from URL error in log"
+    nav_order: 250
+    nav_parent: "troubleshooting-articles-gij-self-managed"
+    page_type: "content"
+    card_icon: "alert-triangle"
+    card_color: "red"
+    card_description: "Fix the Unexpected exception parsing XML document from URL error that can stop the app from enabling by clearing the corrupted Jira plugins cache"
+    rank_math_description: "If the Unexpected exception parsing XML document from URL error stops Git Integration for Jira Data Center from enabling, clear the Jira plugins cache."
 ---
 
 <!-- TROUBLESHOOTING -->
@@ -97,17 +122,8 @@ For more information - see this Atlassian Community article: [UPM: Unexpected e
 
 <br>
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b>Contact Us</b><br>
-        If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
-    </div>
-    </div>
-</div>
+> **Info:** <b>Contact Us</b><br>
+> If you still have a question - reach out to our <a href='https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/'>Support Desk</a> or email us at <a href='mailto:gijsupport@gitkraken.com'>gijsupport@gitkraken.com</a>.
 
 &nbsp;
 

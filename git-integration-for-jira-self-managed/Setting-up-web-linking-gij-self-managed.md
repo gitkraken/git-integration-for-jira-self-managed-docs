@@ -1,37 +1,44 @@
 ---
 
-title: Setting up web linking
-description:
+title: Setting up web linking in Git Integration for Jira Data Center
+description: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
+product: Git Integration for Jira Data Center
+feature: Web Linking
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [web linking, git commits tab, auto-connect, video]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Setting up web linking"
+    nav_order: 80
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "world-www"
+    card_color: "blue"
+    card_description: "Configure web linking so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab setups"
+    rank_math_description: "Set up web linking in Git Integration for Jira Data Center so commits in the Git Commits tab link to your Git host, with a video for GitHub and GitLab."
 ---
 
 <!-- getting started -->
 
-The web linking feature adds links to your git hosting provider directly into the _**Git Commits**_ tab.
+The web linking feature of Git Integration for Jira Data Center adds links to your git hosting provider directly into the _**Git Commits**_ tab.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For manually connected integration, configure web linking options while adding/editing repository settings so that commits can include links to the git host pages.
-    </div>
-    </div>
-</div>
+> **Info:** For manually connected integration, configure web linking options while adding/editing repository settings so that commits can include links to the git host pages.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Web linking is automatically configured for repositories added via Auto-connect integration.
-    </div>
-    </div>
-</div>
+> **Tip:** Web linking is automatically configured for repositories added via Auto-connect integration.
 
 &nbsp;
 

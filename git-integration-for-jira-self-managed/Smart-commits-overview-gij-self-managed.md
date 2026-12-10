@@ -1,15 +1,40 @@
 ---
 
-title: Smart commits overview
-description:
+title: Smart commits overview in Git Integration for Jira Data Center
+description: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
+post_date: "2022-05-05 20:20:56"
+post_excerpt: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
+product: Git Integration for Jira Data Center
+feature: Smart Commits
+content_type: concept
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [smart commits, commit messages, syntax, email matching, workflow transitions]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "features-gij-self-managed"
+    nav_label: "Smart commits overview"
+    nav_order: 120
+    nav_parent: "features-gij-self-managed"
+    page_type: "content"
+    card_icon: "git-commit"
+    card_color: "purple"
+    card_description: "Get an overview of smart commits, their basic syntax and the configuration requirements for acting on Jira issues from commit messages"
+    rank_math_description: "A smart commit message in Git Integration for Jira Data Center names a Jira issue key and a command, such as time tracking or closing an issue."
 ---
 
 ### Introduction
 
-Smart commits allows your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
+Smart commits in Git Integration for Jira Data Center allow your team to perform actions on Jira issues from a single commit. Users can enter the issue key and the desired action such as time tracking or closing an issue.
 
 The Git Integration for Jira app, the smart commit processing is **active by default** and can be enabled/disabled via the repository configuration:
 
@@ -26,16 +51,7 @@ The basic syntax for a smart commit message is:
 
 **\<ISSUE\_KEY\>** _\<ignored text\>_ **\#\<command\>** _\<optional command\_params\>_
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For more information on the Smart Commits feature, see <a href='/git-integration-for-jira-data-center/smart-commits-gij-self-managed/'>Documentation: Smart commits</a>.
-    </div>
-    </div>
-</div>
+> **Info:** For more information on the Smart Commits feature, see <a href='/git-integration-for-jira-data-center/smart-commits-gij-self-managed/'>Documentation: Smart commits</a>.
 
 * * *
 
@@ -87,16 +103,7 @@ The commit status shown on the Issue page depends on the Smart Commits setting t
 * * *
 &nbsp;
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Need to know more?  Read further at  <a href='/git-integration-for-jira-data-center/smart-commits-gij-self-managed'>Documentation: Smart commits</a>.
-    </div>
-    </div>
-</div>
+> **Tip:** Need to know more?  Read further at  <a href='/git-integration-for-jira-data-center/smart-commits-gij-self-managed'>Documentation: Smart commits</a>.
 
 &nbsp;
 

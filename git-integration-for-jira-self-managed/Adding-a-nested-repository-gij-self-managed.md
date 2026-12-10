@@ -1,11 +1,38 @@
 ---
 
-title: Adding and connecting a nested repository
-description:
+title: Adding and connecting a nested repository in Jira Data Center
+description: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
+post_date: "2025-04-08 09:13:06"
+post_excerpt: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Nested Repositories
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2025-04
+llms_include: true
+tags: [nested repositories, git submodule, plain git repository, add integration, personal access token]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Adding and connecting a nested repository"
+    nav_order: 10
+    nav_parent: "nested-repository-gij-self-managed"
+    page_type: "content"
+    card_icon: "folders"
+    card_color: "blue"
+    card_description: "Add a nested repository with git submodule and connect it, or an integration that contains nested repositories, in GIJ 5.x and earlier"
+    rank_math_description: "Add a nested repository as a git submodule, then connect it, or an integration that contains nested repositories, to Git Integration for Jira Data Center."
 ---
+
+A nested repository is added to its parent repository as a git submodule, then connected to Git Integration for Jira Data Center much like a plain Git repository. You can also connect an integration that contains nested repositories.
 
 ### Adding a nested repository with Git Submodule
 
@@ -21,16 +48,7 @@ While, GitHub does not allow nested repositories (Git doesn't allow this for bar
 
 3.  Commit (`.gitmodules` and `\<sub_repo\>`), push and you're done.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        The <code>git submodule add</code> command works on most Git services that supports it. Check with your Git service documentation on how to add a submodule.
-    </div>
-    </div>
-</div>
+> **Tip:** The <code>git submodule add</code> command works on most Git services that supports it. Check with your Git service documentation on how to add a submodule.
 
 &nbsp;
 

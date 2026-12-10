@@ -1,10 +1,35 @@
 ---
 
-title: Git notes
-description:
+title: Git notes in Git Integration for Jira Data Center
+description: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
+post_date: "2022-05-06 18:58:06"
+post_excerpt: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
+product: Git Integration for Jira Data Center
+feature: Linking Commits to Issues
+content_type: how-to
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [git notes, issue keys, smart commits, tortoisegit, indexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Git notes"
+    nav_order: 20
+    nav_parent: "linking-git-commits-to-jira-issues-gij-self-managed"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "blue"
+    card_description: "Add Jira issue keys and smart commit actions to existing commits with git notes, from the command line or with TortoiseGit, so they get indexed"
+    rank_math_description: "Git Integration for Jira Data Center indexes issue keys and smart commit actions in git notes, so you can link commits without editing their messages."
 ---
 
 The Git Integration for Jira app displays <a href='https://git-scm.com/docs/git-notes' target='_blank'>git notes</a> in the **Git Commits** tab:
@@ -17,16 +42,7 @@ Smart commit actions are also supported in git notes.
 
 Each commit can only have one git note per namespace. There can be multiple note namespaces per commit. These note namespaces are automatically indexed.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Git notes are sorted by name.
-    </div>
-    </div>
-</div>
+> **Info:** Git notes are sorted by name.
 
 **Guidelines for adding new git notes:**
 
@@ -34,16 +50,7 @@ Each commit can only have one git note per namespace. There can be multiple not
 
 *   git notes can be added to old commits which is already indexed – but does not have an issue key.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For old commits that are already indexed and have issue key(s) in commit message - see <a href='/git-integration-for-jira-data-center/faq-reindex-and-cache-gij-self-managed/#how-do-i-clear-the-git-integration-for-jira-app-cache-manually'>How do I clear the Git Integration Plugin for Jira cache manually?</a> FAQ article.
-    </div>
-    </div>
-</div>
+> **Info:** For old commits that are already indexed and have issue key(s) in commit message - see <a href='/git-integration-for-jira-data-center/faq-reindex-and-cache-gij-self-managed/#how-do-i-clear-the-git-integration-for-jira-app-cache-manually'>How do I clear the Git Integration Plugin for Jira cache manually?</a> FAQ article.
 
 ```powershell
 git notes add -m 'TST-3 is also fixed' 107af254
@@ -51,16 +58,7 @@ git show -s 107af254
 git push origin refs/notes/*
 ```
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        GitHub and GitLab don't display Git notes. However, notes can be fetched from and pushed to both services.
-    </div>
-    </div>
-</div>
+> **Tip:** GitHub and GitLab don't display Git notes. However, notes can be fetched from and pushed to both services.
 
 ### Bonus: Adding git notes with TortoiseGit
 

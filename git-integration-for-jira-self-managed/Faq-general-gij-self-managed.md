@@ -1,15 +1,40 @@
 ---
 
-title: General FAQ
-description:
+title: General FAQ for Git Integration for Jira Data Center
+description: "Get answers about Git Integration for Jira Data Center, how Git and Jira work together, Jira version compatibility, and finding the correct Jira user name."
+post_date: "2022-06-11 13:57:28"
+post_excerpt: "Get answers about Git Integration for Jira Data Center, how Git and Jira work together, Jira version compatibility, and finding the correct Jira user name."
+product: Git Integration for Jira Data Center
+feature: FAQ
+content_type: faq
+audience: all
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2023-06
+llms_include: true
+tags: [git basics, product features, jira compatibility, version history]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "frequently-asked-questions-gij-self-managed"
+    nav_label: "FAQ – General"
+    nav_order: 30
+    nav_parent: "frequently-asked-questions-gij-self-managed"
+    page_type: "content"
+    card_icon: "help-circle"
+    card_color: "purple"
+    card_description: "Learn what Git and Git Integration for Jira are, how Git and Jira work together, Jira version compatibility and how to find the Jira user name"
+    rank_math_description: "Get answers about Git Integration for Jira Data Center, how Git and Jira work together, Jira version compatibility, and finding the correct Jira user name."
 ---
 
-This page contains frequently asked questions by users in general.
+Git Integration for Jira Data Center shows the commits, branches, pull/merge requests, and tags from your Git server in Jira issues.
 
-Use the FAQ below to find answers to common questions. Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=General%20question%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you don't see what you're looking for.
+Feel free to contact our support team ([gijsupport@gitkraken.com](mailto:gijsupport@gitkraken.com?subject=General%20question%20-)) or visit our [support portal](https://help.gitkraken.com/git-integration-for-jira-data-center/gij-self-hosted-contact-support/) if you do not see what you're looking for.
 
 - [What is git?](#what-is-git)
 - [What is Git Integration for Jira app?](#what-is-git-integration-for-jira-app)
@@ -31,7 +56,7 @@ Git relies heavily on branching and merging. Branching is making a temporary co
 
 #### What is Git Integration for Jira app?
 
-This is an app for Jira that mashes together data from a Git server with your Jira instance. It let's people see code in Git in context with Jira issues.
+Git Integration for Jira is an app for Jira that mashes together data from a Git server with your Jira instance. It lets people see code in Git in context with Jira issues.
 
 As time goes on, a lot interesting features are added to improve your git experience:
 
@@ -73,16 +98,7 @@ We test this on huge Git repositories in large Jira instances. Over 5000 organiz
 
 Some versions of the Git Integration for Jira app are compatible with specific versions of Jira. For example, VERSION 3.8.1 is compatible with Jira Server versions 7.13.0 to 8.19.1.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        As of <b>v4.0+</b>, support for Jira 7+ is dropped.
-    </div>
-    </div>
-</div>
+> **Info:** As of <b>v4.0+</b>, support for Jira 7+ is dropped.
 
 For a more comprehensive view, see [**Git Integration for Jira app: Version History »**](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?hosting=datacenter&tab=versions).
 

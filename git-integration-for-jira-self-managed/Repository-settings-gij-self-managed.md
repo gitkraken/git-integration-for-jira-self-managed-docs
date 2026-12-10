@@ -1,34 +1,42 @@
 ---
 
-title: Repository settings (General setting)
-description:
+title: Repository settings in Git Integration for Jira Data Center
+description: "Set the maximum number of open pack files Git Integration for Jira uses, within your operating system limit, to tune performance."
+post_date: "2022-05-05 18:46:09"
+post_excerpt: "Set the maximum number of open pack files Git Integration for Jira uses, within your operating system limit, to tune performance."
+product: Git Integration for Jira Data Center
+feature: General Settings
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [max open pack files, repository settings, performance, advanced settings]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "administration-gij-self-managed"
+    nav_label: "Repository settings (General setting)"
+    nav_order: 140
+    nav_parent: "general-settings-gij-self-managed"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "amber"
+    card_description: "Set the maximum number of open pack files Git Integration for Jira uses, within your operating system limit, to tune performance"
+    rank_math_description: "Set the maximum number of open pack files Git Integration for Jira uses, within your operating system limit, to tune performance."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
-    </div>
-    </div>
-</div>
+> **Info:** This setting is part of the <a href='/git-integration-for-jira-data-center/general-settings-gij-self-managed'><b>General Settings</b></a> configuration page.
 
-<div class="bbb-callout bbb--tip">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0.1+</b><br>
-        This setting is now moved to the <b>Advanced settings</b> in General settings.
-    </div>
-    </div>
-</div>
+> **Tip:** <b style='background-color:#E2FCEF; padding:1px 5px; color:#006745; border-radius:3px; margin: 0 5px; font-size: small;'>VERSION 4.0.1+</b><br>
+> This setting is now moved to the <b>Advanced settings</b> in General settings.
+
 <br>
 
 <img src='/wp-content/uploads/gij-gitserver-gencfg-repo-max-open-pack-files.png' style='display:block;max-width:100%;margin:25px auto' />

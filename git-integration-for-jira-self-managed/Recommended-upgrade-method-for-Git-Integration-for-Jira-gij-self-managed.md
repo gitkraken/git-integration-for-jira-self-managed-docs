@@ -1,24 +1,40 @@
 ---
 
 title: Recommended upgrade method for Git Integration for Jira
-description:
+description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
+post_date: "2022-05-06 18:45:27"
+post_excerpt: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
+product: Git Integration for Jira Data Center
+feature: Upgrades and Migration
+content_type: install
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira System Administrator]
+version_required: all
+status: GA
+last_verified: 2024-09
+llms_include: true
+tags: [upgrade, backup, bulk export, ssh keys, reinstall]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Recommended upgrade method for Git Integration for Jira"
+    nav_order: 120
+    nav_parent: "getting-started-for-git-administrators-gij-self-managed"
+    page_type: "content"
+    card_icon: "arrow-big-up-lines"
+    card_color: "blue"
+    card_description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall"
+    rank_math_description: "Upgrade Git Integration for Jira with minimal risk by backing up Jira, exporting repository configuration and SSH keys, or doing a clean reinstall."
 ---
 
 <!-- getting started -->
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        For full list of features, version history and supported Jira version of the Git for Jira app, see <a href='https://marketplace.atlassian.com/plugins/com.xiplink.jira.git.jira_git_plugin/versions' target='_blank'><b>Git Integration for Jira app Version History</b></a>.
-    </div>
-    </div>
-</div>
+> **Info:** For full list of features, version history and supported Jira version of the Git for Jira app, see <a href='https://marketplace.atlassian.com/plugins/com.xiplink.jira.git.jira_git_plugin/versions' target='_blank'><b>Git Integration for Jira app Version History</b></a>.
 
 If you have installed the Git Integration for Jira app with versions prior to v2.10.2, perform the following steps to upgrade with minimal risk:
 
@@ -62,16 +78,7 @@ Make sure to do a backup of the Git repositories connection configuration.
 
         ![](/wp-content/uploads/gij-add-ssh-key-loc-test-c.png)
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        If you have several large repositories and have a problem with exceeded timeout, we recommend that you use our <a href='/git-integration-for-jira-data-center/tracked-folders-gij-self-managed'>Tracked folders integration</a> feature to scan local folders at once and import repositories automatically.
-    </div>
-    </div>
-</div>
+> **Info:** If you have several large repositories and have a problem with exceeded timeout, we recommend that you use our <a href='/git-integration-for-jira-data-center/tracked-folders-gij-self-managed'>Tracked folders integration</a> feature to scan local folders at once and import repositories automatically.
 
 &nbsp;
 

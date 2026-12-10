@@ -1,24 +1,40 @@
 ---
 
-title: Add New Integration API
-description:
+title: Add New Integration API in Git Integration for Jira Data Center
+description: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
+post_date: "2022-05-06 14:46:22"
+post_excerpt: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, integration api, add integration, parameters, post request]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Add New Integration – API"
+    nav_order: 10
+    nav_parent: "integration-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Add a new Git host integration to the repository configuration with a POST call to the Integration REST API, with every request parameter explained"
+    rank_math_description: "Add a Git host integration to Git Integration for Jira Data Center with a POST call to the Integration REST API, and see what each request parameter does."
 ---
 
-Adds a new integration to the git configuration list via the API call.
+The Add New Integration API adds a new integration to the Git Integration for Jira Data Center git configuration list.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Only Jira admins can perform the Add New Integration API call.
-    </div>
-    </div>
-</div>
+> **Warning:** Only Jira admins can perform the Add New Integration API call.
 
 &nbsp;
 

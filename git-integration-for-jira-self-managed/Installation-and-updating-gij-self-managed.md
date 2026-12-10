@@ -1,13 +1,38 @@
 ---
 
-title: Installation and updating
-description:
+title: Installing updates to Git Integration for Jira Data Center
+description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
+post_date: "2022-05-06 18:27:40"
+post_excerpt: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
+product: Git Integration for Jira Data Center
+feature: Upgrades and Migration
+content_type: install
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [n/a]
+role_required: [Jira System Administrator]
+version_required: all
+status: GA
+last_verified: 2023-08
+llms_include: true
+tags: [update, upgrade, upm, manage apps, upload app]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "documentation-gij-self-managed"
+    nav_label: "Installation and updating"
+    nav_order: 40
+    nav_parent: "installation-gij-self-managed"
+    page_type: "content"
+    card_icon: "arrow-big-up-lines"
+    card_color: "blue"
+    card_description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app"
+    rank_math_description: "Update Git Integration for Jira through the Universal Plugin Manager, automatically with the Upgrade button or manually by uploading the app."
 ---
 
-For upgrade installations, it can be easily done via Universal Plugin Manager (**Manage apps**).
+Jira administrators update Git Integration for Jira Data Center through the Universal Plugin Manager (**Manage apps**).
 
 There are two ways to do this:
 
@@ -19,16 +44,7 @@ There are two ways to do this:
 
     ![](/wp-content/uploads/gij-docs-installation-git-addon-update-upm-manual-c.png)
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To manually update the Git Integration for Jira app, the user must have the <b>Jira System Administrators</b>global permission.
-    </div>
-    </div>
-</div>
+> **Warning:** To manually update the Git Integration for Jira app, the user must have the <b>Jira System Administrators</b>global permission.
 
 Watch the video below on how to update your version of Git Integration for Jira app via UPM (Universal Plugin Manager).
 

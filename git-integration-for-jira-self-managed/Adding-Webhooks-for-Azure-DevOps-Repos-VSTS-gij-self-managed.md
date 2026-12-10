@@ -1,29 +1,48 @@
 ---
 
-title: Adding Webhooks for Azure DevOps Repos | VSTS
-description:
+title: Azure DevOps Repos (VSTS) Service Hooks for Jira Data Center
+description: "Azure DevOps service hooks for code pushed, pull request created, and pull request updated events trigger a reindex in Git Integration for Jira Data Center."
+post_date: "2022-05-06 15:53:52"
+post_excerpt: "Azure DevOps service hooks for code pushed, pull request created, and pull request updated events trigger a reindex in Git Integration for Jira Data Center."
+product: Git Integration for Jira Data Center
+feature: Webhooks
+content_type: how-to
+audience: admin
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [azure-devops]
+role_required: [Jira Administrator]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [webhooks, service hooks, pull request webhooks, code pushed, http header, reindexing]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "hooks-and-webhooks-gij-self-managed"
+    nav_label: "Adding Webhooks for Azure DevOps Repos | VSTS"
+    nav_order: 50
+    nav_parent: "webhooks-gij-self-managed"
+    page_type: "content"
+    card_icon: "brand-azure"
+    card_color: "green"
+    card_description: "Create Azure DevOps or VSTS service hooks for code pushed and pull request events so Jira reindexes your repositories right away"
+    git_hosts: ["azure-devops"]
+    rank_math_description: "Azure DevOps service hooks for code pushed, pull request created, and pull request updated events trigger a reindex in Git Integration for Jira Data Center."
 ---
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
-        <div class='nextpara'>Supported webhook events:</div>
-        <ul style='margin-bottom:0px;'>
-            <li>Code pushed</li>
-            <li>Pull request created</li>
-            <li>Pull request updated</li>
-            <li>Pull request merge attempted</li>
-        </ul>
-    </div>
-    </div>
-</div>
+An Azure DevOps service hook for the **Code pushed** event, pointed at the Git Integration for Jira Data Center webhook URL, makes the app reindex your repositories when code is pushed. Pull requests need 2 more service hooks, for **Pull request created** and **Pull request updated**.
+
+> **Info:** Pull request webhooks are now supported. See <a href='#pull-request-webhooks'>details</a> on this page.
+> <div class='nextpara'>Supported webhook events:</div>
+> <ul style='margin-bottom:0px;'>
+> <li>Code pushed</li>
+> <li>Pull request created</li>
+> <li>Pull request updated</li>
+> <li>Pull request merge attempted</li>
+> </ul>
 
 <div class='embed-container embed-container--16-10'>
     <iframe width='709' height='443' src='https://fast.wistia.com/embed/iframe/61wl72vp91?videoFoam=true' frameborder='0' allowfullscreen ></iframe>
@@ -35,16 +54,7 @@ taxonomy:
 
 &nbsp;
 
-<div class="bbb-callout bbb--error">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        Before you can proceed with the steps outlined on this guide, webhooks must be enabled in the Git Integration for Jira app repository configuration for your Jira instance. For more details, see <a href='/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed'><b>Webhooks - Getting Started</b></a>.
-    </div>
-    </div>
-</div>
+> **Danger:** Before you can proceed with the steps outlined on this guide, webhooks must be enabled in the Git Integration for Jira app repository configuration for your Jira instance. For more details, see <a href='/git-integration-for-jira-data-center/integration-webhooks-gij-self-managed'><b>Webhooks - Getting Started</b></a>.
 
 Configure webhook by logging in to your Azure DevOps/VSTS account:
 
@@ -106,7 +116,7 @@ Configure webhook by logging in to your Azure DevOps/VSTS account:
 
 The Git Integration for Jira app supports pull request webhooks now.
 
-You will need to have three (3) separate service hooks configuration for this to work properly. Aside from setting up the "**Code pushed**" service hook outlined above in step **5.a**, perform the same process with **_Pull request created_** and _**Pull request updated**_ for the triggers.
+You will need to have three (3) separate service hooks configuration for this to work properly. Aside from setting up the "**Code pushed**" service hook outlined in step **5.a**, perform the same process with **_Pull request created_** and _**Pull request updated**_ for the triggers.
 
 ![](/wp-content/uploads/gij-azure-devops-server-2019-req-service-hooks.png)
 

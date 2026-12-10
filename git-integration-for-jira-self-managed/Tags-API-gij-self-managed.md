@@ -1,24 +1,40 @@
 ---
 
-title: Tags API
-description:
+title: Tags REST API for Git Integration for Jira Data Center
+description: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
+post_date: "2022-05-05 22:31:29"
+post_excerpt: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
+product: Git Integration for Jira Data Center
+feature: REST API
+content_type: reference
+audience: developer
+plan_required: [all]
+deployment: Jira Data Center
+git_hosts: [generic]
+role_required: [all]
+version_required: all
+status: GA
+last_verified: 2024-06
+llms_include: true
+tags: [rest api, tags api, tags, issue key]
 taxonomy:
     category: git-integration-for-jira-data-center
 
+custom_fields:
+    nav_category: "rest-api-gij-self-managed"
+    nav_label: "Tags API"
+    nav_order: 70
+    nav_parent: "rest-api-gij-self-managed"
+    page_type: "content"
+    card_icon: "api"
+    card_color: "blue"
+    card_description: "Get the latest Git tags associated with a Jira issue, per repository, with the Tags REST API"
+    rank_math_description: "With the Tags REST API in Git Integration for Jira Data Center, get the latest Git tags associated with a Jira issue in each repository."
 ---
 
-The Tag REST API returns several latest tags for the issue.  Tags are sorted in chronological order from newest to oldest.
+The Tag REST API in Git Integration for Jira Data Center returns several latest tags for the issue.  Tags are sorted in chronological order from newest to oldest.
 
-<div class="bbb-callout bbb--alert">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-        To perform the Tag API call, the Jira user must have the permission to <b>read</b> the requested issue.
-    </div>
-    </div>
-</div>
+> **Warning:** To perform the Tag API call, the Jira user must have the permission to <b>read</b> the requested issue.
 
 &nbsp;
 
